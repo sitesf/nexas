@@ -1,17 +1,482 @@
 {
-  "updated_at": "2026-11-27T22:32:22.866575+00:00",
+  "updated_at": "2026-11-28T14:41:09.386047+00:00",
   "run_log": {
     "AI & Tech": 3,
     "Sport": 3,
     "Sanatate": 3,
     "Business": 3,
     "International": 3,
-    "Entertainment": 3,
+    "Entertainment": 0,
     "Romania": 3,
     "Stiinta": 3,
     "Bursa & Piete": 3
   },
   "items": [
+    {
+      "title": "Carnea de porc, maxim 8 zile de la sacrificare: Impact major pe piața românească",
+      "source": "HotNews",
+      "url": "https://hotnews.ro/ceasul-celor-opt-zile-o-regula-gandita-impotriva-carnii-reimprospatate-loveste-o-piata-care-importa-jumatate-din-porcul-pe-care-il-mananca-2416652",
+      "date": "2026-11-28T14:38:23+00:00",
+      "category": "Romania",
+      "summary": "Începând cu 19 decembrie, carnea proaspătă de porc va putea fi vândută în România cel mult opt zile de la sacrificare. Ministerul Agriculturii afirmă că măsura, menită să combată carnea „reîmprospătată”, apără consumatorii și fermierii români. Comercianții, însă, avertizează că aplicarea regulii cu șase zile înainte de Crăciun ar putea lăsa rafturile goale. România importă deja jumătate din carnea de porc consumată, iar restricția de timp ar putea crea deficite în plin sezon de cerere.",
+      "instagram_caption": "⚠️ Alertă pe piața cărnii de porc! 🐷 De pe 19 decembrie, carnea proaspătă poate fi vândută doar 8️⃣ zile de la sacrificare. Ministerul Agriculturii spune că protejează consumatorii și fermierii, dar comercianții avertizează: rafturile ar putea rămâne goale înainte de Crăciun! 🎄 România importă jumătate din porcul consumat, iar această nouă regulă, aplicată chiar în vârf de sezon, ar putea crea un deficit major. Ești pregătit? 🤔",
+      "hashtags": [
+        "#CarnePorc",
+        "#Regula8Zile",
+        "#Craciun2023",
+        "#DeficitCarne",
+        "#AgriculturaRomania",
+        "#NEXASnews"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Romania news: Ceasul celor opt zile: o regulă gândită împotriva cărnii „reîmprospătate” lovește o piață care impor. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Accident grav în Mehedinți: Un mort, trafic blocat după coliziunea mașină-platformă",
+      "source": "Digi24",
+      "url": "https://www.digi24.ro/stiri/accident-grav-in-mehedinti-un-om-a-murit-dupa-ce-o-masina-si-un-autovehicul-cu-platforma-s-au-ciocnit-4057085",
+      "date": "2026-11-28T14:37:36+00:00",
+      "category": "Romania",
+      "summary": "Un accident rutier grav, petrecut pe DN 56A Drobeta Turnu Severin – Calafat, în afara localității Recea, Mehedinți, a provocat decesul unei persoane. O altă persoană a suferit un atac de panică. Coliziunea a implicat un autoturism și un autovehicul cu platformă, în care se aflau șase cetățeni bulgari. Conform Centrului Infotrafic al Poliției Române, traficul în zonă este complet blocat.",
+      "instagram_caption": "Tragedie în Mehedinți! 😥 Un accident grav pe DN 56A, lângă Recea, a provocat moartea unei persoane și un atac de panică pentru alta. Un autoturism și un autovehicul cu platformă (cu 6 cetățeni bulgari la bord) au fost implicate. Circulația este BLOCATĂ! ⛔ Evitați zona. #AccidentMehedinti #DN56A #TraficBlocat #TragedieRutiera #NEXASNews #StiriRomania",
+      "hashtags": [
+        "#AccidentMehedinti",
+        "#DN56A",
+        "#TraficBlocat",
+        "#TragedieRutiera",
+        "#NEXASNews",
+        "#StiriRomania"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Romania news: Accident grav în Mehedinți: Un om a murit după ce o mașină și un autovehicul cu platformă s-au ciocn. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Intimitatea, cheia echilibrului psihic: Efectele supravegherii permanente asupra minții",
+      "source": "CSID",
+      "url": "https://www.csid.ro/stiri/p-intimitatea-este-necesara-pentru-a-fi-bine-psihic-ce-se-intampla-cu-mintea-noastra-atunci-cand-suntem-permanent-supravegheati-21369014/",
+      "date": "2026-11-28T14:36:58.162962+00:00",
+      "category": "Sanatate",
+      "summary": "Momentele de intimitate – fie că e vorba de o discuție privată, timp petrecut în singurătate sau libertatea de a ne exprima emoțiile fără teamă de judecată – sunt esențiale pentru echilibrul nostru psihic. Conceptul de supraveghere permanentă, care subminează această nevoie fundamentală, a fost explorat în profunzime în romanul distopic „1984” al lui George Orwell, unde impactul asupra minții umane este devastator, subliniind de ce nevoia de intimitate este vitală pentru bunăstarea noastră.",
+      "instagram_caption": "🗣️ Chiar avem nevoie de intimitate pentru a fi bine psihic? Absolut! O conversație secretă, câteva ore de singurătate sau libertatea de a-ți exprima emoțiile fără judecată sunt cruciale pentru echilibrul tău mental. 🧠 Gândește-te la lumea din '1984' de George Orwell: ce se întâmplă cu mintea noastră când suntem constant sub observație? 👁️‍🗨️ Află de ce intimitatea nu e un lux, ci o necesitate pentru sănătatea ta psihică! #Intimitate #SanatatePsihica #Supraveghere #1984 #GeorgeOrwell #NEXAS",
+      "hashtags": [
+        "Intimitate",
+        "SanatatePsihica",
+        "Supraveghere",
+        "1984",
+        "GeorgeOrwell",
+        "NEXAS"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sanatate news: (P) Intimitatea este necesară pentru a fi bine psihic! Ce se întâmplă cu mintea noastră atunci când . Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "28 nov. 1967: Jocelyn Bell și Antony Hewish descoperă primul pulsar – „Little Green Men 1”",
+      "source": "Space.com",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-28-2026",
+      "date": "2026-11-28T14:33:34+00:00",
+      "category": "Stiinta",
+      "summary": "Pe 28 noiembrie 1967, astronomii Jocelyn Bell Burnell și Antony Hewish au făcut o descoperire revoluționară: primul pulsar. Semnalul radio regulat și neobișnuit, detectat inițial de Bell, a fost atât de enigmatic încât a fost poreclit „Little Green Men 1” (LGM-1), sugerând posibilitatea unei origini extraterestre. Ulterior, s-a confirmat că era vorba de o stea neutronică rotativă, o descoperire care a deschis noi orizonturi în astrofizică și a schimbat înțelegerea noastră despre univers.",
+      "instagram_caption": "Acum 56 de ani, pe 28 noiembrie 1967, Jocelyn Bell și Antony Hewish făceau istorie! 🔭 Au descoperit primul pulsar, un semnal radio misterios inițial botezat „Little Green Men 1” (LGM-1). 👽 Această descoperire a revoluționat astrofizica și ne-a arătat complexitatea universului. ✨ O realizare monumentală! #PulsarDiscovery #Astrofizica #LittleGreenMen1 #NEXAS #IstoriaSpatiului #JocelynBellBurnell #AntonyHewish",
+      "hashtags": [
+        "PulsarDiscovery",
+        "Astrofizica",
+        "LittleGreenMen1",
+        "Spatiu",
+        "IstoriaStiintei",
+        "NEXAS",
+        "JocelynBellBurnell",
+        "AntonyHewish"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Stiinta news: On this day in space! Nov. 28, 1967: Astronomers Jocelyn Bell and Antony Hewish disover the 1st puls. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "România U17, eliminată de la Mondial: Marcel Pușcaș critică dur Federația",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.ro/scandal-in-direct-dupa-eliminarea-nationalei-romaniei-de-la-cm-u17-felicitari-federatiei-avem-perspective-21603435",
+      "date": "2026-11-28T14:30:47+00:00",
+      "category": "Sport",
+      "summary": "Eliminarea prematură a naționalei României U17 de la Campionatul Mondial din Qatar a generat un scandal în direct. Marcel Pușcaș, analist sportiv, a criticat aspru performanța „tricolorilor” și a Federației Române de Fotbal, intrând în conflict cu ceilalți invitați din studioul FANATIK SUPERLIGA. Discuțiile aprinse au evidențiat frustrarea legată de lipsa perspectivelor reale în fotbalul juvenil românesc.",
+      "instagram_caption": "Scandal în direct după eliminarea prematură a României U17 de la Campionatul Mondial! 😱 Marcel Pușcaș a criticat vehement Federația și performanța „tricolorilor”, stârnind o dezbatere aprinsă cu ceilalți invitați. 🔥 E clar că fotbalul românesc la nivel juvenil are probleme serioase de perspectivă. Ce părere aveți? 👇",
+      "hashtags": [
+        "RomaniaU17",
+        "FotbalRomania",
+        "Scandal",
+        "MarcelPușcaș",
+        "CMQatar",
+        "Dezbatere"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sport news: Scandal în direct după eliminarea naționalei României de la CM U17: „Felicitări Federației! Avem per. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Dispariție inexplicabilă: Un milion de absorbante, pierdute la transport Cehia-România",
+      "source": "Profit.ro",
+      "url": "https://www.profit.ro/stiri/social/inedit-au-disparut-un-milion-de-absorbante-in-timpul-unui-transport-din-cehia-catre-romania-23016535?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "date": "2026-11-28T14:28:00+00:00",
+      "category": "Business",
+      "summary": "Un incident neobișnuit a șocat piața: aproape un milion de absorbante igienice, marca ENROUSH, au dispărut fără urmă în timpul unui transport internațional. Produsele erau destinate pieței românești și erau transportate din Cehia. Dispariția reprezintă o pierdere considerabilă pentru compania implicată și ridică semne de întrebare serioase cu privire la securitatea lanțurilor de aprovizionare. Cazul a fost semnalat de Profit.ro.",
+      "instagram_caption": "😱 Dispariție misterioasă pe ruta Cehia-România! Aproape un milion de absorbante igienice ENROUSH au dispărut fără urmă în timpul unui transport. O pierdere uriașă și un caz care ridică multe semne de întrebare despre siguranța transporturilor internaționale. Ce s-a întâmplat oare? 🤔 Fii la curent cu cele mai ciudate știri pe NEXAS! #DisparitieMisterioasa #AbsorbantePierdute #CehiaRomania #Transporturi #StiriInedite #NEXAS",
+      "hashtags": [
+        "DisparitieMisterioasa",
+        "AbsorbantePierdute",
+        "CehiaRomania",
+        "Transporturi",
+        "StiriInedite",
+        "NEXAS"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Business news: INEDIT Au dispărut un milion de absorbante, în timpul unui transport din Cehia către România. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "INEDIT Au dispărut un milion de absorbante, în timpul unui transport din Cehia către România",
+      "source": "Profit.ro",
+      "url": "https://www.profit.ro/stiri/social/inedit-au-disparut-un-milion-de-absorbante-in-timpul-unui-transport-din-cehia-catre-romania-23016535?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "date": "2026-11-28T14:28:00+00:00",
+      "category": "Bursa & Piete",
+      "summary": "Aproape un milion de absorbante ENROUSH au dispărut în timpul unui transport din Cehia către România.",
+      "instagram_caption": "INEDIT Au dispărut un milion de absorbante, în timpul unui transport din Cehia către România\n\nCiteste pe nexas.ro/stiri/",
+      "hashtags": [
+        "#NEXAS",
+        "#Bursa",
+        "#Piete",
+        "#Investitii",
+        "#Finance",
+        "#BVB"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Bursa & Piete news: INEDIT Au dispărut un milion de absorbante, în timpul unui transport din Cehia către România. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Superliga: FC Voluntari și CFR Cluj, remiză albă 0-0 în etapa 17. Fără goluri pe „Anghel Iordănescu”.",
+      "source": "ProSport",
+      "url": "https://www.prosport.ro/fotbal-intern/superliga/fc-voluntari-cfr-cluj-live-20578207",
+      "date": "2026-11-28T14:27:48+00:00",
+      "category": "Sport",
+      "summary": "FC Voluntari și CFR Cluj au încheiat la egalitate, scor 0-0, partida din etapa a 17-a a Superligii României. Meciul, disputat pe arena \"Anghel Iordănescu\", nu a adus niciun gol, ambele echipe împărțind punctele. Înainte de această confruntare, FC Voluntari ocupa locul 15 în clasament, cu 9 puncte, în timp ce CFR Cluj se afla pe poziția a opta, acumulând 22 de puncte.",
+      "instagram_caption": "🏁 Remiză albă în Superliga! FC Voluntari și CFR Cluj au terminat la egalitate, scor 0-0, în etapa a 17-a. Partida de pe arena „Anghel Iordănescu” nu a adus goluri, iar punctele au fost împărțite. Un rezultat care menține suspansul în clasament. Ce părere ai despre meci? 🤔 #Superliga #FCVoluntari #CFRCluj #Fotbal #Remiza",
+      "hashtags": [
+        "#Superliga",
+        "#FCVoluntari",
+        "#CFRCluj",
+        "#Fotbal",
+        "#Remiza"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sport news: FC Voluntari – CFR Cluj 0-0, în etapa 17 din Superliga. Remiză fără goluri pe arena „Anghel Iordănes. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Ciucu acuză PSD de agendă ascunsă la comasarea localităților. Rolul Bucureștiului în Ilfov.",
+      "source": "G4Media",
+      "url": "https://www.g4media.ro/ciucu-comasarea-localitatilor-bucuresti-ilfov.html",
+      "date": "2026-11-28T14:25:22+00:00",
+      "category": "Romania",
+      "summary": "Ciprian Ciucu, Primarul General, susține reorganizarea administrativă a României, dar își exprimă neîncrederea în demersul PSD privind comasarea localităților. El este sceptic din cauza inițiativelor anterioare eșuate și acuză PSD de o „agendă ascunsă”, sugerând că reforma ar fi putut fi promovată cu Ilie Bolojan. Ciucu subliniază și rolul puternic al Capitalei în Ilfov: „Bucureștiul radiază dezvoltarea, dar nu are control asupra a ceea ce se întâmplă.”",
+      "instagram_caption": "Primarul General Ciprian Ciucu ia atitudine! 📢 Reorganizarea administrativă și comasarea localităților, în viziunea sa, ascund o „agendă” a PSD-ului. 🤨 Ciucu e sceptic din cauza eșecurilor anterioare și subliniază o problemă cheie: Bucureștiul radiază dezvoltare în Ilfov, dar nu are control. 🤯 O analiză esențială pentru viitorul României! Ce părere ai? 👇",
+      "hashtags": [
+        "#NEXAS",
+        "#Ciucu",
+        "#ComasareLocalitati",
+        "#ReformaAdministrativa",
+        "#PSD",
+        "#Bucuresti",
+        "#Ilfov",
+        "#PoliticaRomania"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Romania news: Ciucu, despre comasarea localităților: „Nu cred în onestitatea demersului PSD. Cred că au o agendă a. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Cristiano Ronaldo a nominalizat selecționerul pentru meciul său de adio de la națională",
+      "source": "DigiSport",
+      "url": "https://www.digisport.ro/fotbal/surpriza-cristiano-ronaldo-a-ales-selectionerul-pentru-meciul-sau-de-retragere-de-la-nationala-portugaliei-4630325",
+      "date": "2026-11-28T14:24:17+00:00",
+      "category": "Sport",
+      "summary": "O veste importantă vine din lumea fotbalului portughez: legendarul Cristiano Ronaldo, o figură emblematică a naționalei, a făcut un pas semnificativ în planificarea viitorului său. Se pare că atacantul a ales deja selecționerul care va pregăti echipa pentru meciul său de retragere de la prima reprezentativă a Portugaliei. Această decizie marchează începutul pregătirilor pentru un moment emoționant, care va încheia o carieră excepțională la nivel internațional. Detaliile complete despre alegerea lui Ronaldo sunt așteptate cu interes, promițând o surpriză.",
+      "instagram_caption": "Cristiano Ronaldo pregătește un moment istoric! 🇵🇹 Se pare că legenda a ales deja selecționerul pentru meciul său de adio de la naționala Portugaliei. 🤩 O decizie majoră care marchează începutul pregătirilor pentru finalul unei ere glorioase. Cine crezi că este antrenorul ales? 🤔 Rămâi conectat pentru detalii! #CristianoRonaldo #CR7 #Portugalia #Nationala #Fotbal #AdioCR7 #Legenda #Surpriza",
+      "hashtags": [
+        "CristianoRonaldo",
+        "CR7",
+        "Portugalia",
+        "Nationala",
+        "Fotbal",
+        "AdioCR7",
+        "Legenda",
+        "Surpriza"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sport news: Surpriză: Cristiano Ronaldo a ales selecționerul pentru meciul său de retragere de la naționala Port. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Explozie devastatoare în Afganistan: 10 studenți uciși, peste 100 răniți",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T14:10:01+00:00",
+      "category": "International",
+      "summary": "Un purtător de cuvânt al Ministerului de Interne afgan a declarat că deflagrația a fost provocată de neglijență la un depozit de explozibili din apropiere. Tragedia a lovit Afganistanul, unde o explozie violentă a curmat viețile a cel puțin 10 studenți și a rănit peste 100 de persoane. Incidentul subliniază pericolele infrastructurii precare și ale nerespectării normelor de siguranță în regiune.",
+      "instagram_caption": "Tragedie în Afganistan! 💔 O explozie violentă a ucis 10 studenți și a rănit peste 100 de persoane. Potrivit Ministerului de Interne, incidentul șocant a fost cauzat de neglijență la un depozit de explozibili din apropiere. Gândurile noastre sunt alături de victime și familiile lor în aceste momente dificile. Fii la curent cu cele mai noi știri internaționale pe NEXAS.ro. #Afganistan #Explozie #Tragedie #StiriInternationale #NEXAS",
+      "hashtags": [
+        "#Afganistan",
+        "#Explozie",
+        "#Tragedie",
+        "#StiriInternationale",
+        "#NEXAS"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for International news: Afghanistan explosion kills 10 students and injures more than 100, official says. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Cererea de călătorii rezistă scumpirilor",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-28/travel-demand-holds-despite-higher-prices-video",
+      "date": "2026-11-28T14:08:59+00:00",
+      "category": "Bursa & Piete",
+      "summary": "Călătorii se confruntă cu prețuri mai mari la zboruri și cazare în 2027. Cererea puternică susține croazierele, în timp ce schimbarea obiceiurilor de călătorie pune presiune pe parcurile tematice. Experții Bloomberg Intelligence și Flighty explică de ce consumatorii continuă să prioritizeze călătoriile, în ciuda costurilor în creștere.",
+      "instagram_caption": "Chiar și cu prețuri mai mari la zboruri și cazare, cererea pentru călătorii rămâne puternică în 2027! ✈️🛳️ Croazierele sunt în plină ascensiune, însă parcurile tematice simt presiunea schimbărilor. Experții de la Bloomberg explică de ce oamenii continuă să prioritizeze explorarea lumii, indiferent de costuri. Descoperă analiza completă pe NEXAS! 👇",
+      "hashtags": [
+        "#TravelTrends",
+        "#Turism2027",
+        "#Economie",
+        "#Calatorii"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Bursa & Piete news: Travel Demand Holds Despite Higher Prices. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Sakana AI: Modele proprii – Dincolo de Securitatea Națională a Japoniei",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "date": "2026-11-28T14:00:00+00:00",
+      "category": "AI & Tech",
+      "summary": "Sakana AI își propune să consolideze competitivitatea industrială a Japoniei prin dezvoltarea de modele AI proprii. Compania subliniază că aceste inovații depășesc obiectivele de securitate națională, vizând un impact amplu asupra economiei și inovației tehnologice la nivel național.",
+      "instagram_caption": "🇯🇵 Sakana AI își propune să transforme competitivitatea industrială a Japoniei! Descoperă cum modelele lor AI dezvoltate intern merg dincolo de securitatea națională, stimulând inovația și economia. Un pas major pentru viitorul tehnologic nipon! ✨ Află mai multe pe NEXAS. #SakanaAI #AIJapan #InovațieAI #TehnologieJaponia #Competitivitate #ModeleAI #NEXAS",
+      "hashtags": [
+        "SakanaAI",
+        "AIJapan",
+        "InovațieAI",
+        "TehnologieJaponia",
+        "Competitivitate",
+        "ModeleAI",
+        "NEXAS"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for AI & Tech news: Sakana AI’s CEO says its homegrown models are about more than Japan’s national security. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Rama foto Alexa: Echo Show fără ce nu îți place",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
+      "date": "2026-11-28T14:00:00+00:00",
+      "category": "AI & Tech",
+      "summary": "Trebuie să accept: sunt un „colecționar” digital. Fiul meu a absolvit liceul anul acesta, iar pentru a marca momentul, i-am creat un album foto cu cei 12 ani de școală. I-a plăcut mult, dar o reacție m-a surprins: a spus că nu văzuse majoritatea acestor fotografii. Spre deosebire de copilăria mea – documentată în...",
+      "instagram_caption": "Suntem cu toții „colecționari” digitali, nu-i așa? 📸 Am realizat asta când fiul meu a absolvit liceul și i-am făcut un album foto cu amintiri din cei 12 ani de școală. Surpriza? Nu văzuse majoritatea fotografiilor! 😲 Câte amintiri prețioase rămân uitate în cloud? 🤔 E timpul să le aducem la viață! Descoperă cum o soluție inteligentă te ajută să te bucuri zilnic de ele. ✨",
+      "hashtags": [
+        "#AmintiriDigitale",
+        "#RameFotoInteligente",
+        "#TechRomania",
+        "#ViataConectata",
+        "#SmartHomeRO",
+        "#NEXAS"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for AI & Tech news: The Alexa Photo Frame is the Echo Show without the bits you hate. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Descoperire Majoră: Oamenii de Știință Ar Putea Fi Găsit Cauza Reală a Alergiilor",
+      "source": "Science Daily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
+      "date": "2026-11-28T13:58:25+00:00",
+      "category": "Stiinta",
+      "summary": "Oamenii de știință contestă decenii de gândire medicală cu o ipoteză surprinzătoare, sugerând că alergiile ar putea începe cu o deficiență energetică în interiorul celulelor protectoare de barieră ale corpului, mai degrabă decât cu un sistem imunitar hiperactiv. Atunci când aceste celule nu pot face față stresului ambiental, ele ar putea declanșa reacțiile imune asociate cu eczemele, alergiile alimentare și alte afecțiuni alergice.",
+      "instagram_caption": "O descoperire uimitoare ar putea schimba tot ce știam despre alergii! 🤯 Oamenii de știință sugerează că rădăcina nu e un sistem imunitar hiperactiv, ci o 'pană de energie' în celulele noastre de barieră. 💡 Când acestea cedează stresului, declanșează reacții imune ca eczemele sau alergiile alimentare. O perspectivă revoluționară! 🔬 Ce crezi? Te-ar ajuta asta? 👇",
+      "hashtags": [
+        "#NEXAS",
+        "#Alergii",
+        "#Stiinta",
+        "#DescoperireMedicala",
+        "#Sanatate",
+        "#TeorieNoua",
+        "#Imunitate",
+        "#CercetareStiintifica"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Stiinta news: Scientists may have discovered the hidden root cause of allergies. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Iranul sugerează implicarea Europei în conflict, după ce italieni au fost uciși în Kuweit",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
+      "date": "2026-11-28T13:42:53+00:00",
+      "category": "International",
+      "summary": "Italia și Kuweitul afirmă că o dronă iraniană a fost implicată în atacul din Kuweit, soldat cu victime. Pe de altă parte, Teheranul contraatacă, susținând că SUA și Israelul ar putea căuta să escaladeze conflictul, indicând totodată un rol al Europei în acest context tensionat. Acuzațiile reciproce amplifică tensiunile regionale.",
+      "instagram_caption": "Tensiuni la nivel global! 🌍 După moartea unor cetățeni italieni într-un atac în Kuweit, Iranul acuză Europa că joacă un rol în conflict. 🇮🇷🇰🇼 Italia și Kuweitul susțin că o dronă iraniană a fost implicată, dar Teheranul contraatacă, sugerând că SUA și Israelul ar putea căuta escaladarea războiului. 🚨 Acuzații grave care amplifică tensiunile din Orientul Mijlociu! #NEXAS #Iran #Kuweit #Italia #Conflict #Geopolitica #OrientulMijlociu",
+      "hashtags": [
+        "NEXAS",
+        "Iran",
+        "Kuweit",
+        "Italia",
+        "Conflict",
+        "International",
+        "Geopolitica",
+        "OrientulMijlociu"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for International news: Iran points to Europe’s war role after Italians killed in Kuwait strike. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Monitorizarea la job: 9/10 tineri români, sub observație. O singură țară europeană ne devansează",
+      "source": "Ziarul Financiar",
+      "url": "https://www.zf.ro/well-wealth/seful-te-urmareste-9-din-10-tineri-romani-spun-ca-sunt-monitorizati-la-serviciu-o-singura-tara-din-europa-ne-depaseste-23291538",
+      "date": "2026-11-28T13:27:36+00:00",
+      "category": "Business",
+      "summary": "Un studiu recent arată că 9 din 10 tineri români se simt monitorizați la locul de muncă, plasând România în topul țărilor europene în ceea ce privește percepția angajaților asupra supravegherii. Această statistică subliniază o tendință îngrijorătoare în mediul profesional autohton, unde doar o singură națiune din Europa înregistrează un procentaj mai mare. Fenomenul ridică întrebări despre echilibrul dintre productivitate și intimitate în rândul forței de muncă tinere.",
+      "instagram_caption": "Șeful te urmărește? 🤔 Un studiu șocant relevă că 9 din 10 tineri români simt că sunt monitorizați la job! 😱 Ne clasăm pe un loc fruntaș în Europa la acest capitol, fiind depășiți de o singură țară. Ce părere ai? Este monitorizarea excesivă o realitate în mediul tău de lucru? Spune-ne în comentarii! 👇",
+      "hashtags": [
+        "#MonitorizareJob",
+        "#TineriLaMuncă",
+        "#România",
+        "#Angajați",
+        "#WorkLifeBalance",
+        "#SupraveghereLaMunca"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Business news: Şeful te urmăreşte? 9 din 10 tineri români spun că sunt monitorizaţi la serviciu. O singură ţară din. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Şeful te urmăreşte? 9 din 10 tineri români spun că sunt monitorizaţi la serviciu. O singură ţară din Europa ne depăşeşte",
+      "source": "Ziarul Financiar",
+      "url": "https://www.zf.ro/well-wealth/seful-te-urmareste-9-din-10-tineri-romani-spun-ca-sunt-monitorizati-la-serviciu-o-singura-tara-din-europa-ne-depaseste-23291538",
+      "date": "2026-11-28T13:27:36+00:00",
+      "category": "Bursa & Piete",
+      "summary": "Şeful te urmăreşte? 9 din 10 tineri români spun că sunt monitorizaţi la serviciu. O singură ţară din Europa ne depăşeşte",
+      "instagram_caption": "Şeful te urmăreşte? 9 din 10 tineri români spun că sunt monitorizaţi la serviciu. O singură ţară din Europa ne depăşeşte\n\nCiteste pe nexas.ro/stiri/",
+      "hashtags": [
+        "#NEXAS",
+        "#Bursa",
+        "#Piete",
+        "#Investitii",
+        "#Finance",
+        "#BVB"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Bursa & Piete news: Şeful te urmăreşte? 9 din 10 tineri români spun că sunt monitorizaţi la serviciu. O singură ţară din. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Dr. Kristine Bago: Ce trebuie să știe antreprenorii înainte să pună dividendele „pe pauză” până în 2030",
+      "source": "Forbes Romania",
+      "url": "https://www.forbes.ro/dr-kristine-bago-ce-trebuie-sa-stie-antreprenorii-inainte-sa-puna-dividendele-pe-pauza-pana-in-2030-534342",
+      "date": "2026-11-28T13:07:33+00:00",
+      "category": "Business",
+      "summary": "O inițiativă legislativă recentă la Senat propune reducerea treptată a impozitului pe dividende, de la 16% în prezent, la 10% începând cu 2030. Dr. Kristine Bago, într-o analiză pentru Forbes România, subliniază implicațiile acestei propuneri și avertizează antreprenorii cu privire la riscurile potențiale legate de guvernanța corporativă, raportarea financiară și conformarea fiscală, aspecte esențiale de considerat înainte de a amâna distribuirea dividendelor.",
+      "instagram_caption": "🚨 Atenție antreprenori! 🚨 O inițiativă legislativă propune reducerea impozitului pe dividende de la 16% la 10% până în 2030. Dr. Kristine Bago analizează implicațiile și avertizează asupra riscurilor de guvernanță corporativă, raportare financiară și conformare fiscală. Nu luați decizii pripite! Citiți analiza completă pe site-ul NEXAS pentru a înțelege ce trebuie să știți. 💼💡",
+      "hashtags": [
+        "Dividende",
+        "Antreprenoriat",
+        "Fiscalitate",
+        "Economie",
+        "Romania",
+        "NEXAS"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Business news: Dr. Kristine Bago: Ce trebuie să știe antreprenorii înainte să pună dividendele „pe pauză” până în 2. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "OnePlus extinde gama de tablete în decembrie cu Pad Go 2r, posibil o variantă a modelului anterior.",
+      "source": "Google News Tech",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ05GZnVYX0VNeFJ3X3J2YnpHWFoyZXdvNXBTcHAwU2pyNjlRMXJWSFY0bWQ3QmsyaHpVYU1mUWo2TTlVajU1RmtYOU5URHQ1N0FaOG5vRHBGb3pDYXNvYXJBT1RFMV85dktfMlZ5V2J0YnlVTGdyU1ZSNk9fWTJ6cGlkVDVMZkl2MXJ1NjdzdkVTeXNyeUdaNkd4RncxQ1pPWnoyMU14Y2NVUlVJYkpVeQ?oc=5",
+      "date": "2026-11-28T12:55:12+00:00",
+      "category": "AI & Tech",
+      "summary": "OnePlus se pregătește să-și extindă portofoliul de tablete în luna decembrie, conform informațiilor recente. Se anticipează lansarea unui nou model, numit Pad Go 2r, care ar putea reprezenta o variație sau o versiune actualizată a tabletei lansate de companie anul trecut. Această mișcare subliniază angajamentul OnePlus de a-și consolida prezența pe piața tabletelor.",
+      "instagram_caption": "🚀 OnePlus are planuri mari pentru luna decembrie! 🤩 Compania își extinde portofoliul de tablete, iar zvonurile indică lansarea unui nou model: Pad Go 2r. 📱 Se pare că ar putea fi o versiune îmbunătățită sau o variație a tabletei lansate anul trecut. Curioși să aflăm mai multe? Rămâi pe NEXAS pentru cele mai noi știri din tech! #OnePlus #Tablete #TechNews #PadGo2r #Lansare #Tehnologie",
+      "hashtags": [
+        "OnePlus",
+        "Tablete",
+        "TechNews",
+        "PadGo2r",
+        "Lansare",
+        "Tehnologie"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for AI & Tech news: OnePlus își extinde portofoliul de tablete în luna decembrie; Pad Go 2r ar putea fi o variație a mod. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Iran: Fată de 14 ani, ucisă de soț la câteva zile după naștere. Voia acasă.",
+      "source": "Google Intl",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSTNZSkNzTkxacWRhVnFELVhPOXZnNzFUS050OXJvN29mbWxKSHVZeHQyTm5QWWg0ZnB3ZjB4dFVBZ3RSblpqbHo5Ujc0XzBGd2x3Znk2VHNWTEY4aGktbE94NXhQTl94ZTdHRHFaQ3RlR3lfOVBPeEZjUFZZNEtsNEdxYmtLc1EzVDNMU2JwZTRGY0tjSWhIU0F4M0tmdFFnUU53dUV3WXA3QUgzdXBEMUdkNUl4VFZZVXd4WGEyVzk5U0tuZmhwOGJNTkNpV05oR3M0QU44b1ZvTmJvVTRxaW55aUdtc0dvTUNrYVgzUnI5SkZxOEZpWTRrOFp4QQ?oc=5",
+      "date": "2026-11-28T11:30:56+00:00",
+      "category": "International",
+      "summary": "O adolescentă în vârstă de 14 ani din Iran ar fi fost ucisă în bătaie de soțul ei. Tragedia s-a petrecut la doar câteva zile după ce fata născuse, iar motivul ar fi fost dorința ei de a-și vizita familia. Cazul a fost raportat de Stirile ProTV.",
+      "instagram_caption": "Tragedie șocantă în Iran! 🚨 O fată de doar 14 ani ar fi fost ucisă în bătaie de soțul ei, la scurt timp după ce a adus pe lume un copil. Singura ei dorință era să-și poată vizita familia. Un caz cutremurător ce subliniază urgența protejării tinerelor și a drepturilor lor fundamentale.",
+      "hashtags": [
+        "#Iran",
+        "#ViolentaDomestica",
+        "#DrepturileFemeilor",
+        "#DrepturileCopiilor",
+        "#Tragedie"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for International news: O fată de 14 ani din Iran ar fi fost ucisă în bătaie de soțul ei, la câteva zile după ce a născut. V. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Coșmar medical: Un ghem de păr de un kilogram, extras din stomacul unui copil",
+      "source": "Google Sanatate",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd1F6cGVaTkJ3YzgwSE1hdWVHZXU0aWctOFdfNVNvWE03V05kZHprNFZVOUxMQUp5SnhyY0VSSjdzQzNrcGZ2SHFkOW9QVFo1QW9jYTJPanVHZ0oycVVkM3FwNTg3UUtpTmFBWmlUeExlQ0o2MXVQNDdOMWloWXZlQXM2RjJVRVFlSHZxWmtGSVlKcm1ZLVA3TFVvZ0FpM2JSTEgyaG51YklGLURpLUHSAbYBQVVfeXFMTXRSNFB4NFNwdzNlVDBvUXFQOVBPY1pfMjN3N244ZjRfNlpsU1pKRjVJQ2loRFB5VDU4SXROa0d6Q0pPaGRVSGp6cC1aUWh6QmRxbFFuZzJmNkNlckVmdU8tbXZ1UFg5UXFMTk1lZ1lzSm5reUN3bUsyWmZPcU5KSi1SWHphbFBMdFZIX1VzMnpoaFNFZXRfREtPSGkyY2l0VTZsV0ViUi1sZDhIMHJLcTF6ZEtDSHc?oc=5",
+      "date": "2026-11-28T11:27:05+00:00",
+      "category": "Sanatate",
+      "summary": "Un băiat de 10 ani din Dolj a ajuns la spitalul din Craiova cu dureri abdominale severe și vărsături. Medicii au descoperit în stomacul său un ghem uriaș de păr (tricobezoar), cântărind peste 1 kilogram. Această afecțiune rară, Sindromul Rapunzel, este asociată cu obiceiul de a-și mânca părul. După o operație de 3 ore, copilul este stabil. Este al doilea caz în România, specialiștii subliniind necesitatea consilierii psihologice.",
+      "instagram_caption": "Un caz medical șocant a uimit medicii din Craiova! 😱 Un băiat de 10 ani, internat cu dureri abdominale severe, a fost diagnosticat cu Sindromul Rapunzel. În timpul operației, din stomacul său a fost extras un ghem de păr (tricobezoar) de peste 1 kilogram! 🤯 Este un caz extrem de rar în România, legat de obiceiul compulsiv de a-și mânca părul. Copilul este stabil după intervenția de 3 ore. Specialiștii subliniază importanța consilierii psihologice în astfel de situații. Sănătatea mintală contează! 🙏",
+      "hashtags": [
+        "#CazMedical",
+        "#SindromulRapunzel",
+        "#Tricobezoar",
+        "#SanatateCopii",
+        "#MedicinaPediatrica",
+        "#SpitalCraiova",
+        "#Dolj",
+        "#SanatateMintala",
+        "#NEXASStiri"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sanatate news: Caz care pare desprins dintr-un film de groază: Un băiat de 10 ani a ajuns la spital cu dureri de st. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Studiu Nou: Șofatul, un stres cardiac mai mare decât sedentarismul clasic",
+      "source": "Mediafax",
+      "url": "https://www.mediafax.ro/stiinta-sanatate/sofatul-solicita-inima-mai-mult-decat-statul-pe-canapea-ce-au-descoperit-cercetatorii-dupa-aproape-3-000-de-ore-de-monitorizare-23850686",
+      "date": "2026-11-28T11:19:44+00:00",
+      "category": "Sanatate",
+      "summary": "Șofatul ar putea solicita organismul mai mult decât se credea, chiar dacă este o activitate sedentară. Un nou studiu arată că, în timpul condusului, ritmul cardiac rămâne la un nivel ridicat pentru perioade mai lungi comparativ cu alte activități statice. Cercetătorii avertizează asupra posibilelor consecințe pe termen lung. Cu toate acestea, ei subliniază că nu există încă dovezi concrete că acest fenomen afectează direct sănătatea.",
+      "instagram_caption": "Șocant, dar adevărat! 🤯 Noul studiu arată că șofatul solicită inima mai mult decât o activitate sedentară clasică, precum statul pe canapea. Chiar dacă ești la volan, inima ta lucrează intens! ❤️‍🔥 Cercetătorii atrag atenția asupra posibilelor efecte pe termen lung. Fii informat! 💡 #NEXAS #Studiu #Sanatate #Soferi #RitmCardiac #Conducere #Sedentarism",
+      "hashtags": [
+        "#NEXAS",
+        "#Studiu",
+        "#Sanatate",
+        "#Soferi",
+        "#RitmCardiac",
+        "#Conducere",
+        "#Sedentarism"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sanatate news: Șofatul solicită inima mai mult decât statul pe canapea. Ce au descoperit cercetătorii după aproape . Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "O simplă activitate casnică te poate ajuta să-ți liniștești mintea",
+      "source": "Descopera Ro",
+      "url": "https://www.descopera.ro/stiinta/21162698-o-simpla-activitate-casnica-te-poate-ajuta-sa-ti-linistesti-mintea",
+      "date": "2026-11-28T11:00:13+00:00",
+      "category": "Stiinta",
+      "summary": "Descoperă cum o simplă activitate casnică îți poate aduce liniște mentală. Mișcările repetitive implicate în curățenie, deși nu te transformă într-un maestru de arte marțiale ca domnul Miyagi, pot contribui semnificativ la reducerea stresului și la instalarea unei stări de calm. Este o metodă accesibilă de a-ți elibera mintea de griji cotidiene.",
+      "instagram_caption": "Știai că o simplă activitate casnică îți poate aduce liniște? 🧘‍♀️ Mișcările repetitive din timpul curățeniei, de la șters praful la spălat vase, nu doar că îți mențin casa impecabilă, dar te pot ajuta să scapi de stres și să-ți limpezești gândurile. ✨ O formă de meditație activă, accesibilă oricui. Transformă corvoada într-un moment de relaxare! 🧹",
+      "hashtags": [
+        "#RelaxareAcasa",
+        "#CuratenieSiCalm",
+        "#Mindfulness",
+        "#Zen",
+        "#ActivitateCasnica"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Stiinta news: O simplă activitate casnică te poate ajuta să-ți liniștești mintea. Professional photorealistic style. No text, no logos, no watermarks."
+    },
     {
       "title": "Alimentele ultra-procesate cresc riscul de AVC și obezitate?",
       "source": "Healthline",
@@ -89,25 +554,6 @@
       "image_prompt": "Premium editorial photograph for Business news: Repornirea uzinei Oţelu Roşu va fi momentul anului 2027 pentru judeţul Caraş-Severin. Grigore Goja, . Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "Repornirea uzinei Oţelu Roşu va fi momentul anului 2027 pentru judeţul Caraş-Severin. Grigore Goja, primar: Va înflori economia pe orizontală şi vor fi create între 800 şi 1.000 de locuri de muncă.",
-      "source": "Ziarul Financiar",
-      "url": "https://www.zf.ro/companii/energie/repornirea-uzinei-otelu-rosu-va-fi-momentul-anului-2027-pentru-judetul-caras-severin-grigore-goja-primar-va-inflori-economia-pe-orizontala-si-vor-fi-create-intre-800-si-1-000-de-locuri-de-munca-23290406",
-      "date": "2026-11-27T22:07:00+00:00",
-      "category": "Bursa & Piete",
-      "summary": "Relansarea uzinei Oţelu Roşu din judeţul Caraş-Severin, de pe porţile căreia ieşeau 5.000 de angajaţi în vremurile de glorie, în anii’80, va impulsiona dezvoltarea pe orizontală pe toată zona reprezentată de Valea Bistrei.",
-      "instagram_caption": "Repornirea uzinei Oţelu Roşu va fi momentul anului 2027 pentru judeţul Caraş-Severin. Grigore Goja, primar: Va înflori economia pe orizontală şi vor fi create între 800 şi 1.000 de locuri de muncă.\n\nCiteste pe nexas.ro/stiri/",
-      "hashtags": [
-        "#NEXAS",
-        "#Bursa",
-        "#Piete",
-        "#Investitii",
-        "#Finance",
-        "#BVB"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Bursa & Piete news: Repornirea uzinei Oţelu Roşu va fi momentul anului 2027 pentru judeţul Caraş-Severin. Grigore Goja, . Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
       "title": "Concurent gigant în România pentru Uber și Bolt. Unicornul inDrive intră pe piața locală",
       "source": "Profit.ro",
       "url": "https://www.profit.ro/povesti-cu-profit/exclusiv-cocurent-gigant-romania-uber-bolt-primul-mesaj-indrive-exploram-constant-piete-intreaga-lume-model-afaceri-unic-negociere-tarifului-adr-i-acordat-avizul-tehnic-face-verificari-23015505?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
@@ -124,27 +570,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Business news: Concurent gigant în România pentru Uber și Bolt. Unicornul inDrive intră pe piața locală. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Concurent gigant în România pentru Uber și Bolt. Unicornul inDrive intră pe piața locală",
-      "source": "Profit.ro",
-      "url": "https://www.profit.ro/povesti-cu-profit/exclusiv-cocurent-gigant-romania-uber-bolt-primul-mesaj-indrive-exploram-constant-piete-intreaga-lume-model-afaceri-unic-negociere-tarifului-adr-i-acordat-avizul-tehnic-face-verificari-23015505?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "date": "2026-11-27T22:02:00+00:00",
-      "category": "Bursa & Piete",
-      "summary": "Unicornul inDrive, aplicația de transport operată în Europa de Suol Innovations, își face simțită prezența pe piața din România. După lansarea unei platforme de recrutare a șoferilor, inDrive transmite acum primul său mesaj oficial, poziționându-se ca un competitor direct pentru Uber și Bolt. Compania subliniază că explorează continuu piețe globale unde modelul său unic P2P (de la persoană la persoană) poate oferi curse mai accesibile.",
-      "instagram_caption": "O nouă forță în ridesharing-ul românesc! 🚗✨ Unicornul inDrive, evaluat la miliarde, intră pe piața locală, pregătit să schimbe regulile jocului și să concureze direct cu Uber și Bolt. Cu modelul său inovator P2P (peer-to-peer), promite curse mai accesibile pentru toți. Ești gata să încerci o alternativă? 🤔 Ce crezi despre această nouă opțiune?",
-      "hashtags": [
-        "inDrive",
-        "Romania",
-        "Ridesharing",
-        "Uber",
-        "Bolt",
-        "NEXAS",
-        "TransportUrban",
-        "Inovație"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Bursa & Piete news: Concurent gigant în România pentru Uber și Bolt. Unicornul inDrive intră pe piața locală. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "Plătit cu 7.000 de euro din bani publici, Ionuț Chirilă este apărat de fratele său de la Vocea României: „Ceva s-a pierdut în România”",
@@ -4268,170 +4693,6 @@
       "image_prompt": "Premium editorial photograph for AI & Tech news: Finding faster quantum algorithms with agents and formal verification. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "Uită de somon! Acest pește accesibil e mai benefic și delicios, dar uitat de români",
-      "source": "CSID",
-      "url": "https://www.csid.ro/stiri/pestele-cel-mai-bun-pentru-sanatate-e-mult-mai-benefic-si-delicios-decat-somonul-multi-romani-nu-il-consuma-des-21365717/",
-      "date": "2026-11-23T16:35:05.942904+00:00",
-      "category": "Sanatate",
-      "summary": "Somonul este adesea lăudat ca unul dintre cei mai sănătoși pești. Totuși, există o alternativă mult mai accesibilă și la fel de benefică, plină de nutrienți esențiali pentru organism. Vorbim despre sardine, un aliment simplu, hrănitor și adesea subestimat, care poate depăși somonul în valoare nutritivă și preț. Află de ce ar trebui să le incluzi mai des în dieta ta!",
-      "instagram_caption": "Crezi că somonul e cel mai bun pentru sănătate? 🤔 Ei bine, s-ar putea să fii surprins! Există un pește mult mai accesibil, plin de Omega-3, vitamine și minerale, care poate rivaliza (sau chiar depăși!) somonul. 🐟 Vorbim despre sardine! 🚀 Mulți români le uită, dar ele sunt un superaliment delicios și hrănitor. Descoperă de ce ar trebui să le adaugi în dieta ta și să te bucuri de beneficiile lor incredibile! ✨ Ce părere ai? Le consumi des?",
-      "hashtags": [
-        "sardine",
-        "pestesanatos",
-        "alimentatie",
-        "nutritie",
-        "sanatate",
-        "superaliment",
-        "omega3",
-        "retete"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sanatate news: Peștele cel mai bun pentru sănătate. E mult mai benefic și delicios decât somonul: mulți români nu î. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Alin Nica, fostul șef al PNL Timiș, obține o victorie definitivă împotriva Senatului: decizia ICCJ în cazul revocării sale din CNI",
-      "source": "Digi24",
-      "url": "https://www.digi24.ro/stiri/actualitate/justitie/alin-nica-fostul-sef-al-pnl-timis-obtine-o-victorie-definitiva-impotriva-senatului-decizia-iccj-in-cazul-revocarii-sale-din-cni-4049659",
-      "date": "2026-11-23T16:34:31+00:00",
-      "category": "Romania",
-      "summary": "Alin Nica, actual consilier județean și fost președinte al Consiliului Județean Timiș din partea PNL, a câștigat definitiv procesul intentat Senatului României, după ce a fost revocat, în septembrie 2023, din Consiliul Național de Integritate (CNI). Înalta Curte de Casație și Justiție (ICCJ) a respins recursul Senatului și a menținut decizia Curții de Apel Timișoara, care anulase revocarea.",
-      "instagram_caption": "Alin Nica, fostul șef al PNL Timiș, obține o victorie definitivă împotriva Senatului: decizia ICCJ în cazul revocării sale din CNI\n\nCiteste pe nexas.ro/stiri/",
-      "hashtags": [
-        "#NEXAS",
-        "#Romania",
-        "#StiriRomania",
-        "#Actualitate",
-        "#Breaking"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Romania news: Alin Nica, fostul șef al PNL Timiș, obține o victorie definitivă împotriva Senatului: decizia ICCJ î. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Meta, TikTok și Alți Giganți Social Media, Sub Asalt Legal în SUA: Mii de Procese",
-      "source": "Profit.ro",
-      "url": "https://www.profit.ro/povesti-cu-profit/it-c/facebook-tiktok-si-alte-platforme-de-socializare-online-sunt-vizate-de-mii-de-procese-in-statele-unite-si-platesc-milioane-de-dolari-pentru-fiecare-dintre-acestea-23005925?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "date": "2026-11-23T16:33:00+00:00",
-      "category": "Business",
-      "summary": "Giganții tehnologici Meta (Facebook), TikTok și alte platforme majore de socializare online se confruntă cu o avalanșă de mii de procese în Statele Unite. Această serie extinsă de acțiuni în justiție a fost declanșată de o înfrângere legală semnificativă suferită de una dintre companii la începutul anului, deschizând calea pentru solicitări de despăgubiri substanțiale, estimate la milioane de dolari per caz.",
-      "instagram_caption": "🚨 Giganții social media, sub foc legal în SUA! Meta (Facebook), TikTok și alții se confruntă cu mii de procese, deschizând calea pentru despăgubiri de milioane de dolari după o înfrângere cheie în justiție la începutul anului. Ce impact va avea acest val de litigii asupra viitorului platformelor? 🤔 #SocialMedia #Procese #TikTok #Meta #Facebook #SUA #Tehnologie #Litigii",
-      "hashtags": [
-        "SocialMedia",
-        "Procese",
-        "TikTok",
-        "Meta",
-        "Facebook",
-        "SUA",
-        "Tehnologie",
-        "Litigii"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Business news: Facebook, TikTok și alte platforme de socializare online sunt vizate de mii de procese în Statele Un. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Steaua – Chindia, în desfășurare: Gol spectaculos în Ghencea din inferioritate!",
-      "source": "ProSport",
-      "url": "https://www.prosport.ro/fotbal-intern/liga-2/steaua-chindia-incepe-la-ora-1700-partida-incheie-etapa-14-din-liga-2-si-o-are-ca-favorita-la-victorie-pe-trupa-targovisteana-20575854",
-      "date": "2026-11-23T16:31:34+00:00",
-      "category": "Sport",
-      "summary": "Partida dintre Steaua și Chindia Târgoviște, care încheie etapa 14 din Liga 2, este în plină desfășurare pe stadionul din Ghencea. Un moment cheie s-a înregistrat cu un nou gol marcat de echipa aflată în inferioritate numerică. Deși Chindia Târgoviște era cotată ca favorită la victorie înainte de startul meciului, evenimentele de pe teren aduc surprize.",
-      "instagram_caption": "⚽️ Dramatism total în Liga 2! Meciul dintre Steaua București și Chindia Târgoviște, care încheie etapa 14, e plin de evenimente. Un nou gol a fost marcat chiar în Ghencea, și nu oricum: de echipa aflată în inferioritate numerică! 🤯 Chindia era favorita, dar terenul scrie altă poveste. Fii la curent cu toate detaliile! #Liga2 #Steaua #Chindia #FotbalRomania #Ghencea #Surpriza",
-      "hashtags": [
-        "#Liga2",
-        "#Steaua",
-        "#Chindia",
-        "#FotbalRomania",
-        "#Ghencea",
-        "#Surpriza"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sport news: Steaua – Chindia se joacă ACUM. Un nou gol în Ghencea, din partea echipei care joacă în inferioritat. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Kremlinul avertizează cu escaladarea conflictului după atacul asupra cargoului rus Sparta II în Marea Baltică",
-      "source": "HotNews",
-      "url": "https://hotnews.ro/kremlinul-avertizeaza-asupra-unei-escaladari-a-tensiunilor-dupa-atacarea-cargoului-rus-sparta-ii-in-marea-baltica-2411826",
-      "date": "2026-11-23T16:30:40+00:00",
-      "category": "Romania",
-      "summary": "Rusia a avertizat luni că Războiul din Ucraina ar putea escalada, după ce un cargou rus, Sparta II, a fost atacat sâmbătă în Marea Baltică. Nava a fost avariată și a luat foc, conform relatărilor AFP și News.ro. Kremlinul a declarat că este o „tendință foarte periculoasă să se extindă activitatea teroristă în zona Mării Baltice”, sugerând o extindere a conflictului și a tensiunilor regionale.",
-      "instagram_caption": "Tensiuni crescute în Marea Baltică! 🚨 Rusia avertizează cu o escaladare a conflictului după atacul de sâmbătă asupra cargoului rus Sparta II. Nava a fost avariată și a luat foc, un incident considerat de Kremlin o „tendință foarte periculoasă”. Ce implicații va avea acest eveniment asupra securității regionale? 🤔 Fii la curent cu ultimele știri! 🚢🔥",
-      "hashtags": [
-        "MareaBaltica",
-        "Rusia",
-        "Ucraina",
-        "SpartaII",
-        "Geopolitica",
-        "Conflict",
-        "Escaladare",
-        "StiriNEXAS"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Romania news: Kremlinul avertizează asupra unei escaladări a tensiunilor după atacarea cargoului rus Sparta II în . Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Emoția lui Ștefan Baiaram: Dublă dedicată tatălui, după suferința recentă",
-      "source": "Fanatik",
-      "url": "https://www.fanatik.ro/golurile-lui-baiaram-l-au-emotionat-pana-la-lacrimi-nu-e-simplu-sa-treci-peste-ce-a-simtit-el-21598937",
-      "date": "2026-11-23T16:30:29+00:00",
-      "category": "Sport",
-      "summary": "Atacantul Ștefan Baiaram a marcat o dublă decisivă în meciul UTA - Universitatea Craiova (1-2), impresionând prin dedicarea specială a primului său gol. Fotbalistul i-a adus un omagiu tatălui său, recent trecut printr-un infarct și un AVC, un gest care a stârnit emoții puternice. Prestația remarcabilă a lui Baiaram și dedicația plină de sensibilitate l-au emoționat vizibil pe fostul președinte al clubului, Sorin Cârțu, care a lăudat forța mentală a jucătorului.",
-      "instagram_caption": "O poveste de forță și emoție pe teren! ⚽️ Ștefan Baiaram a strălucit în meciul UTA - Universitatea Craiova, marcând o dublă importantă. Primul gol, o dedicare specială și profundă pentru tatăl său, recent trecut printr-un infarct și un AVC. ❤️ Un gest care a emoționat pe toată lumea, inclusiv pe Sorin Cârțu, impresionat de puterea lui Baiaram de a depăși momentele dificile. Felicitări pentru performanță și pentru inima mare! 🙏 #Fotbal #UniversitateaCraiova #StefanBaiaram #Emotie #Dedicatie #UTA #SuperLiga #NEXAS",
-      "hashtags": [
-        "Fotbal",
-        "UniversitateaCraiova",
-        "StefanBaiaram",
-        "Emotie",
-        "Dedicatie",
-        "UTA",
-        "SuperLiga",
-        "NEXAS"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sport news: Golurile lui Baiaram l-au emoționat până la lacrimi: „Nu e simplu să treci peste ce a simțit el”. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Casa Albă: Trump, implicat „total” în reinstalarea CEO-ului Nvidia, Jensen Huang",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/policy/1040096/trump-nvidia-jensen-huang-reinstated",
-      "date": "2026-11-23T16:30:11+00:00",
-      "category": "AI & Tech",
-      "summary": "Părea evident că președintele Donald Trump a jucat un rol în reinstalarea lui Jensen Huang în funcția de CEO al Nvidia – iar acum Casa Albă se asigură că toată lumea știe acest lucru. Directorul de comunicare al Casei Albe, Steven Cheung, a declarat într-un comunicat: „Președintele Trump a fost total implicat, iar aceasta este o decizie excelentă a consiliului de administrație al NVIDIA”.",
-      "instagram_caption": "Casa Albă anunță cu mândrie implicarea „totală” a lui Donald Trump în reinstalarea lui Jensen Huang ca CEO al Nvidia! 🏛️ Această veste vine direct de la directorul de comunicare Steven Cheung, care subliniază rolul esențial al fostului președinte. Ce impact va avea asta asupra gigantului tech? 🤔 #Nvidia #Trump #JensenHuang #TechNews #CasaAlbă #AI",
-      "hashtags": [
-        "#Nvidia",
-        "#Trump",
-        "#JensenHuang",
-        "#CasaAlbă",
-        "#AITech",
-        "#StiriTech",
-        "#PoliticaSiTech"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for AI & Tech news: White House brags that Trump was ‘totally involved’ in getting Jensen reinstated. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "ColorOS 17 primește noi funcții în noiembrie: OPPO îmbunătățește Photos, AI și integrarea cu PC",
-      "source": "Google News Tech",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTNEcko0UGZUWkpXY2p0SUZIOWNwZEdJNWhFUjRxME51d0hBdzdodlFJMUhaVkNod3R2NXJKS21adHlmVlVjWVptek5PaHk0TE1hWEtXa2NaVld3M3R6UVEzMXZacHlrLWx5WkZLaTNueC1uQXJHWmstc1dyc3BVMlBZLW9uTFpKUlZNNjB2eDM0NlNLT2dKWUFscTNtMWZWaGxKeC1xRXZjZw?oc=5",
-      "date": "2026-11-23T16:27:08+00:00",
-      "category": "AI & Tech",
-      "summary": "ColorOS 17 primește o serie de noi funcții prin actualizarea din noiembrie. OPPO aduce îmbunătățiri semnificative aplicației Photos, optimizând gestionarea și editarea imaginilor. Sunt extinse capacitățile funcțiilor bazate pe inteligență artificială, oferind o experiență mai fluidă și personalizată. Integrarea cu PC-ul este consolidată, facilitând o colaborare mai bună între smartphone-urile OPPO și computere. Aceste actualizări contribuie la o productivitate sporită și o experiență de utilizare îmbunătățită.",
-      "instagram_caption": "Pregătește-te pentru o experiență mai inteligentă! 🚀 ColorOS 17 primește actualizarea din noiembrie, aducând o mulțime de funcții noi. OPPO a îmbunătățit aplicația Photos pentru o editare mai ușoară, a extins capacitățile AI pentru o personalizare sporită și a optimizat integrarea cu PC-ul pentru o productivitate maximă. Ce funcție te entuziasmează cel mai mult? Spune-ne în comentarii! 👇 #ColorOS17 #OPPO #Update #AI #TechNews #NEXAS",
-      "hashtags": [
-        "#ColorOS17",
-        "#OPPO",
-        "#ActualizareSoftware",
-        "#FunctiiNoi",
-        "#AI",
-        "#Tehnologie",
-        "#IntegrarePC",
-        "#AplicatiePhotos",
-        "#Smartfon",
-        "#NEXAS"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for AI & Tech news: ColorOS 17 primește noi funcții prin actualizarea din noiembrie; OPPO îmbunătățește aplicația Photos. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
       "title": "Braskem, creditorii ajung la o înțelegere pentru reorganizarea datoriilor în afara judiciar",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-11-23/braskem-creditors-reach-deal-on-out-of-court-debt-revamp",
@@ -4449,83 +4710,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Bursa & Piete news: Braskem, Creditors Reach Deal on Out-of-Court Debt Revamp. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Sepsi - Rapid | LIVE 20:00 DGS 1: Gazdele, fortăreață impenetrabilă acasă?",
-      "source": "DigiSport",
-      "url": "https://www.digisport.ro/fotbal/liga-1/sepsi-rapid-live-video-2000-dgs-1-covasnenii-palmares-net-favorabil-in-fata-giulestenilor-pe-teren-propriu-4619157",
-      "date": "2026-11-23T16:21:42+00:00",
-      "category": "Sport",
-      "summary": "Sepsi Sfântu Gheorghe și Rapid București se întâlnesc astăzi într-un meci crucial, transmis LIVE VIDEO de la ora 20:00, pe Digi Sport 1. Partida are loc pe terenul covăsnenilor, unde statistica indică un palmares net favorabil gazdelor în fața giuleștenilor. Rămâne de văzut dacă Rapid va reuși să spargă această fortăreață sau Sepsi își va consolida supremația pe teren propriu. Pregătiți-vă pentru un duel intens!",
-      "instagram_caption": "Meci de foc azi! 🔥 Sepsi Sfântu Gheorghe și Rapid București se duelează LIVE VIDEO de la ora 20:00, pe Digi Sport 1! ⚽️ Atenție la statistici: Sepsi are un palmares DOMINANT acasă împotriva giuleștenilor. Va reuși Rapid să spargă gheața și să învingă în fortăreața Covasnei, sau gazdele își vor menține supremația? Nu ratați un spectacol garantat! Cine crezi că va câștiga? 👇 #SepsiRapid #SuperLiga #FotbalRomania #LiveMatch #DGS1",
-      "hashtags": [
-        "#SepsiRapid",
-        "#SuperLiga",
-        "#FotbalRomania",
-        "#LiveFotbal",
-        "#DGS1"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sport news: Sepsi - Rapid | LIVE VIDEO 20:00, DGS 1. Echipele. Covăsnenii, palmares net favorabil în fața giuleș. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Rusia investește peste 500 de milioane de euro în două feriboturi pentru Kaliningrad",
-      "source": "G4Media",
-      "url": "https://www.g4media.ro/rusia-investeste-peste-500-de-milioane-de-euro-in-doua-feriboturi-pentru-kaliningrad.html",
-      "date": "2026-11-23T16:20:58+00:00",
-      "category": "Romania",
-      "summary": "Rusia va aloca 47 de miliarde de ruble, echivalentul a peste 500 de milioane de euro, pentru construirea a două feriboturi de mare capacitate. Anunțul, făcut de premierul Mihail Mișustin, vizează aprovizionarea exclavei Kaliningrad și asigurarea continuității transporturilor către această regiune rusă strategică de la Marea Baltică, conform Reuters.",
-      "instagram_caption": "🇷🇺 Rusia investește masiv! Peste 500 de milioane de euro (47 miliarde de ruble) vor fi alocate pentru construirea a două feriboturi de mare capacitate. 🚢 Acestea sunt esențiale pentru aprovizionarea exclavei Kaliningrad, o regiune rusă strategică la Marea Baltică. Premierul Mihail Mișustin a subliniat importanța asigurării continuității transporturilor. O mișcare strategică? 🧐 #Rusia #Kaliningrad #Investitii #TransportMaritim #Geopolitica",
-      "hashtags": [
-        "Rusia",
-        "Kaliningrad",
-        "Investitii",
-        "TransportMaritim",
-        "Geopolitica"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Romania news: Rusia investește peste 500 de milioane de euro în două feriboturi pentru Kaliningrad. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "CrowdStrike va achiziționa Zscaler pentru 44 de miliarde de dolari",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/",
-      "date": "2026-11-23T16:20:11+00:00",
-      "category": "AI & Tech",
-      "summary": "Gigantul de securitate cibernetică CrowdStrike a declarat că achiziția Zscaler, un furnizor de produse zero-trust pentru companiile mari, va pregăti mai bine clienții pentru utilizarea agenților AI.",
-      "instagram_caption": "🚨 Știre de ultimă oră! CrowdStrike achiziționează Zscaler pentru 44 de miliarde de dolari! 🚀 Această mega-afacere va integra produsele zero-trust ale Zscaler, pregătind mai bine clienții gigantului de securitate cibernetică pentru utilizarea agenților AI. Un pas strategic crucial pentru viitorul tehnologiei! 💡 Ce impact va avea această fuziune? 👇",
-      "hashtags": [
-        "CrowdStrike",
-        "Zscaler",
-        "AchizițieTech",
-        "SecuritateCibernetică",
-        "AIAgenți",
-        "ZeroTrust",
-        "InovațieTech",
-        "NEXAS"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for AI & Tech news: CrowdStrike to acquire Zscaler for $44 billion. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Inflația a șters câștigurile proprietarilor din 18 piețe imobiliare majore ale lumii",
-      "source": "Forbes Romania",
-      "url": "https://www.forbes.ro/inflatia-a-sters-castigurile-proprietarilor-din-18-piete-imobiliare-majore-ale-lumii-533429",
-      "date": "2026-11-23T16:17:57+00:00",
-      "category": "Business",
-      "summary": "Inflația a anulat câștigurile proprietarilor în 18 piețe imobiliare majore la nivel global, inclusiv în economii dezvoltate precum Finlanda, Franța, Canada și Marea Britanie. Piața rezidențială globală traversează o perioadă complexă. Deși în multe țări prețurile afișate ale proprietăților continuă să crească, randamentele reale obținute de proprietari sunt erodate semnificativ de inflație, prezentând o imagine diferită a valorii investițiilor. Acest fenomen subliniază impactul macroeconomic asupra activelor imobiliare.",
-      "instagram_caption": "Știri imobiliare importante! 🏡 Inflația a șters, practic, câștigurile proprietarilor în 18 piețe majore ale lumii, inclusiv în țări dezvoltate ca Finlanda, Franța, Canada și Marea Britanie. 📉 Deși prețurile nominale par să crească, randamentele reale sunt afectate. Ce înseamnă asta pentru investițiile tale? 📊 Află mai multe despre impactul inflației asupra pieței rezidențiale. #Imobiliare #Inflatie #Investitii #Economie #NEXAS",
-      "hashtags": [
-        "#Imobiliare",
-        "#Inflatie",
-        "#Investitii",
-        "#Economie",
-        "#PiataImobiliara",
-        "#RandamenteReale",
-        "#NEXAS"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Business news: Inflația a șters câștigurile proprietarilor din 18 piețe imobiliare majore ale lumii. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "Noul documentar NASA+: Călătoria sondei Europa Clipper spre adâncurile spațiului",
@@ -4582,125 +4766,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for International news: After Japan's APEC snub, what's next for its China ties?. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Timișoara construiește un nou pod peste Bega, investiție de 96 milioane lei",
-      "source": "Ziarul Financiar",
-      "url": "https://www.zf.ro/zf-transilvania/primaria-timisoara-investeste-96-mil-lei-in-construirea-unui-nou-pod-peste-raul-bega-23287670",
-      "date": "2026-11-23T15:46:36+00:00",
-      "category": "Business",
-      "summary": "Primăria Timișoara a anunțat o investiție semnificativă de 96 de milioane de lei destinată construcției unui nou pod peste râul Bega. Acest proiect de infrastructură este esențial pentru dezvoltarea urbană și va contribui la fluidizarea traficului, oferind o nouă legătură vitală pentru locuitorii orașului. Noul pod va îmbunătăți conectivitatea în zonă, facilitând accesul și mobilitatea.",
-      "instagram_caption": "Timișoara se pregătește de un proiect de anvergură! 🌉 Primăria orașului investește 96 de milioane de lei pentru construirea unui nou pod modern peste râul Bega. O veste excelentă pentru infrastructură și fluidizarea traficului! 🚗💨 Această investiție majoră va aduce beneficii semnificative pentru toți locuitorii, îmbunătățind conectivitatea și mobilitatea urbană. Suntem nerăbdători să vedem rezultatele! ✨",
-      "hashtags": [
-        "#Timisoara",
-        "#Investitii",
-        "#PodBega",
-        "#Infrastructura",
-        "#DezvoltareUrbana",
-        "#ProiecteTimisoara",
-        "#OrasulPeBega",
-        "#MobilitateUrbana"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Business news: Primăria Timişoara investeşte 96 mil. lei în construirea unui nou pod peste râul Bega. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Zelenski: Nava de război rusă, lovită de drone ucrainene în Libia",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-23T15:41:23+00:00",
-      "category": "International",
-      "summary": "Kremlinul a emis un avertisment privind o 'escaladare a tensiunilor în regiune', însă a refuzat să ofere un comentariu direct cu privire la atacurile raportate în Libia.",
-      "instagram_caption": "Zelenski a anunțat că o navă de război rusească a fost lovită de drone ucrainene în Libia! 💥 Un eveniment major care atrage atenția lumii. Kremlinul a reacționat, avertizând asupra unei \"escaladări a tensiunilor în regiune\", dar a evitat să comenteze direct atacurile. 🤔 Ce consecințe vor avea aceste evenimente? Rămâi informat cu NEXAS! Sursa: BBC World.",
-      "hashtags": [
-        "#NEXAS",
-        "#Stiri",
-        "#International",
-        "#Ucraina",
-        "#Rusia",
-        "#Libia",
-        "#Drone"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for International news: Russian warship hit by Ukrainian drones in Libya, Zelensky says. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Soldați israelieni agresează un palestinian în timpul unui raid la domiciliu",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/23/israeli-soldiers-assault-palestinian-after-raiding-his-home?traffic_source=rss",
-      "date": "2026-11-23T15:40:15+00:00",
-      "category": "International",
-      "summary": "Forțele israeliene au agresat un bărbat palestinian în timpul unui raid efectuat la locuința sa din Cisiordania ocupată. Acest incident, raportat de Al Jazeera, a avut loc în contextul tensiunilor și operațiunilor militare continue din regiune. Evenimentul subliniază complexitatea situației din teritoriile palestiniene și impactul acesteia asupra populației civile.",
-      "instagram_caption": "Tensiuni în Cisiordania ocupată: Forțele israeliene au agresat un bărbat palestinian în timpul unui raid la domiciliu. 🏡 Incidentul, raportat de Al Jazeera, evidențiază situația delicată din regiune și impactul operațiunilor asupra civililor. Rămâneți conectați la NEXAS pentru cele mai noi știri internaționale. 🌐 #Cisiordania #Palestina #Israel #Conflict #StiriInternationale #AlJazeera",
-      "hashtags": [
-        "#Cisiordania",
-        "#Palestina",
-        "#Israel",
-        "#Conflict",
-        "#StiriInternationale",
-        "#AlJazeera"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for International news: Israeli soldiers assault Palestinian after raiding his home. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "ARCE lansează seria de webinarii 'Surgical Excellence Program' pentru chirurgia colorectală",
-      "source": "Google Sanatate",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdlcxOXVxMzFHVWN2RjdQa1ZEX3diTUx4SnZmQ19qR2V5ODBfeXNVOVhJZmlnSUdKZmRaM0V3b0lvUnZ5ZllHZWFUbEhTV2NxRFhMRklfVUtONWVONlRqZ1ktakg0c19VdFl4QmdOc3RkNWZPblhaSkxodW43VlZtMG1ycWptSTdxeUVYeEJTQkctRFNlS3ktQjdLRFZJQjJoVFZiMVZaRW00c3N4SHN4R2k0RlNiamQ2M3hBa2h5RlU?oc=5",
-      "date": "2026-11-23T14:45:08+00:00",
-      "category": "Sanatate",
-      "summary": "Asociația Română de Chirurgie Endoscopică (ARCE) anunță lansarea 'Surgical Excellence Program', o serie de webinarii inovatoare dedicate aprofundării tehnicilor și practicilor în chirurgia colorectală. Inițiativa își propune să ofere profesioniștilor din domeniu o platformă de educație continuă și schimb de experiență, contribuind la creșterea standardelor medicale în România. Programul va acoperi aspecte esențiale și cele mai noi abordări în domeniu.",
-      "instagram_caption": "Descoperă viitorul chirurgiei colorectale! 👨‍⚕️ ARCE lansează 'Surgical Excellence Program', o serie de webinarii esențiale pentru profesioniștii din medicină. 🧠 Află cele mai noi tehnici și abordări direct de la experți, contribuind la excelența medicală în România. 🇷🇴 Nu rata ocazia de a te dezvolta!",
-      "hashtags": [
-        "ARCE",
-        "ChirurgieColorectala",
-        "SurgicalExcellenceProgram",
-        "WebinariiMedicale",
-        "EducatieMedicala",
-        "Sanatate",
-        "Medicina",
-        "Chirurgie"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sanatate news: ARCE lansează seria de webinarii Surgical Excellence Program, dedicată chirurgiei colorectale - Medi. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Finanțare extinsă pentru 6 spitale și noi proceduri medicale, anunță Alexandru Rogobete",
-      "source": "Mediafax",
-      "url": "https://www.mediafax.ro/sanatate/sase-spitale-din-romania-vor-beneficia-de-finantare-extinsa-pentru-tratamente-medicale-alexandru-rogobete-anunta-si-noi-proceduri-pentru-pacientii-cu-afectiuni-grave-23847990",
-      "date": "2026-11-23T14:21:17+00:00",
-      "category": "Sanatate",
-      "summary": "Ministerul Sănătății a anunțat, luni, 23 noiembrie, propuneri de extindere a finanțării tratamentelor medicale pentru șase spitale din România. Demersurile, publicate în transparență decizională, vizează și introducerea unor noi proceduri vitale pentru pacienții cu afecțiuni grave. Această inițiativă urmărește îmbunătățirea accesului la îngrijiri medicale specializate și adaptate nevoilor complexe ale pacienților.",
-      "instagram_caption": "Vești excelente din sănătate! 🏥 Ministerul Sănătății, prin vocea lui Alexandru Rogobete, a anunțat extinderea finanțării pentru tratamente medicale în 6 spitale din România. Se introduc și noi proceduri cruciale pentru pacienții cu afecțiuni grave. Un pas important pentru un sistem medical mai bun și mai accesibil! #Sanatate #Romania #Spitale #Finantare #MinisterulSanatatii #TratamenteMedicale #NEXAS",
-      "hashtags": [
-        "Sanatate",
-        "Romania",
-        "Spitale",
-        "Finantare",
-        "MinisterulSanatatii",
-        "TratamenteMedicale",
-        "NEXAS"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sanatate news: Șase spitale din România vor beneficia de finanțare extinsă pentru tratamente medicale. Alexandru Ro. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Tratament nou pentru boli gingivale: elimină bacteriile rele, cruță pe cele bune",
-      "source": "Science Daily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261123005356.htm",
-      "date": "2026-11-23T11:55:17+00:00",
-      "category": "Stiinta",
-      "summary": "Cercetătorii din Japonia au dezvoltat un tratament inovator pentru bolile gingivale, care utilizează anticorpi din gălbenuș de ou și lumină în infraroșu apropiat pentru a distruge bacteriile dăunătoare, fără a afecta microbii benefici. Spre deosebire de tratamentele convenționale, această abordare menține echilibrul bacterian natural al gurii și protejează celulele gingivale sănătoase. Testele pe șoareci au arătat o reducere semnificativă a pierderii osoase asociate cu parodontoza, o cauză majoră a pierderii dinților.",
-      "instagram_caption": "O inovație fantastică în tratamentul bolilor gingivale! 🦷 Cercetătorii japonezi au creat o metodă care distruge bacteriile rele cu anticorpi din gălbenuș de ou și lumină infraroșu, fără a afecta bacteriile bune. ✨ Aceasta menține echilibrul natural al gurii și protejează gingiile sănătoase, oferind speranță împotriva parodontozei și a pierderii dinților. Un viitor mai luminos pentru sănătatea orală! #NEXAS #SanatateOrala #Inovatie #Parodontoza #Stiinta",
-      "hashtags": [
-        "NEXAS",
-        "SanatateOrala",
-        "Inovatie",
-        "Parodontoza",
-        "Stiinta"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Stiinta news: New gum disease treatment kills bad bacteria while sparing the good. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "Britney Spears, atac la foștii iubiți: „Toți mi-au zis să-mi operez fruntea!”",
@@ -4761,24 +4826,6 @@
       "image_prompt": "Premium editorial photograph for Entertainment news: Una dintre cele mai de succes francize S.F. din istorie s-a întors în forță, cu noul film prolog pe . Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "Liverpool 4-0 Manchester United: Cinci lucruri cheie pentru Pochettino",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/sports/2026/11/22/liverpool-4-0-manchester-united-the-key-takeaways-for-pochettino?traffic_source=rss",
-      "date": "2026-11-22T20:04:12+00:00",
-      "category": "International",
-      "summary": "United a suferit cel mai rău rezultat al unui nou manager în ultimii 100 de ani, când Liverpool trece pe lângă echipa lui Mauricio Pochettino.",
-      "instagram_caption": "Liverpool 4-0 Manchester United: Five key takeaways for Pochettino\n\nCiteste pe nexas.ro/stiri/",
-      "hashtags": [
-        "#NEXAS",
-        "#International",
-        "#StiriMondiale",
-        "#Lume",
-        "#Breaking"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for International news: Liverpool 4-0 Manchester United: Five key takeaways for Pochettino. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
       "title": "Tranzacția preferată a pieței obligațiunilor pentru majorările Fed, tulburată de retragerea acțiunilor",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-11-22/bond-market-s-go-to-trade-for-fed-hikes-roiled-by-stocks-retreat",
@@ -4800,24 +4847,6 @@
       "image_prompt": "Premium editorial photograph for Bursa & Piete news: Bond Market’s Go-To Trade for Fed Hikes Roiled by Stocks Retreat. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "65 de ani de zbor spațial uman la NASA Johnson",
-      "source": "NASA News",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/65-years-of-human-spaceflight-at-nasa-johnson/",
-      "date": "2026-11-22T19:13:25+00:00",
-      "category": "Stiinta",
-      "summary": "Timp de 65 de ani, Centrul Spațial Johnson din Houston a contribuit la modelarea zborului spațial uman, de la misiunile Gemini care au demonstrat tehnicile de întâlnire și andocare necesare pentru Apollo până la cercetările efectuate la bordul Stației Spațiale Internaționale, care a susținut o prezență umană continuă de mai bine de 26 de ani. Astăzi, echipele Johnson pregătesc echipaje și […]",
-      "instagram_caption": "65 Years of Human Spaceflight at NASA Johnson\n\nCiteste pe nexas.ro/stiri/",
-      "hashtags": [
-        "#NEXAS",
-        "#Stiinta",
-        "#Science",
-        "#Descoperiri",
-        "#Inovatie"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Stiinta news: 65 Years of Human Spaceflight at NASA Johnson. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
       "title": "Nicole Cherry o readuce pe Maria Tănase în atenția noii generații: „Muzica ei este o poveste trăită” - HotNews.ro",
       "source": "Google Ent",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdXUtZ29qYWNLUUd1VWwyWl80Xy1IZTNheDE0RUVpN1ZTZDg3dGxhY2hXUnR1aEFqSXpaMC10MHhCaU9WNGZrTXNqOGFaUFJ4YmxzYV91VlRmR3BBajBaUEhkVGgxSnRDT3FBelNYTWtFVDhzbWh4MEJoTkh4OEtiNmhzOU1IdzVvN3hQZ1BBWWRnUF9mc2hQbzdpQmdSRmtXNUhDVUdXOF9vYWJNQ1VQOUd5Q0lRYzUtdkJLMl9QMm5xQQ?oc=5",
@@ -4834,24 +4863,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Entertainment news: Nicole Cherry o readuce pe Maria Tănase în atenția noii generații: „Muzica ei este o poveste trăită”. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Cum funcționează „pădurea invizibilă”: bacteriile care ne protejează de infecții și legătura lor cu fertilitatea",
-      "source": "Descopera Ro",
-      "url": "https://www.descopera.ro/stiinta/21160282-cum-functioneaza-padurea-invizibila-bacteriile-care-ne-protejeaza-de-infectii-si-legatura-lor-cu-fertilitatea",
-      "date": "2026-11-22T18:00:23+00:00",
-      "category": "Stiinta",
-      "summary": "În interiorul vaginului există un ecosistem discret, dar complex, alcătuit din comunități de bacterii, fungi și virusuri care interacționează și concurează pentru resurse și spațiu. Deși invizibil, acest univers microbian are un rol important în […] Articolul Cum funcționează „pădurea invizibilă”: bacteriile care ne protejează de infecții și legătura lor cu fertilitatea apare prima dată în Descopera .",
-      "instagram_caption": "Cum funcționează „pădurea invizibilă”: bacteriile care ne protejează de infecții și legătura lor cu fertilitatea\n\nCiteste pe nexas.ro/stiri/",
-      "hashtags": [
-        "#NEXAS",
-        "#Stiinta",
-        "#Science",
-        "#Descoperiri",
-        "#Inovatie"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Stiinta news: Cum funcționează „pădurea invizibilă”: bacteriile care ne protejează de infecții și legătura lor cu . Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "Articole de Top Azi: Recomandările nwradu.blog pentru 22 noiembrie 2026",
@@ -5163,25 +5174,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Bursa & Piete news: Colette Kress, CEO-ul interimar de la Nvidia, se pregăteşte să dea piept cu giganţii de pe Wall Stre. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Kazahstanul a acordat împrumuturi de peste 1 miliard de dolari unui magnat emergent al metalului",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-17/kazakhstan-has-given-over-1-billion-of-loans-lending-to-emerging-metal-tycoon",
-      "date": "2026-11-17T14:55:48+00:00",
-      "category": "Bursa & Piete",
-      "summary": "Holdingul de investiții kazah Baiterek a împrumutat peste 1 miliard de dolari două companii miniere conduse de Nurlan Artykbayev, subliniind sprijinul de stat oferit oamenilor de afaceri care au devenit proeminenti sub președintele Kassym-Jomart Tokayev.",
-      "instagram_caption": "Kazakhstan Has Given Over $1 Billion of Loans Lending to emerging metal tycoon\n\nCiteste pe nexas.ro/stiri/",
-      "hashtags": [
-        "#NEXAS",
-        "#Bursa",
-        "#Piete",
-        "#Investitii",
-        "#Finance",
-        "#BVB"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Bursa & Piete news: Kazakhstan Has Given Over $1 Billion of Loans Lending to emerging metal tycoon. Professional photorealistic style. No text, no logos, no watermarks."
     }
   ]
 }
