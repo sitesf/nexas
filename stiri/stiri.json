@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T21:35:27.208232+00:00",
+  "updated_at": "2026-12-07T17:43:53.307749+00:00",
   "run_log": {
     "AI & Tech": 3,
     "Sport": 3,
@@ -12,6 +12,504 @@
     "Bursa & Piete": 3
   },
   "items": [
+    {
+      "title": "Luca Niculescu: Ordonanța privind taxele locale va fi reanalizată",
+      "source": "Digi24",
+      "url": "https://www.digi24.ro/stiri/actualitate/anuntul-lui-luca-niculescu-privind-ordonanta-care-indexeaza-taxele-locale-vom-reveni-asupra-acestui-act-normativ-4069533",
+      "date": "2026-12-07T17:40:50+00:00",
+      "category": "Romania",
+      "summary": "Premierul a anunțat luni seară, 7 decembrie, că a cerut secretarului general al Guvernului să nu trimită la Monitorul Oficial ordonanța care indexează taxele locale cu inflația. Executivul va reveni asupra acestui act normativ pentru modificări.",
+      "instagram_caption": "Guvernul pune pe pauză ordonanța care indexează taxele locale cu inflația! Premierul Luca Niculescu a anunțat că actul normativ nu va fi trimis momentan la Monitorul Oficial și se va reveni asupra lui. 🛑📉 Ce părere ai despre această decizie? Spune-ne în comentarii! 👇",
+      "hashtags": [
+        "NEXAS",
+        "StiriRomania",
+        "TaxeLocale",
+        "Guvern",
+        "Economie"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Romania news: Anunțul lui Luca Niculescu privind ordonanța care indexează taxele locale: „Vom reveni asupra acestu. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Frații Cămătaru și alți interlopi, eliberați din arest preventiv",
+      "source": "G4Media",
+      "url": "https://www.g4media.ro/clanul-camatarilor-plasati-eliberati-din-arest-si-plasati-sub-control-judiciar.html",
+      "date": "2026-12-07T17:40:26+00:00",
+      "category": "Romania",
+      "summary": "Curtea de Apel București a decis eliberarea din arestul preventiv a fraților Cămătaru și a mai multor membri ai clanului lor, aceștia fiind plasați sub control judiciar. Decizia a fost pronunțată recent, iar autoritățile continuă procedurile în acest caz. Sursă: G4Media.",
+      "instagram_caption": "⚖️ Frații Cămătaru și mai mulți membri ai clanului lor au fost eliberați din arestul preventiv! Decizia a fost luată de Curtea de Apel București, care a dispus plasarea acestora sub control judiciar. Rămâneți pe NEXAS pentru a afla cele mai noi informații despre acest caz. 📰👇 #NEXAS #Stiri #Justitie #Romania",
+      "hashtags": [
+        "NEXAS",
+        "Stiri",
+        "Justitie",
+        "Romania",
+        "Camatarii"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Romania news: Clanul Cămătarilor, plasați eliberați din arest și plasați sub control judiciar. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Start-up-ul românesc DesignVerse, susţinut de finanţări de circa 6 mil. dolari, a lansat o aplicaţie pentru Mac prin care managerii de produs şi designerii pot modifica software-ul companiei cu ajutorul AI, după aceleaşi reguli ca programatorii",
+      "source": "Ziarul Financiar",
+      "url": "https://www.zf.ro/business-hi-tech/start-up-ul-romanesc-designverse-sustinut-finantari-circa-6-mil-dolari-lansat-aplicatie-mac-managerii-produs-designerii-pot-modifica-software-ul-companiei-ajutorul-dupa-aceleasi-reguli-programatorii-23297323",
+      "date": "2026-12-07T17:39:59+00:00",
+      "category": "Bursa & Piete",
+      "summary": "DesignVerse, start-up românesc care dezvoltă o platformă de programare cu inteligenţă artificială pentru companii mari, a lansat o aplicaţie pentru Mac prin care managerii de produs, analiştii de business şi designerii pot lucra direct pe software-ul existent al unei organizaţii, folosind aceeaşi bază de cod, aceleaşi informaţii despre companie şi aceleaşi standarde tehnice ca programatorii. Aplicaţia funcţionează al",
+      "instagram_caption": "Start-up-ul românesc DesignVerse, susţinut de finanţări de circa 6 mil. dolari, a lansat o aplicaţie pentru Mac prin care managerii de produs şi designerii pot modifica software-ul companiei cu ajutorul AI, după aceleaşi reguli ca programatorii\n\nCiteste pe nexas.ro/stiri/",
+      "hashtags": [
+        "#NEXAS",
+        "#Bursa",
+        "#Piete",
+        "#Investitii",
+        "#Finance",
+        "#BVB"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Bursa & Piete news: Start-up-ul românesc DesignVerse, susţinut de finanţări de circa 6 mil. dolari, a lansat o aplicaţie. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Zodiile care scapă de griji financiare în perioada 7-13 decembrie",
+      "source": "CSID",
+      "url": "https://www.csid.ro/lifestyle/horoscop/21373100-21373100/",
+      "date": "2026-12-07T17:39:25.145667+00:00",
+      "category": "Sanatate",
+      "summary": "Săptămâna 7-13 decembrie 2026 aduce vești bune pentru trei zodii afectate recent de probleme cu banii. Deși facturile, ratele și cheltuielile neprevăzute le-au dat planurile peste cap, situația începe să se îmbunătățească, iar soluțiile financiare apar chiar înainte de Crăciun.",
+      "instagram_caption": "🎄 Veste mare pentru trei zodii! În perioada 7-13 decembrie 2026, problemele financiare încep să își găsească rezolvarea chiar înainte de Crăciun. Scapi de stresul ratelor și al cheltuieli neprevăzute! ✨ Vezi în articol despre ce nativi este vorba. 💸",
+      "hashtags": [
+        "zodii",
+        "bani",
+        "horoscop",
+        "craciun",
+        "finante",
+        "nexas"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sanatate news: Zodiile care scapă de cheltuieli majore în perioada 7-13 decembrie. Apar soluții financiare chiar în. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Compania românească Autonom, studiu de caz la Harvard Business School",
+      "source": "HotNews",
+      "url": "https://hotnews.ro/foto-companie-romaneasca-ajunge-studiu-de-caz-la-harvard-business-school-profesorul-boris-groysberg-a-publicat-despre-autonom-o-lucrare-dupa-ce-o-echipa-de-la-harvard-a-intervievat-unu-la-unu-peste-2-2424937",
+      "date": "2026-12-07T17:37:52+00:00",
+      "category": "Romania",
+      "summary": "Povestea companiei românești Autonom a devenit studiu de caz la prestigioasa Harvard Business School, anunță co-fondatorul Marius Ștefan. Profesorul Boris Groysberg a publicat lucrarea „Autonom and the AI Journey: «Evolve Daily»”, după ce o echipă Harvard a intervievat peste 20 de angajați pe parcursul unui an.",
+      "instagram_caption": "O companie românească a ajuns studiu de caz la Harvard Business School! 🎓 Autonom, afacerea antreprenorială de mobilitate, este subiectul lucrării semnate de profesorul Boris Groysberg, intitulată „Autonom and the AI Journey: «Evolve Daily»”. O recunoaștere meritată pentru mediul de afaceri din România! 🚀💼 #Autonom #Harvard #Business #Romania",
+      "hashtags": [
+        "Autonom",
+        "Harvard",
+        "Business",
+        "Romania",
+        "StudiuDeCaz"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Romania news: FOTO Companie românească ajunge studiu de caz la Harvard Business School. Profesorul Boris Groysberg. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Campionatul European de handbal feminin 2026, LIVE BLOG. Scor şoc în Slovenia – Muntenegru, meciul care poate trimite Ungaria acasă! Cartonaş roşu în repriza a doua",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.ro/campionatul-european-handbal-feminin-2026-live-blog-21605608",
+      "date": "2026-12-07T17:32:28+00:00",
+      "category": "Sport",
+      "summary": "Campionatul European de handbal feminin 2026, LIVE BLOG. Program complet, rezultate, clasamente actualizate, meciurile României și informații despre transmisiunile TV.",
+      "instagram_caption": "Campionatul European de handbal feminin 2026, LIVE BLOG. Scor şoc în Slovenia – Muntenegru, meciul care poate trimite Ungaria acasă! Cartonaş roşu în repriza a doua\n\nCiteste pe nexas.ro/stiri/",
+      "hashtags": [
+        "#NEXAS",
+        "#Sport",
+        "#Fotbal",
+        "#Romania",
+        "#Campionat"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sport news: Campionatul European de handbal feminin 2026, LIVE BLOG. Scor şoc în Slovenia – Muntenegru, meciul c. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Explicațiile lui Florin Maxim după ce Corvinul a terminat în 10 jucători",
+      "source": "DigiSport",
+      "url": "https://www.digisport.ro/fotbal/liga-1/florin-maxim-a-venit-cu-explicatii-dupa-ce-corvinul-a-terminat-in-10-jucatori-meciul-cu-sepsi-4647267",
+      "date": "2026-12-07T17:23:13+00:00",
+      "category": "Sport",
+      "summary": "Antrenorul Florin Maxim a ofeirt explicații clare după ce Corvinul Hunedoara a încheiat meciul disputat împotriva celor de la Sepsi Sfântu Gheorghe cu un om mai puțin pe teren. Tehnicianul a analizat evoluția echipei și momentele cheie care au dus la această situație în partida din Cupa României.",
+      "instagram_caption": "⚽️ Antrenorul Florin Maxim a explicat situația dificilă prin care a trecut Corvinul Hunedoara, după ce echipa a terminat meciul cu Sepsi în 10 oameni. Află toate detaliile și declarațiile tehnicianului pe NEXAS! 📲🇷🇴",
+      "hashtags": [
+        "Corvinul",
+        "FlorinMaxim",
+        "Sepsi",
+        "FotbalRomanesc",
+        "NEXAS"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sport news: Florin Maxim a venit cu explicații, după ce Corvinul a terminat în 10 jucători meciul cu Sepsi. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Guineea reanalizează acordul de 20 miliarde $ cu China pentru bauxită",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/guinea-reviews-20-billion-china-loans-for-bauxite-deal",
+      "date": "2026-12-07T17:23:07+00:00",
+      "category": "Bursa & Piete",
+      "summary": "Guineea a început reevaluarea unui acord de 20 de miliarde de dolari cu China. Înțelegerea oferă companiilor chineze acces la zăcăminte de bauxită în schimbul finanțării unor proiecte majore de infrastructură în această națiune din Africa de Vest. Sursa: Bloomberg.",
+      "instagram_caption": "🇬🇳 Guineea reanalizează megaproiectul de 20 miliarde $ cu China! Acordul vizează accesul la bauxită contra finanțării infrastructurii. Ce urmează pentru piața globală? 📉📈 Află detaliile pe NEXAS! #Guineea #China #Bursa #Economie #NEXAS",
+      "hashtags": [
+        "Guineea",
+        "China",
+        "Bursa",
+        "Economie",
+        "NEXAS"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Bursa & Piete news: Guinea Reviews $20 Billion China Loans-for-Bauxite Deal. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Campioană mondială și chirurg, ajunsă să trăiască într-o rulotă",
+      "source": "ProSport",
+      "url": "https://www.prosport.ro/diverse/a-fost-campioana-mondiala-si-medic-chirurg-dar-a-dat-faliment-si-a-vandut-medalia-si-a-ajuns-sa-traiasca-intr-o-rulota-20584051",
+      "date": "2026-12-07T17:16:23+00:00",
+      "category": "Sport",
+      "summary": "Debi Thomas, prima sportivă de culoare care a câştigat o medalie olimpică la patinaj artistic în 1988 și fost medic chirurg, a pierdut totul din cauza problemelor financiare. Ajunsă la faliment, ea a fost nevoită să își vândă medalia și să trăiască într-o rulotă.",
+      "instagram_caption": "O viață demnă de un scenariu de film, dar cu un final trist. ⛸️ Debi Thomas a fost campioană mondială la patinaj și medic chirurg, însă problemele financiare au împins-o la faliment. A ajuns să își vândă medalia și să trăiască într-o rulotă. 📉 Citește povestea ei cutremurătoare pe NEXAS! 📲",
+      "hashtags": [
+        "#NEXAS",
+        "#StiriExtern",
+        "#PatinajArtistic",
+        "#PovestiDeViata"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sport news: A fost campioană mondială și medic chirurg, dar a dat faliment. Și-a vândut medalia și a ajuns să tr. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Un colț de Rusie în curtea NATO: povestea arhipelagului Svalbard",
+      "source": "Profit.ro",
+      "url": "https://www.profit.ro/opinii/opinii-un-colt-de-rusie-in-curtea-nato-povestea-neobisnuita-a-arhipelagului-svalbard-23037304?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "date": "2026-12-07T17:15:00+00:00",
+      "category": "Business",
+      "summary": "În nordul extrem al Norvegiei, stat membru NATO, Rusia menține o comunitate permanentă și infrastructură în arhipelagul Svalbard, în localitatea Barentsburg. Prezența rusă de aici datează din epoci trecute, când zona era un important centru comercial arctic.",
+      "instagram_caption": "Știai că în curtea NATO există un colț administrat de Rusia? 🇷🇺 În arhipelagul norvegian Svalbard, localitatea Barentsburg găzduiește o comunitate rusă permanentă și infrastructură economică. O prezență cu rădăcini vechi în Arctica înghețată! ❄️ Citește mai multe pe NEXAS. 🔗",
+      "hashtags": [
+        "NEXAS",
+        "Svalbard",
+        "Norvegia",
+        "Rusia",
+        "NATO",
+        "Arctica",
+        "StiriExterne"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Business news: Opinii: Un colț de Rusie în curtea NATO: povestea neobișnuită a arhipelagului Svalbard. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Un colț de Rusie în curtea NATO: povestea arhipelagului Svalbard",
+      "source": "Profit.ro",
+      "url": "https://www.profit.ro/opinii/opinii-un-colt-de-rusie-in-curtea-nato-povestea-neobisnuita-a-arhipelagului-svalbard-23037304?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "date": "2026-12-07T17:15:00+00:00",
+      "category": "Bursa & Piete",
+      "summary": "În nordul Europei, pe teritoriul Norvegiei (NATO), Rusia menține o comunitate permanentă, infrastructură și un consulat în Barentsburg. Prezența rusă de aici are rădăcini mult mai vechi decât Războiul Rece, provenind din timpurile în care navigatorii și vânătorii de balene transformau Arctica într-un centru comercial.",
+      "instagram_caption": "Știai că în curtea NATO există o comunitate rusă permanentă? 🇷🇺 Arhipelagul Svalbard din Norvegia adăpostește așezarea Barentsburg, unde Rusia menține infrastructură și un consulat. O istorie fascinantă în ghețurile Arcticii, mult anterioară Războiului Rece! ❄️ Citește pe NEXAS detaliile acestei povești neobișnuite.",
+      "hashtags": [
+        "NEXAS",
+        "Svalbard",
+        "Norvegia",
+        "Rusia",
+        "NATO",
+        "Arctica",
+        "StiriExterne"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Bursa & Piete news: Opinii: Un colț de Rusie în curtea NATO: povestea neobișnuită a arhipelagului Svalbard. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Telefoanele OPPO, OnePlus și Realme care primesc Android 17 / ColorOS 17",
+      "source": "Google News Tech",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSklRLW1ZV0VtS2VpSUUwcURwXzJ4eTcxRHR5MjhaSTZFalBRdzlzUk0tY0d6LWlsZHlueGxuZHlNY0FtbGhzOEQyWFhaSExiSFJHWW83ZFhya09wSXJ5OFp2Q21ScjNkZmdoMGZQNlQ3ekExOTB3U0l4OEVUVVhyUlozLWRKcXpWbG03VXdEZWxUOVktMk1aaXJxbXh5b2w4MlRXT1Q4XzFkelRTOU1mWGhSMmcxTGFRSVZxaVJnbGV1ZE50R3Y4?oc=5",
+      "date": "2026-12-07T17:09:02+00:00",
+      "category": "AI & Tech",
+      "summary": "Află care sunt telefoanele mobile OPPO, OnePlus și Realme programate să primească update-ul la Android 17 / ColorOS 17 începând cu luna decembrie 2026. Vezi lista completă a dispozitivelor compatibile cu noua actualizare de sistem.",
+      "instagram_caption": "📱 Vrei să știi dacă telefonul tău va primi Android 17 și ColorOS 17? OPPO, OnePlus și Realme au pregătit lista dispozitivelor compatibile, cu actualizări programate din decembrie 2026! Verifică dacă modelul tău este pe listă. 🚀",
+      "hashtags": [
+        "NEXAS",
+        "TechNews",
+        "Android17",
+        "ColorOS17",
+        "OPPO",
+        "OnePlus",
+        "Realme",
+        "Actualizare"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for AI & Tech news: Lista de telefoane mobile OPPO, OnePlus și Realme ce vor primi update la Android 17 / ColorOS 17 din. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "România respinge cererile Rusiei privind retragerea trupelor NATO",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture?traffic_source=rss",
+      "date": "2026-12-07T17:03:30+00:00",
+      "category": "International",
+      "summary": "Moscova speră să integreze arhitectura de securitate europeană în discuțiile mediate de SUA despre războiul din Ucraina, însă România a respins ferm cererile venite din Rusia ca trupele NATO să părăsească Europa de Est.",
+      "instagram_caption": "🇷🇴 România a respins ferm cererile Rusiei ca trupele NATO să părăsească Europa de Est. Moscova speră să influențeze securitatea europeană prin negocierile mediate de SUA privind Ucraina. Află mai multe pe NEXAS! 🌐",
+      "hashtags": [
+        "#Romania",
+        "#NATO",
+        "#StiriExterne",
+        "#NEXAS",
+        "#Geopolitica"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for International news: Romania rejects Russia’s demands for NATO troops to leave Eastern Europe. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Cum ajung oameni obișnuiți să participe la atrocități? Ce au descoperit istoricii și psihologii",
+      "source": "Descopera Ro",
+      "url": "https://www.descopera.ro/stiinta/21167160-cum-ajung-oameni-obisnuiti-sa-participe-la-atrocitati-ce-au-descoperit-istoricii-si-psihologii",
+      "date": "2026-12-07T17:00:15+00:00",
+      "category": "Stiinta",
+      "summary": "În iulie 1942, aproximativ 500 de polițiști germani au primit ordin să participe la o operațiune împotriva populației evreiești dintr-o localitate poloneză. Mulți erau bărbați de vârstă mijlocie, cu meserii obișnuite înainte de război. Comandantul […] Articolul Cum ajung oameni obișnuiți să participe la atrocități? Ce au descoperit istoricii și psihologii apare prima dată în Descopera .",
+      "instagram_caption": "Cum ajung oameni obișnuiți să participe la atrocități? Ce au descoperit istoricii și psihologii\n\nCiteste pe nexas.ro/stiri/",
+      "hashtags": [
+        "#NEXAS",
+        "#Stiinta",
+        "#Science",
+        "#Descoperiri",
+        "#Inovatie"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Stiinta news: Cum ajung oameni obișnuiți să participe la atrocități? Ce au descoperit istoricii și psihologii. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Prăbușirea prețului Bitcoin pune Trump Media într-o situație dificilă",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+      "date": "2026-12-07T17:00:03+00:00",
+      "category": "AI & Tech",
+      "summary": "TMTG a împrumutat 450 de milioane de dolari de la Coinbase și Blockchain.com, garantând cu rezerva sa de bitcoin. Acum, prețul a scăzut suficient încât să declanșeze o cerere în marjă, obligând compania să plătească.",
+      "instagram_caption": "Prăbușirea Bitcoin creează probleme mari pentru Trump Media! Compania a imprumutat 450 de milioane $ garantand cu crypto, iar scaderea pretului a declansat o cerere in marja. Situația devine tensionată pentru TMTG! 📉 📈 #Bitcoin #TrumpMedia #Crypto #TechCrunch #NEXAS",
+      "hashtags": [
+        "Bitcoin",
+        "TrumpMedia",
+        "Crypto",
+        "TechNews",
+        "NEXAS"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for AI & Tech news: The plummeting price of bitcoin has put Trump Media in a difficult spot. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Reddit folosește predicția vârstei la nivel global",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
+      "date": "2026-12-07T17:00:00+00:00",
+      "category": "AI & Tech",
+      "summary": "Reddit extinde restricțiile pentru utilizatorii estimați a avea între 13 și 17 ani. Măsurile blochează accesul la conținut matur, dezactivează profilurile publice, elimină opțiunea de dezactivare a căutării sigure și restricționează funcțiile de chat, bazându-se pe semne legate de cont.",
+      "instagram_caption": "Reddit introduce predicția vârstei la nivel global pentru a proteja minorii! 🛡️ Platforma aplică restricții automate utilizatorilor estimați între 13 și 17 ani, blocând conținutul matur și limitând funcțiile sociale. Siguranța online devine o prioritate! 📱✨ #NEXAS #TechNews #Reddit #SigurantaOnline",
+      "hashtags": [
+        "#NEXAS",
+        "#TechNews",
+        "#Reddit",
+        "#SigurantaOnline",
+        "#AI"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for AI & Tech news: Reddit is now using age prediction globally. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Stimularea nervului vag ar putea reduce crizele de epilepsie prin microbiom",
+      "source": "New Scientist",
+      "url": "https://www.newscientist.com/article/2602921-vagus-nerve-stimulation-may-reduce-epilepsy-seizures-via-the-gut-microbiome/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026-12-07T17:00:00+00:00",
+      "category": "Stiinta",
+      "summary": "Stimularea nervului vag poate preveni crizele la persoanele cu epilepsie, iar acum oamenii de știință au o imagine mai clară asupra modului în care acest mecanism funcționează prin intermediul microbiomului intestinal, aducând noi perspective în tratament.",
+      "instagram_caption": "Știai că stimularea nervului vag poate reduce crizele de epilepsie? 🧠 Cercetătorii au descoperit că microbiomul intestinal joacă un rol-cheie în acest proces fascinant. Află mai multe pe site-ul NEXAS! 🔬🦠 #NEXAS #Stiinta #Sanatate #Epilepsie #Microbiom",
+      "hashtags": [
+        "NEXAS",
+        "Stiinta",
+        "Sanatate",
+        "Epilepsie",
+        "Microbiom"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Stiinta news: Vagus nerve stimulation may reduce epilepsy seizures via the gut microbiome. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Acțiunile Nvidia scad din nou: aventura lui Huang întârzie raportul financiar",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-07T16:46:39+00:00",
+      "category": "International",
+      "summary": "Producătorul de cipuri a declarat că aceste slăbiciuni sunt legate de aventura lui Huang și de alte încălcări ale politicilor interne.",
+      "instagram_caption": "Acțiunile Nvidia continuă să scadă pe bursa! 📉 O aventură a CEO-ului Jensen Huang și alte încălcări ale politicilor companiei au dus la întârzierea raportului financiar. Situația devine tensionată pentru gigantul tehnologic. 💼🔍 #Nvidia #StiriFinanciare #TechNews",
+      "hashtags": [
+        "Nvidia",
+        "StiriFinanciare",
+        "TechNews",
+        "Afaceri",
+        "International"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for International news: Nvidia shares fall further as Huang's affair delays financial filing. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "CEO la companii de 500 mil. euro: salarii anuale de peste 400.000 euro",
+      "source": "Ziarul Financiar",
+      "url": "https://www.zf.ro/zf-live/un-ceo-al-unei-companii-cu-afaceri-de-500-mil-euro-castiga-de-la-400-000-de-euro-in-sus-pe-an-suntem-optimisti-cu-privire-la-2027-suntem-o-tara-care-inca-are-loc-sa-creasca-23297280",
+      "date": "2026-12-07T16:25:45+00:00",
+      "category": "Business",
+      "summary": "Un director general al unei companii cu afaceri de 500 de milioane de euro câştigă anual de la 400.000 de euro în sus. Liderii din business rămân optimişti pentru anul 2027, considerând că România este o piață cu un potențial ridicat de creștere.",
+      "instagram_caption": "Cât câștigă un CEO în România la o companie cu afaceri de 500 mil. euro? Veniturile anuale depășesc 400.000 de euro. Liderii din piață privesc cu optimism spre 2027 și văd în continuare o mare marjă de dezvoltare pentru economie! 📈💼 #Business #Romania #Economie #SalariiCEO",
+      "hashtags": [
+        "Business",
+        "Romania",
+        "Economie",
+        "SalariiCEO",
+        "NEXAS"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Business news: Un CEO al unei companii cu afaceri de 500 mil. euro câştigă de la 400.000 de euro în sus pe an. Sunt. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Va afecta insurgenta din Balochistan investitiile straine in Pakistan?",
+      "source": "DW News",
+      "url": "https://www.dw.com/en/will-balochistan-militancy-harm-pakistan-s-foreign-investment-push/a-80161468?maca=en-rss-en-world-4025-rdf",
+      "date": "2026-12-07T15:54:00+00:00",
+      "category": "International",
+      "summary": "Autoritatile pakistaneze vor sa atraga investitori in proiecte miniere si de infrastructura, insa un atac militant recent readuce in atentie riscurile majore de securitate. DW News relateaza despre provocarile cu care se confrunta tara.",
+      "instagram_caption": "Atacurile recente din Balochistan pun sub semnul intrebarii planurile Pakistanului de a atrage investitori straini in proiecte de infrastructura si minerit. Riscurile de securitate raman o mare provocare. 📉🇵🇰 Citeste mai multe pe NEXAS!",
+      "hashtags": [
+        "NEXAS",
+        "Pakistan",
+        "Balochistan",
+        "Investitii",
+        "StiriExterne"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for International news: Will Balochistan militancy harm Pakistan's foreign investment push?. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Tom Cruise, nominalizare surpriză la Globurile de Aur pentru un eșec financiar",
+      "source": "Google Ent",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRXBRU1BxU253S0V1TWp5dkdpbTJiT0J6dnRzN3dXbU9CR0VrMm9GWkk2Y1lhMU1KZmtHRGl0aE5UQ2ZrRk9PWTZJMjMzbk9zZHFyYmNGQUJTcnByU0FnTUwtM0dEMHhOd2wwLUIzWFQyQkdnV1M2ZVNCWGtDQnNHWm5CX1hBaUV3bHFtcUVZS0dIbFRvbTBZT21IU3BtN3hYUV9NSzZyWDg4MU82V2FOUVdoSHVUQnkxOUc2bEduNmZxeTFVWFF0ZVpzV2I?oc=5",
+      "date": "2026-12-07T15:52:09+00:00",
+      "category": "Entertainment",
+      "summary": "Un film marcat de pierderi financiare masive i-a adus actorului Tom Cruise o nominalizare neașteptată la prestigioasele premii Globurile de Aur. Această reușită surprinzătoare demonstrează că interpretarea sa a trecut dincolo de insuccesul de box office al producției.",
+      "instagram_caption": "O întorsătură neașteptată! 🎬 Deși filmul a înregistrat pierderi uriașe, Tom Cruise a obținut o nominalizare surpriză la Globurile de Aur pentru prestația sa. Talentul învinge uneori la box office? Tu ce păreri ai? 🍿✨",
+      "hashtags": [
+        "#TomCruise",
+        "#GloburileDeAur",
+        "#StiriCinema",
+        "#Filme",
+        "#Hollywood"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Entertainment news: Filmul care a pierdut o sumă colosală i-a adus lui Tom Cruise o nominalizare surpriză la Globurile d. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Filmul „Fjord”, în regia lui Cristian Mungiu, 4 nominalizări la Globurile de Aur 2027. Actrița Ana Bodea... - Digi24",
+      "source": "Google Ent",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZUtyWnBLdEdpb2d2VmhpanBqUHNBM2VFZkVSaWlpYWlLWVFxc01sSXR6VjZqV3B2TnE5djh6UzBiZngxdW1NQXZta1RVNEFXbTQwV1dsb1gwNE42Q0xucXFuRFVtM292aHVfQnVpUkNzSjBpUkhYUXQzbnBjUF9KbS1hcGdteXRxdmlpZkZ6UEtKcWVYUHpvUExvOU1PS3dsYUVkSlJtMjdCbk0xV1VlWEs0TG5pSXZ6TTlGcm5sMDU4NU5LTFo0NlVLQTNOYmhta1o2U0F5ZUVhS2F0NEE?oc=5",
+      "date": "2026-12-07T15:49:18+00:00",
+      "category": "Entertainment",
+      "summary": "Filmul „Fjord”, în regia lui Cristian Mungiu, 4 nominalizări la Globurile de Aur 2027. Actrița Ana Bodea... Digi24 Cristian Mungiu și Sebastian Stan își testează azi șansele la Premiile Oscar cu „Fjord”, la gala care le prefațează anual. Numele grele cu care concurează pentru nominalizări la Globurile de Aur HotNews.ro 'The Odyssey', filmul lui Christopher Nolan, conduce nominalizările la Globurile de Aur, cu nouă se",
+      "instagram_caption": "Filmul „Fjord”, în regia lui Cristian Mungiu, 4 nominalizări la Globurile de Aur 2027. Actrița Ana Bodea... - Digi24\n\nCiteste pe nexas.ro/stiri/",
+      "hashtags": [
+        "#NEXAS",
+        "#Entertainment",
+        "#Vedete",
+        "#Divertisment",
+        "#Lifestyle"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Entertainment news: Filmul „Fjord”, în regia lui Cristian Mungiu, 4 nominalizări la Globurile de Aur 2027. Actrița Ana B. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Premiul NASA pentru Heliofizică: 1,5 milioane dolari",
+      "source": "NASA News",
+      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/",
+      "date": "2026-12-07T15:19:57+00:00",
+      "category": "Stiinta",
+      "summary": "NASA lansează Premiul pentru Heliofizică pentru a recunoaște progresele recente în cercetare și a accelera dezvoltarea lor. Prima ediție oferă premii în bani de 1,5 milioane de dolari, împărțite pe trei direcții. Preînscrierile încep pe 7 decembrie 2026, iar termenul limită pentru trimiterea propunerilor este 5 martie 2027.",
+      "instagram_caption": "NASA oferă premii totale de 1,5 milioane de dolari în cadrul noului Premiu pentru Heliofizică! ☀️ Concursul sprijină cercetările revoluționare în domeniu. Preînscrierile se deschid pe 7 decembrie 2026, iar termenul limită este 5 martie 2027. 🚀 Află toate detaliile pe NEXAS!",
+      "hashtags": [
+        "NEXAS",
+        "NASA",
+        "Heliofizica",
+        "Stiinta",
+        "Cercetare",
+        "Astronomie"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Stiinta news: NASA Heliophysics Prize. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Dr. Ana Natalia Dascălu: Legătura dintre obezitate, diabet și cancer",
+      "source": "Google Sanatate",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMUZocU84ZFVwYUY2ckxvME5CZGduSkRSY2I1YlluN3VkcndIaUJIUVh0RTRHeDFXek03THRVdFBwYVNxT2d4MlZIdHFmY21VMWZDMXZodHpmN3lNMHdVM1ZqaW40cGpJQkFFTkZGR3V2Z2ZaR2djRTV0Z2ZKamZ2ajk1TjM1WURTbzNseXIzOUl6YUtFZUZpcVNzc3dBN3o1cFJYUHJ1UWZQTU5SZmFzc0xEMmtfWEh0UG5vMGcxR08xaU0zeUM5M3JGcmljNy12dXc?oc=5",
+      "date": "2026-12-07T15:19:41+00:00",
+      "category": "Sanatate",
+      "summary": "Dr. Ana Natalia Dascălu subliniază că există o legătură directă între obezitate, diabet și cancer, afecțiuni care pot fi prevenite prin măsuri adecvate. Specialistul explică importanța conștientizării acestor riscuri pentru sănătatea pe termen lung.",
+      "instagram_caption": "🩺 Dr. Ana Natalia Dascălu atrage atenția asupra legăturii directe dintre obezitate, diabet și cancer. Vestea bună? Toate pot fi prevenite prin alegeri corecte și un stil de viață sănătos! Află mai multe detalii pe NEXAS. 🍎🏃‍♀️ #Sanatate #Preventie #Medicina #NEXAS",
+      "hashtags": [
+        "Sanatate",
+        "Preventie",
+        "Medicina",
+        "Obezitate",
+        "Diabet",
+        "Cancer",
+        "NEXAS"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sanatate news: Dr. Ana Natalia Dascălu: „Există o legătură directă între obezitate, diabet și cancer, pe care o put. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Tot mai puține companii din România investesc, dar planurile de extindere depășesc media europeană",
+      "source": "Forbes Romania",
+      "url": "https://www.forbes.ro/tot-mai-putine-companii-din-romania-investesc-dar-planurile-de-extindere-depasesc-media-europeana-535762",
+      "date": "2026-12-07T15:08:42+00:00",
+      "category": "Business",
+      "summary": "Doar 68% dintre firmele românești au făcut investiții în ultimul an, față de 78% în 2025 și 85% media Uniunii Europene, conform unui sondaj al Băncii Europene de Investiţii (BEI). Datele arată însă și o discrepanță între investițiile realizate și planurile de dezvoltare. 36% dintre companiile românești intenționează să își extindă capacitatea de producție pentru ... The post Tot mai puține companii din România invest",
+      "instagram_caption": "Tot mai puține companii din România investesc, dar planurile de extindere depășesc media europeană\n\nCiteste pe nexas.ro/stiri/",
+      "hashtags": [
+        "#NEXAS",
+        "#Business",
+        "#Economie",
+        "#Antreprenoriat",
+        "#Finance"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Business news: Tot mai puține companii din România investesc, dar planurile de extindere depășesc media europeană. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Mii de pacienți tratați zilnic pe holurile spitalelor din Anglia. Guvernul impune un termen-limită pentru eliminarea acestei practici",
+      "source": "Mediafax",
+      "url": "https://www.mediafax.ro/sanatate/mii-de-pacienti-tratati-zilnic-pe-holurile-spitalelor-din-anglia-guvernul-impune-un-termen-limita-pentru-eliminarea-acestei-practici-23855446",
+      "date": "2026-12-07T11:47:28+00:00",
+      "category": "Sanatate",
+      "summary": "Guvernul britanic a anunțat luni un plan de eliminare a practicii de îngrijire a pacienților pe holurile spitalelor din Anglia până în decembrie 2028. În luna octombrie, peste 3.500 de pacienți au primit zilnic îngrijiri medicale în astfel de condiții.",
+      "instagram_caption": "Mii de pacienți tratați zilnic pe holurile spitalelor din Anglia. Guvernul impune un termen-limită pentru eliminarea acestei practici\n\nCiteste pe nexas.ro/stiri/",
+      "hashtags": [
+        "#NEXAS",
+        "#Sanatate",
+        "#Health",
+        "#Medicina",
+        "#Wellness"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sanatate news: Mii de pacienți tratați zilnic pe holurile spitalelor din Anglia. Guvernul impune un termen-limită p. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Sezonul 3 „Săriți de pe fix” vine la PRO TV cu o nouă formulă de paneliști",
+      "source": "Google Ent",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd0N0ZmJsM2Fnel9NeGQtVlJLdEZVZW56VGE0cHBnWWlMUDVrb0V4VUFjZjRNVDZyaGh3Wm1MY3pqVllzaGdkUFdLZE1maHhvbmtqQllsRXh5dFVLM2VhZlBRNjY0Y2NDbk5zSEpGMVdoWWpiazlVa0ZaVF9nZVJ3MG42RGU5b3RPVTBzRmoxV0d2WTJuYzY2Qms1OXZoUDdaeF9mZll2cVNtVGNmR1pwU2UySEdQWnA3MEMw?oc=5",
+      "date": "2026-12-07T10:23:45+00:00",
+      "category": "Entertainment",
+      "summary": "Emisiunea „Săriți de pe fix” revine în curând la PRO TV și pe VOYO cu cel de-al treilea sezon și o nouă formulă de paneliști. Din echipa care promite un nou val de distracție și momente imprevizibile fac parte din nou Alex Bogdan, Anisia Gafton, Mihai Bobonete și Paul Ipate, alături de alți comedieni, dintr-un total de 10 concurenți anunțați pentru noul sezon.",
+      "instagram_caption": "Sezonul 3 „Săriți de pe fix” se apropie cu pași repezi la PRO TV și pe VOYO! 📺✨ Alex Bogdan, Anisia Gafton, Mihai Bobonete și Paul Ipate revin în show-ul care garantează râsetele și haosul, alături de o echipă fresh de 10 paneliști gata de orice! Tu te uiți? 👇😂",
+      "hashtags": [
+        "#SaritiDePeFix",
+        "#ProTV",
+        "#Voyo",
+        "#EmisiuneTV",
+        "#Comedie",
+        "#Stiri"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Entertainment news: Schimbări în emisiunea uneia dintre cele mai cunoscute vedete de la PRO TV: „E garantat haosul” - Ho. Professional photorealistic style. No text, no logos, no watermarks."
+    },
     {
       "title": "3 terapii care pot reduce riscul de recidivă a cancerului de sân",
       "source": "Healthline",
@@ -250,24 +748,6 @@
       "image_prompt": "Premium editorial photograph for Business news: WhatsApp anunță că introduce o facilitate pentru cei care călătoresc în străinătate. Va începe să vâ. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "WhatsApp pregătește vânzarea de cartele eSIM pentru călători",
-      "source": "Profit.ro",
-      "url": "https://www.profit.ro/romania-conectata/whatsapp-anunta-ca-introduce-o-facilitate-pentru-cei-care-calatoresc-in-strainatate-va-incepe-sa-vanda-cartele-de-date-23035024?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "date": "2026-12-06T20:12:00+00:00",
-      "category": "Bursa & Piete",
-      "summary": "Platforma WhatsApp a confirmat că va introduce în curând posibilitatea ca utilizatorii să poată cumpăra cartele de date electronice eSIM, o facilitate extrem de utilă pentru cei care călătoresc frecvent în străinătate. Sursa: Profit.ro.",
-      "instagram_caption": "Călătorești des în străinătate? ✈️ WhatsApp a confirmat că va introduce în curând posibilitatea de a cumpăra cartele de date electronice eSIM direct prin intermediul platformei! O nouă funcție utilă pentru conectivitate globală. 📱🌍 Sursa: Profit.ro",
-      "hashtags": [
-        "WhatsApp",
-        "eSIM",
-        "Tehnologie",
-        "Calatorii",
-        "NEXAS"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Bursa & Piete news: WhatsApp anunță că introduce o facilitate pentru cei care călătoresc în străinătate. Va începe să vâ. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
       "title": "Australia se pregătește să întrerupă ciclul de majorare a dobânzilor",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-06/australia-set-to-pause-world-s-most-aggressive-rate-hiking-cycle",
@@ -303,24 +783,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Business news: Primarul Budapestei a anunţat cel mai ambiţios program de locuinţe sociale din ultimele decenii, iar. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Budapesta lansează un nou program de locuințe sociale cu fonduri UE",
-      "source": "Ziarul Financiar",
-      "url": "https://www.zf.ro/business-international/primarul-budapestei-anuntat-cel-ambitios-program-locuinte-sociale-ultimele-decenii-iar-baza-fondurile-europene-planurile-includ-transformarea-cladirilor-neutilizate-locuinte-destinate-inchirierii-23296013",
-      "date": "2026-12-06T19:48:00+00:00",
-      "category": "Bursa & Piete",
-      "summary": "Primarul Budapestei a anunțat cel mai ambițios program de locuințe sociale din ultimele decenii, bazat pe o finanțare UE de 30 de milioane de euro. Planul prevede transformarea clădirilor neutilizate în locuințe de închiriat, primul pas fiind conversia unei școli în bloc de apartamente.",
-      "instagram_caption": "Budapesta lansează un program ambițios de locuințe sociale, finanțat cu fonduri europene! 🇪🇺 O fostă școală va fi transformată în bloc de apartamente, acesta fiind primul pas dintr-un proiect amplu menit să transforme clădirile neutilizate în locuințe accesibile pentru închiriere. 🏢✨ #NEXAS #Budapesta #LocuinteSociale #FonduriEuropene #StiriExterne",
-      "hashtags": [
-        "NEXAS",
-        "Budapesta",
-        "LocuinteSociale",
-        "FonduriEuropene",
-        "StiriExterne"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Bursa & Piete news: Primarul Budapestei a anunţat cel mai ambiţios program de locuinţe sociale din ultimele decenii, iar. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "Apple ar putea crea un App Store dedicat agenților AI",
@@ -4038,27 +4500,6 @@
       "image_prompt": "Premium editorial photograph for Bursa & Piete news: China Rejects US Business-Risk Warning. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "Adunarea Generală ONU cere încheierea „prezenței ilegale” a Israelului în Palestina",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine?traffic_source=rss",
-      "date": "2026-12-02T00:18:17+00:00",
-      "category": "International",
-      "summary": "Organizația Națiunilor Unite (ONU) sprijină rezoluții care reafirmă dreptul palestinienilor la autodeterminare și se opun ocupației israeliene a Înălțimilor Golan siriene.",
-      "instagram_caption": "Adunarea Generală ONU cere încheierea „prezenței ilegale” a Israelului în Palestina. 🇵🇸 Organizația Națiunilor Unite a adoptat rezoluții ce reafirmă dreptul palestinienilor la autodeterminare și se opun ferm ocupației israeliene a Înălțimilor Golan siriene. O decizie crucială pentru pacea din regiune! 🌍 Detalii complete pe NEXAS.ro. ➡️",
-      "hashtags": [
-        "#ONU",
-        "#Palestina",
-        "#Israel",
-        "#Golan",
-        "#OrientulMijlociu",
-        "#StiriInternationale",
-        "#DreptInternational",
-        "#Pace"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for International news: UN General Assembly backs end to Israel’s ‘unlawful presence’ in Palestine. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
       "title": "Demisia lui Jensen Huang de la Nvidia: Cronologia unui scandal",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
@@ -4079,160 +4520,6 @@
       "image_prompt": "Premium editorial photograph for AI & Tech news: The unfolding Jensen Huang scandal: a timeline. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "ULTIMA ORĂ: Legendarul Warren Buffett a decedat",
-      "source": "Profit.ro",
-      "url": "https://www.profit.ro/stiri/life/ultima-ora-warren-buffett-a-decedat-23023443?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "date": "2026-12-01T23:44:00+00:00",
-      "category": "Business",
-      "summary": "Legendarul investitor Warren Buffett, supranumit ”Oracolul din Omaha” și fost director general al conglomeratului american Berkshire Hathaway, a decedat.",
-      "instagram_caption": "Adio unei legende! 💔 Warren Buffett, \"Oracolul din Omaha\" și fostul CEO al Berkshire Hathaway, a decedat. O figură emblematică, a cărei influență în lumea investițiilor va rămâne nemuritoare. 🙏 O zi tristă pentru economia globală. #WarrenBuffett #Investitii #OracolulDinOmaha #BerkshireHathaway #Stiri #NEXAS",
-      "hashtags": [
-        "WarrenBuffett",
-        "Investitii",
-        "OracolulDinOmaha",
-        "BerkshireHathaway",
-        "Stiri",
-        "NEXAS"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Business news: ULTIMA ORĂ Warren Buffett a decedat. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Warren Buffett a murit. Investitorul supranumit „Oracolul din Omaha” avea 96 de ani",
-      "source": "HotNews",
-      "url": "https://hotnews.ro/warren-buffett-a-murit-2419778",
-      "date": "2026-12-01T23:39:21+00:00",
-      "category": "Romania",
-      "summary": "Berkshire Hathaway a anunțat marți că legendarul investitor și fostul său director general Warren Buffett a murit la vârsta de 96 de ani, informează Reuters și The Guardian. Supranumit „Oracolul din Omaha”, Buffett a transformat Berkshire dintr-o companie textilă din New England aflată în declin într-un conglomerat în valoare de 1,1 trilioane de dolari. Miliardarul …",
-      "instagram_caption": "Warren Buffett a murit. Investitorul supranumit „Oracolul din Omaha” avea 96 de ani\n\nCiteste pe nexas.ro/stiri/",
-      "hashtags": [
-        "#NEXAS",
-        "#Romania",
-        "#StiriRomania",
-        "#Actualitate",
-        "#Breaking"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Romania news: Warren Buffett a murit. Investitorul supranumit „Oracolul din Omaha” avea 96 de ani. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Warren Buffett, titanul investițiilor, a murit la 96 de ani. 150 miliarde $ pentru societate.",
-      "source": "Ziarul Financiar",
-      "url": "https://www.zf.ro/eveniment/warren-buffett-cel-mare-cel-aclamat-investitor-american-murit-96-ani-lasand-urma-masina-facut-miliarde-dolari-urmasii-imparta-societatea-avere-150-miliarde-dolari-23293653",
-      "date": "2026-12-01T23:20:00+00:00",
-      "category": "Business",
-      "summary": "Warren Buffett, considerat cel mai mare și aclamat investitor american, s-a stins din viață la vârsta de 96 de ani. Legendarul \"Oracol din Omaha\" lasă în urmă nu doar un imperiu financiar evaluat la 150 de miliarde de dolari, ci și un mecanism bine stabilit pentru împărțirea acestei averi colosale cu societatea. Moștenitorii săi vor gestiona procesul de redistribuire, conform viziunii filantropice a lui Buffett.",
-      "instagram_caption": "A plecat dintre noi o legendă. 😔 Warren Buffett, \"Oracolul din Omaha\" și cel mai mare investitor american, a decedat la 96 de ani. Impactul său nu e doar financiar: a lăsat în urmă o avere de 150 de miliarde de dolari ce va fi împărțită cu societatea, conform viziunii sale. O inspirație pentru generații! 💸🌍",
-      "hashtags": [
-        "#WarrenBuffett",
-        "#Investitii",
-        "#Mostenire",
-        "#Filantropie",
-        "#Economie",
-        "#Bilionar"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Business news: Warren Buffett, cel mai mare si cel mai aclamat investitor american, a murit la 96 de ani, lăsând în. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "MM Stoica, atac dur după U Craiova – Dinamo 3-1: „Știam că va greși!”",
-      "source": "Fanatik",
-      "url": "https://www.fanatik.ro/mm-stoica-atac-furibund-dupa-u-craiova-dinamo-3-1-am-o-problema-cu-asta-stiam-ca-o-va-comite-21606262",
-      "date": "2026-12-01T23:07:06+00:00",
-      "category": "Sport",
-      "summary": "Gigi Becali a dezvăluit că managerul general de la FCSB, Mihai Stoica, alias MM Stoica, a identificat vinovatul principal pentru înfrângerea categorică suferită de Dinamo pe terenul lui U Craiova (scor 3-1). Fără să-l numească direct, MM Stoica a lăsat de înțeles că un anumit jucător, a cărui eroare era previzibilă, a costat scump echipa. Rămâne de văzut la cine s-a referit oficialul FCSB în declarațiile sale controversate de după meciul din Bănie, ce a adus o nouă dezamăgire fanilor dinamoviști.",
-      "instagram_caption": "MM Stoica nu se abține! 🎤 După înfrângerea lui Dinamo cu 3-1 în fața lui U Craiova, managerul a ieșit la atac și a indicat un jucător drept principalul vinovat. ⚽️ „Știam că o va comite!”, a declarat Stoica, sugerând o eroare previzibilă. Cine crezi că este fotbalistul vizat de criticile dure? 🤔 Lasă-ne părerea ta în comentarii! 👇",
-      "hashtags": [
-        "MMStoica",
-        "Dinamo",
-        "UCraiova",
-        "SuperLiga",
-        "Fotbal",
-        "Romania"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sport news: MM Stoica, atac furibund după U Craiova – Dinamo 3-1: ”Am o problemă cu asta. Știam că o va comite”. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Proces masiv pentru peste 560 de presupuși membri de bandă începe în El Salvador",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T22:32:29+00:00",
-      "category": "International",
-      "summary": "Mulți dintre acuzați au fost reținuți de ani de zile în închisori, fără a fi puși sub acuzare oficială și fără ca vreo probă concretă să fi fost prezentată împotriva lor. Această situație ridică serioase semne de întrebare privind respectarea drepturilor omului și a procesului echitabil.",
-      "instagram_caption": "Un proces masiv, vizând peste 560 de presupuși membri de bandă, a început în El Salvador. 🇸🇻 Ceea ce îngrijorează este că mulți dintre acești acuzați au fost deținuți ani la rând, fără a fi puși sub acuzare și fără prezentarea de probe. ⚖️ O situație ce aduce în prim-plan dileme legate de justiție și drepturile omului. #ElSalvador #Justiție #DrepturileOmului #ProcesDeMase #ȘtiriInternaționale #NEXAS",
-      "hashtags": [
-        "ElSalvador",
-        "Justiție",
-        "DrepturileOmului",
-        "ProcesDeMase",
-        "ȘtiriInternaționale",
-        "NEXAS"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for International news: Mass trial of more than 560 alleged gang members begins in El Salvador. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Chivu a eliminat Genoa lui Șucu din Cupa Italiei. Inter în sferturi. „A fost răsplătit!”",
-      "source": "ProSport",
-      "url": "https://www.prosport.ro/fotbal-extern/cristi-chivu-nota-inter-cupa-italiei-genoa-20580408",
-      "date": "2026-12-01T22:21:55+00:00",
-      "category": "Sport",
-      "summary": "Cristi Chivu, antrenorul echipei Inter Primavera, a obținut o nouă victorie, eliminând Genoa Primavera (patronată de Dan Șucu) din Coppa Italia Primavera. Pe San Siro, marți seară, Inter a învins Genoa cu 1-0, calificându-se în sferturile de finală. Această reușită vine la doar trei zile după ce echipa antrenorului român a câștigat cu 4-0 în fața aceleiași adversare. Chivu (46 de ani) a declarat la final: „A fost răsplătit”. Un nou succes pentru fostul internațional român la cârma echipei de tineret a nerazzurrilor.",
-      "instagram_caption": "Victorie pentru Cristi Chivu! 👏 Antrenorul român a calificat Inter Primavera în sferturile Coppa Italia Primavera, eliminând echipa Genoa Primavera, patronată de Dan Șucu. ⚫🔵 ⚽ Pe San Siro, scorul a fost 1-0. Asta vine la doar 3 zile după un 4-0 cu aceeași adversară! Impresionant! ✨ 🗣️ Chivu: „A fost răsplătit!” Muncă, talent și dedicare! 💪 Felicitări, Mister Chivu! 🇷🇴",
-      "hashtags": [
-        "CristiChivu",
-        "InterPrimavera",
-        "CoppaItaliaPrimavera",
-        "FotbalRomanesc",
-        "DanSucu",
-        "InterMilan",
-        "YouthFootball",
-        "Victorie"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sport news: Chivu l-a eliminat pe Dan Șucu din Cupa Italiei. Nota antrenorului după Inter – Genoa: „A fost răspl. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Ofri Arad după scandalul Reghecampf: Ce s-a întâmplat la FCSB - Csikszereda 4-0",
-      "source": "DigiSport",
-      "url": "https://www.digisport.ro/fotbal/cupa-romaniei/ce-s-a-intamplat-cu-ofri-arad-la-fcsb-csikszereda-4-0-la-3-zile-de-la-scandalul-cu-laurentiu-reghecampf-4636609",
-      "date": "2026-12-01T22:21:46+00:00",
-      "category": "Sport",
-      "summary": "La doar trei zile după un incident controversat ce l-a implicat pe Laurențiu Reghecampf, Ofri Arad a fost în centrul atenției la partida dintre FCSB și Csikszereda, încheiată cu scorul de 4-0. Stirea analizează parcursul jucătorului și ce anume s-a întâmplat în timpul și în jurul acestui meci crucial, având în vedere contextul recent tensionat.",
-      "instagram_caption": "⚽️🔥 La doar 3 zile de la scandalul cu Laurențiu Reghecampf, toate privirile au fost ațintite asupra lui Ofri Arad în meciul FCSB - Csikszereda (4-0). 🤔 Ce s-a întâmplat cu jucătorul în această confruntare importantă și cum a gestionat presiunea după recenta controversă? Descoperă acum pe NEXAS! 🚀 #OfriArad #FCSB #Csikszereda #Fotbal #Liga1 #Reghecampf #Scandal #NEXAS",
-      "hashtags": [
-        "OfriArad",
-        "FCSB",
-        "Csikszereda",
-        "Fotbal",
-        "Liga1",
-        "Reghecampf",
-        "Scandal",
-        "NEXAS"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sport news: Ce s-a întâmplat cu Ofri Arad la FCSB - Csikszereda 4-0, la 3 zile de la scandalul cu Laurențiu Regh. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Marea Britanie avertizează: Risc de atacuri teroriste la târgurile de Crăciun europene",
-      "source": "Digi24",
-      "url": "https://www.digi24.ro/stiri/externe/dupa-sua-si-marea-britanie-a-emis-o-avertizare-pentru-turistii-care-viziteaza-targurile-de-craciun-din-europa-4061299",
-      "date": "2026-12-01T22:09:58+00:00",
-      "category": "Romania",
-      "summary": "Marea Britanie a emis un avertisment sever pentru turiștii britanici care intenționează să viziteze târgurile de Crăciun din Europa, relatează The Independent. Pe 1 decembrie 2026, Foreign, Commonwealth and Development Office (FCDO) și-a actualizat avertismentele de călătorie. Acestea semnalează că târgurile de Crăciun, evenimentele festive și alte adunări publice mari din Europa prezintă un risc sporit de atacuri teroriste. Avertismentul survine după o alertă similară emisă anterior de SUA.",
-      "instagram_caption": "🚨 Alertă de călătorie pentru Europa! Marea Britanie a emis un avertisment pentru turiștii care merg la târgurile de Crăciun din Europa. FCDO a actualizat recomandările pe 1 decembrie 2026, indicând un risc crescut de atacuri teroriste la evenimentele festive și adunările publice mari. Fiți vigilenți și informați-vă înainte de a călători! 🎄✈️ #AvertismentCalatorie #CraciunEuropa #Siguranta #FCDO #NEXAS",
-      "hashtags": [
-        "AvertismentCalatorie",
-        "CraciunEuropa",
-        "Siguranta",
-        "FCDO",
-        "NEXAS"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Romania news: După SUA, și Marea Britanie a emis avertizare de posibile atacuri teroriste pentru turiștii care mer. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
       "title": "Robert Pattinson este noul James Bond și credem că este timpul ca 007 să se întoarcă în spațiu cu o repornire a „Moonraker”",
       "source": "Space.com",
       "url": "https://www.space.com/entertainment/space-movies-shows/robert-pattinson-is-the-new-james-bond-and-we-think-its-high-time-that-007-went-back-to-space-with-a-moonraker-reboot",
@@ -4249,64 +4536,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Stiinta news: Robert Pattinson is the new James Bond, and we think it's high time that 007 went back to space with. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Avertizări de atacuri teroriste în Europa: Marea Britanie și SUA alertează, Germania acționează",
-      "source": "Google Intl",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcUJFMHNkQW9RLVIzNXl1VmhaYmlzbzVDWHpINmkydnkzeHl1OFFxQnVxeHE3ZUVWanBXSjNVVUFsb3ZJU3V3VWUxakFVN3V0U2FQWDk1N3RMa2xUNzJNdmNjcHNqR0tJSjVuT2pJeFc1ek5oRUZUS1ZtMGRLdmNEeElFc2RPOC1leVZhMUhfeUpydTg4bHNyUmwxb3RKUU1UTUJnV3QyWGRrWm1Ba2JqTUZHaDg3T3Exbk1wUTFYS19HaGpCSU96UUUyNTIyY2FIQkZVZUJ1YjNETjJIVDVpMmQzT1Y2S3E00gHzAUFVX3lxTE1XMlQ1V0ZSM1FoYkk1NEQ0RmozRlBWYnUwU3VfajFyM2lscUJwU0djbmdEZDZsbkF5WExvRklEV0xxMk9mVXN1cjhGZjhkNDFIUUJsaFJEb3Q1eHI2am9qQkliYWVMTFNhYU1xZHR0eGU4Sjd0eHRSM1A1d1NZUGJuYjhnX2FuYTZjLTQxTW9KRFpNT3Y2Yk9jX2VQZkRidUl4bk5TMDI1T1daMEdSbzNkUkhyQlNSSFlreFdWN21QRzVJcXo5cHVzeUExZWo1eXRncXBmUWhkWHcwcW5HNF9ERkYyTVlQS084cWVWT2FRai1TSQ?oc=5",
-      "date": "2026-12-01T21:47:07+00:00",
-      "category": "International",
-      "summary": "După SUA, și Marea Britanie a emis avertizări de posibile atacuri teroriste pentru turiștii care vizitează Europa. Aceste alerte vin în contextul în care Germania a reținut un student suspectat că plănuia un atac sinucigaș la un târg de Crăciun. Poliția germană a închis deja Târgul de Crăciun din Trier din cauza unei „potențiale amenințări” la adresa securității. Statele Unite au avertizat anterior asupra riscului crescut de atacuri în Europa, în special înaintea sărbătorilor de iarnă, subliniind o preocupare generală pentru siguranța publică.",
-      "instagram_caption": "Avertizări de securitate în Europa! 🌍 După SUA, și Marea Britanie a emis alerte de posibile atacuri teroriste, în special pentru turiști. 🚨 Germania a reținut un student suspectat de planificarea unui atac sinucigaș la un târg de Crăciun, iar Târgul din Trier a fost deja închis. 👮‍♂️ SUA avertizase anterior despre riscurile dinaintea sărbătorilor. Fiți vigilenți! #SecuritateEuropa #AlerteTeroriste #CalatoriiSigure #StiriInternationale #Germania #MareaBritanie #SUA",
-      "hashtags": [
-        "SecuritateEuropa",
-        "AlerteTeroriste",
-        "CalatoriiSigure",
-        "StiriInternationale",
-        "Germania",
-        "MareaBritanie",
-        "SUA",
-        "AvertizareCalatorie",
-        "Europa"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for International news: După SUA, și Marea Britanie a emis avertizare de posibile atacuri teroriste pentru turiștii care viz. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Europa pierde teren în cercetarea farmaceutică, în timp ce China atrage tot mai multe studii clinice",
-      "source": "G4Media",
-      "url": "https://www.g4media.ro/europa-pierde-teren-in-cercetarea-farmaceutica-in-timp-ce-china-atrage-tot-mai-multe-studii-clinice.html",
-      "date": "2026-12-01T21:00:55+00:00",
-      "category": "Romania",
-      "summary": "Europa și America de Nord își pierd din importanță în cercetarea farmaceutică globală, în timp ce China și-a aproape triplat ponderea în studiile clinice desfășurate la nivel mondial. Tendința ar putea afecta atât rolul Europei în dezvoltarea medicamentelor inovatoare, cât și accesul pacienților de pe continent la tratamente noi, potrivit unui raport realizat pentru Federația […] © G4Media.ro .",
-      "instagram_caption": "Europa pierde teren în cercetarea farmaceutică, în timp ce China atrage tot mai multe studii clinice\n\nCiteste pe nexas.ro/stiri/",
-      "hashtags": [
-        "#NEXAS",
-        "#Romania",
-        "#StiriRomania",
-        "#Actualitate",
-        "#Breaking"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Romania news: Europa pierde teren în cercetarea farmaceutică, în timp ce China atrage tot mai multe studii clinice. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "NASA lansează un model de fundație pentru a sprijini cercetarea medicală",
-      "source": "NASA News",
-      "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-      "date": "2026-12-01T20:00:48+00:00",
-      "category": "Stiinta",
-      "summary": "Oamenii de știință de la NASA au creat BridgeRNA, un model open-source de învățare automată antrenat pe date biologice, deschizând ușa pentru studii care ar putea îmbunătăți rezultatele sănătății în spațiu și pe Pământ.",
-      "instagram_caption": "NASA Launches Foundation Model to Support Medical Research\n\nCiteste pe nexas.ro/stiri/",
-      "hashtags": [
-        "#NEXAS",
-        "#Stiinta",
-        "#Science",
-        "#Descoperiri",
-        "#Inovatie"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Stiinta news: NASA Launches Foundation Model to Support Medical Research. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "Legendarul actor britanic Michael Caine a murit la 93 de ani",
@@ -4327,43 +4556,6 @@
       "image_prompt": "Premium editorial photograph for Entertainment news: Marele actor Michael Caine a murit. Avea 93 de ani - Digi24. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "România solicită încă 2,6 miliarde de euro prin programul SAFE pentru achiziții militare",
-      "source": "Forbes Romania",
-      "url": "https://www.forbes.ro/romania-solicita-inca-26-miliarde-de-euro-prin-programul-safe-pentru-achizitii-militare-534724",
-      "date": "2026-12-01T19:05:56+00:00",
-      "category": "Business",
-      "summary": "România a transmis Comisiei Europene o solicitare indicativă pentru accesarea unei finanțări suplimentare de până la 2,6 miliarde de euro prin programul european Security Action for Europe (SAFE). Această inițiativă vizează consolidarea capacităților de apărare ale țării. Potrivit Guvernului, cererea a fost înaintată la 30 noiembrie și nu reprezintă un angajament final de împrumut.",
-      "instagram_caption": "🇷🇴 România solicită Comisiei Europene o finanțare indicativă de până la 2,6 miliarde de euro! 🛡️ Suma este destinată consolidării capacităților de apărare prin programul european Security Action for Europe (SAFE). Guvernul a subliniat că cererea, depusă la 30 noiembrie, nu este un angajament final de împrumut. Un pas important pentru securitatea națională! 💪 #Romania #Aparare #Securitate #SAFEProgram #FonduriEuropene #AchizitiiMilitare",
-      "hashtags": [
-        "#Romania",
-        "#Aparare",
-        "#Securitate",
-        "#SAFEProgram",
-        "#FonduriEuropene",
-        "#AchizitiiMilitare"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Business news: România solicită încă 2,6 miliarde de euro prin programul SAFE pentru achiziții militare. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Marea Dezbatere Atom a făcut furori încă din Grecia antică",
-      "source": "New Scientist",
-      "url": "https://www.newscientist.com/article/2601885-the-great-atom-debate-has-been-raging-since-ancient-greece/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026-12-01T19:00:00+00:00",
-      "category": "Stiinta",
-      "summary": "De la Aristotel la Isaac Newton, fizicienii și filozofii s-au certat asupra naturii celor mai mici componente ale realității timp de milenii. Columnistul Paul Halpern explorează Marea Dezbatere Atom – și de ce este încă furioasă",
-      "instagram_caption": "The Great Atom Debate has been raging since ancient Greece\n\nCiteste pe nexas.ro/stiri/",
-      "hashtags": [
-        "#NEXAS",
-        "#Stiinta",
-        "#Science",
-        "#Descoperiri",
-        "#Inovatie"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Stiinta news: The Great Atom Debate has been raging since ancient Greece. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
       "title": "Cezar Ouatu despre 1 Decembrie: „Dezechilibru total pe scara valorică”",
       "source": "Google Ent",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVTRPVmRWU21FYzhBVWpITHRFcGphNlNjMFE3eERybE4xYUlzekNlSlVWWlFVbUdiZDZJV2ZuZEktYWJMeHlra29RTV9jbnAwemJfaVM0cm8takNfQ1pqeExZSERuRVVQQmdpMnlwd01CTjA0bUcyeTVfejNIOEZIX2FKVnhJc1JQdXc4SHM5M2JJdlFoaVRQZ2VWbmM0Z0ZQUnBlcldB0gGuAUFVX3lxTFA0UzNGamplbGVsTG9EbWZ1eDdldFBLZ19pSXowa25kSUtJQnpaYi1sOGhOaG9WSzVRWFNUMTFVOUtOWkJ0Ym5jSDB2ejR2MHpfS0lCUkFLTi1LTWtZbWJuelJiel81cXVwbVBBTXFOb0lENlRvWXFpc3V1NGU2TFdIcWpPQVkyN0xZZ2hNTkhJMDNOS2pqa1dlOW5ubDVQOS1yT1J1dlgyTEhQVXVaQQ?oc=5",
@@ -4382,45 +4574,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Entertainment news: Cezar Ouatu, interviu special de 1 Decembrie: „E un dezechilibru total pe scara valorică, dar ne... . Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "CellGemma: Prezicerea răspunsurilor celulare pentru a accelera cercetarea cancerului",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "date": "2026-12-01T17:01:46+00:00",
-      "category": "AI & Tech",
-      "summary": "CellGemma, un model inovator dezvoltat de Google DeepMind, folosește inteligența artificială pentru a prezice cu acuratețe răspunsurile celulare. Această capacitate avansată este esențială în cercetarea oncologică, permițând oamenilor de știință să înțeleagă mai bine comportamentul celulelor în contextul cancerului și să testeze noi ipoteze mult mai rapid. Prin anticiparea reacțiilor celulare, CellGemma accelerează descoperirile și dezvoltarea de noi strategii terapeutice împotriva acestei boli.",
-      "instagram_caption": "Descoperă CellGemma de la Google DeepMind! 🧬 Un model AI revoluționar care prezice răspunsurile celulare, accelerând cercetarea în lupta împotriva cancerului. Imaginează-ți impactul! 🔬 Ajută la înțelegerea comportamentului celular și la dezvoltarea rapidă de noi tratamente. O speranță reală în medicină! #AI #CercetareCancer #DeepMind #CellGemma #Medicina #Inovatie",
-      "hashtags": [
-        "CellGemma",
-        "AI",
-        "CercetareCancer",
-        "GoogleDeepMind",
-        "Medicina",
-        "Tehnologie"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for AI & Tech news: CellGemma: Predicting cell responses to help accelerate cancer research. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "OpenAI și AWS își extind parteneriatul la re:Invent",
-      "source": "OpenAI Blog",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "date": "2026-12-01T16:30:00+00:00",
-      "category": "AI & Tech",
-      "summary": "OpenAI și AWS își extind parteneriatul pentru a ajuta companiile să-și consolideze apărarea cibernetică și să integreze inteligența artificială în producție.",
-      "instagram_caption": "OpenAI și AWS își unesc forțele pentru a revoluționa securitatea cibernetică și a aduce inteligența artificială la scară largă! 🚀 La evenimentul re:Invent, cele două companii au anunțat extinderea parteneriatului lor, concentrându-se pe consolidarea apărării cibernetice a companiilor și pe integrarea AI în procesele de producție. O mișcare strategică pentru un viitor mai sigur și mai inteligent! 🔒🧠 #OpenAI #AWS #AI #SecuritateCibernetica #reInvent #ParteneriatTech",
-      "hashtags": [
-        "OpenAI",
-        "AWS",
-        "AI",
-        "SecuritateCibernetica",
-        "reInvent",
-        "ParteneriatTech",
-        "Tehnologie"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for AI & Tech news: OpenAI and AWS expand partnership at re:Invent. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "Când va fi înmormântat Mihai Coadă. Emil Mitrache, mărturisiri sfâșietoare despre fostul coleg din „La Bloc”: „Era grav bolnav”",
@@ -4500,42 +4653,6 @@
       "image_prompt": "Premium editorial photograph for Sanatate news: Dr. Ronny Berkovitz vine la București pentru lansarea volumului „Dependenți”, la Târgul de Carte Gau. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "Cele mai bune oferte de ultimă oră pe care să le iei înainte de încheierea Cyber ​​Monday",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
-      "date": "2026-12-01T03:30:28+00:00",
-      "category": "AI & Tech",
-      "summary": "Cyber ​​Monday se apropie de sfârșit, încheind weekendul plin de oferte și reduceri de sărbători cu o rundă finală de oferte. Doar câteva dintre cele mai bune oferte au expirat în ultimele zile; cu toate acestea, pe măsură ce orele trec și ne apropiem de miezul nopții, mai multe articole, inclusiv AirPods Pro 3 și […]",
-      "instagram_caption": "The best last-minute deals to grab before Cyber Monday ends\n\nCiteste pe nexas.ro/stiri/",
-      "hashtags": [
-        "#NEXAS",
-        "#AI",
-        "#Tech",
-        "#Tehnologie",
-        "#InteligentaArtificiala"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for AI & Tech news: The best last-minute deals to grab before Cyber Monday ends. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Craniile antice provoacă decenii de gândire despre evoluția umană",
-      "source": "Science Daily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
-      "date": "2026-12-01T01:32:12+00:00",
-      "category": "Stiinta",
-      "summary": "O analiză extinsă a craniilor antice sugerează că evoluția creierului uman mai mare și a fețelor mai mici a fost mult mai puțin simplă decât credeau oamenii de știință cândva. Schimbările evolutive aleatorii, constrângerile biologice și descoperirile culturale ar fi putut juca un rol mult mai mare în modelarea umanității.",
-      "instagram_caption": "Ancient skulls challenge decades of thinking about human evolution\n\nCiteste pe nexas.ro/stiri/",
-      "hashtags": [
-        "#NEXAS",
-        "#Stiinta",
-        "#Science",
-        "#Descoperiri",
-        "#Inovatie"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Stiinta news: Ancient skulls challenge decades of thinking about human evolution. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
       "title": "Episodul 13: Răzbunarea e un fel de mâncare care se mănâncă rece - Sezonul 1 - Fără urmă - VOYO",
       "source": "Google Ent",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQVUxTURQaDhIWjNZajZsUHN4X1dKMmozV0JnMTQzbmlQNVVIdXlvMVJsSHlUNm4zODV1cmNTVmZRb3FWZkdNQjBfWjZZLTE2Q2ZZSndBMnFmd29VOElBODBjcGVTQWlONnkyMFU2akFfU3JlNml0bVFoQUszVlhkX2pJUDJQT3dXUmlnV0xjbUVibldWWUlPZm9EQ3BlZnNrY2F3RlpnZC1ySm5JR2NZb1RBWHZONzNQYlFoQTNvTEVidXc?oc=5",
@@ -4552,81 +4669,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Entertainment news: Episodul 13: Răzbunarea e un fel de mâncare care se mănâncă rece - Sezonul 1 - Fără urmă - VOYO. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Alimentul pe care medicii recomandă să îl eviți după vârsta de 60 de ani - Ziare.com",
-      "source": "Google Sanatate",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSWsycjJwVFdzeGt3X01UcjNQbTRhMzNTMG5CQmJwZ2MzZGU2Q1BZWk9raHVpUGdzOHJGMFJqajc1eHNKMC1tTHFNUW5wVkxWMDAzY1ZQbjJXbkpUWWhCRzhMdmlEbW45V2hQYjE4Q29SUElDcDh2cDQtbFBIUG9CMVZvTGNTb2NuQW5YdDBB0gGWAUFVX3lxTE4yVTl5WEJ1dWp4NWE1WDdkV3dUa0lZWFRKdHA2a3hOWDFWRi1fMFRtb2NRaUtiN2lEbE5fQmx1Qzk5M29veWNZVlpEMU04b2ZaWkFYRGYwSzU0c21BaWpVR2h6NjRramV6bzhjS2swNlZwTUtzQ3AtdEVra3dKek5HSXlEdDZNWVNEOWJKeUN1VTFFNzRTUQ?oc=5",
-      "date": "2026-11-30T18:36:27+00:00",
-      "category": "Sanatate",
-      "summary": "Alimentul pe care medicii recomandă să îl eviți după vârsta de 60 de ani Ziare.com",
-      "instagram_caption": "Alimentul pe care medicii recomandă să îl eviți după vârsta de 60 de ani - Ziare.com\n\nCiteste pe nexas.ro/stiri/",
-      "hashtags": [
-        "#NEXAS",
-        "#Sanatate",
-        "#Health",
-        "#Medicina",
-        "#Wellness"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sanatate news: Alimentul pe care medicii recomandă să îl eviți după vârsta de 60 de ani - Ziare.com. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Groaza de dentist. Cum a învins-o în sfârşit după 10 ani de amânări",
-      "source": "Mediafax",
-      "url": "https://www.mediafax.ro/sanatate/groaza-de-dentist-cum-a-invins-o-in-sfarsit-dupa-10-ani-de-amanari-p-23852319",
-      "date": "2026-11-30T18:01:03+00:00",
-      "category": "Sanatate",
-      "summary": "Frica de dentist, sau dentafobia, reprezintă o barieră psihologică puternică, împiedicând mulți să caute ajutor medical ani la rând. Chiar și cu dureri cronice sau crize acute, pacienții amână vizita, suferind în tăcere. Această anxietate este alimentată de rușinea legată de starea danturii, teama de judecată și amintirile unor experiențe dureroase anterioare, perpetuând un cerc vicios al evitării și degradării sănătății orale.",
-      "instagram_caption": "🦷 Frica de dentist e o realitate pentru mulți! Ani de amânări, dureri ascunse și rușinea de a cere ajutor... Așa sună povestea multor pacienți care se confruntă cu dentafobia. E o luptă psihologică reală, alimentată de teama de judecată și amintiri dureroase. Dar se poate învinge! 💪 Povestea din articol ne arată cum o persoană a reușit să depășească această teamă după un deceniu. Nu ești singur/ă! Ce te-a ajutat pe tine? 👇",
-      "hashtags": [
-        "#Dentafobie",
-        "#FricaDeDentist",
-        "#SănătateOrală",
-        "#DepășeșteTeama",
-        "#Stomatologie",
-        "#Anxietate",
-        "#NEXAS"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sanatate news: Groaza de dentist. Cum a învins-o în sfârşit după 10 ani de amânări (P). Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Analiză de sânge detectează riscul de probleme de memorie cu până la 10 ani înainte",
-      "source": "CSID",
-      "url": "https://www.csid.ro/sanatate/sanatate-health/21369192-21369192/",
-      "date": "2026-11-30T17:31:12.788381+00:00",
-      "category": "Sanatate",
-      "summary": "O simplă analiză de sânge ar putea oferi indicii despre riscul de apariție a problemelor de memorie cu mulți ani înainte ca primele simptome să devină vizibile. Cercetătorii de la Mayo Clinic au identificat un.",
-      "instagram_caption": "O descoperire uimitoare! 🧠🔬 O simplă analiză de sânge ar putea detecta riscul de probleme de memorie cu până la 10 ani înainte de apariția simptomelor. Cercetătorii de la Mayo Clinic au făcut un pas important. Un avans major în prevenția și tratamentul afecțiunilor cognitive. Află mai multe pe NEXAS!",
-      "hashtags": [
-        "#Sanatate",
-        "#Memorie",
-        "#Cercetare",
-        "#MayoClinic",
-        "#AnalizaDeSange",
-        "#NEXAS"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sanatate news: Analiza de sânge care ar putea anticipa problemele de memorie cu până la 10 ani înainte de apariția . Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Netflix stârnește critici cu noul film inspirat de un roman clasic: „E mai apropiat de universul Disney decât de capodopera literaturii” - HotNews.ro",
-      "source": "Google Ent",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQTZuUmNaUGpONWRRME5oMDh4bXQwTldaU0M3VHJTS3R1T2hNZEZRUVd3ODBLVGI5MTVZTHV6N2xRVXc4NHVQZDJfcnBudHQ3VURMemRucFpaeEI2R05BZUoyVmd4dG1pMHNKNFMzeFNEM0JibmZVX1JadW9PWnktaDl6Q2VXb3RKSi1WSlNNa0FTSU9TSlJ0Nk14Wml5OFFfM2s2Um9xYzhCOXFBVy1MazJYSXZHQXlwYjU2aWRFM2ZLUDM4blVfdExmZ20tS2xEUkJ0Q1lpaXF1Y3lLQ2QyaEl3VXAxY3dkYXZkcGdVVGJ2dw?oc=5",
-      "date": "2026-11-30T17:20:47+00:00",
-      "category": "Entertainment",
-      "summary": "Netflix stârnește critici cu noul film inspirat de un roman clasic: „E mai apropiat de universul Disney decât de capodopera literaturii” HotNews.ro De astazi, pe Netflix, „Cocosatul, sufletul Parisului”, cu Vincent Cassel. Transformarea spectaculoasa a actorului. Povestea barbatului care l-ar fi inspirat pe Victor Hugo sa creeze personajul Quasimodo. Urban.ro",
-      "instagram_caption": "Netflix stârnește critici cu noul film inspirat de un roman clasic: „E mai apropiat de universul Disney decât de capodopera literaturii” - HotNews.ro\n\nCiteste pe nexas.ro/stiri/",
-      "hashtags": [
-        "#NEXAS",
-        "#Entertainment",
-        "#Vedete",
-        "#Divertisment",
-        "#Lifestyle"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Entertainment news: Netflix stârnește critici cu noul film inspirat de un roman clasic: „E mai apropiat de universul Dis. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "Connecticut plănuiește vânzarea de datorii de 1,2 miliarde de dolari pentru upgrade-uri de transport",
@@ -4646,46 +4688,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Bursa & Piete news: Connecticut Plans $1.2 Billion Debt Sale for Transit Upgrades. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Actorul Eric Winter din serialul „The Rookie”, mesaj tranșant pentru fani. „O lipsă de respect față de copiii mei, față de soția mea” - HotNews.ro",
-      "source": "Google Ent",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQekxDbENhc3NSYXV4d2JoaURQWl9IUHBsTUxJMGpYclp6OGdaeU9WVExlOG1OV3RQTGZmWW16MFNzOE1FRHBmb0s4eDJjZzEwUnJaYl9RNGszQWI5OTdkSThnRDl6elNWYmd2aU5FMlF1cXQySDd4cDFsRzdqYUVHSWtQSnUzUnFnRnFjWTBjZDB3YmxpNS0xZE5ndkFjdlhDUmhtUjNTVWZYdEpWQnVmWGhpSVFsT3NSMWhCZGZWOTZXRVByLU50cXZEZXA2TE9PYnBoeDdQWUdhekV2WjVjZVB1VkpMMHFY?oc=5",
-      "date": "2026-11-30T16:14:22+00:00",
-      "category": "Entertainment",
-      "summary": "Actorul Eric Winter din serialul „The Rookie”, mesaj tranșant pentru fani. „O lipsă de respect față de copiii mei, față de soția mea” HotNews.ro",
-      "instagram_caption": "Actorul Eric Winter din serialul „The Rookie”, mesaj tranșant pentru fani. „O lipsă de respect față de copiii mei, față de soția mea” - HotNews.ro\n\nCiteste pe nexas.ro/stiri/",
-      "hashtags": [
-        "#NEXAS",
-        "#Entertainment",
-        "#Vedete",
-        "#Divertisment",
-        "#Lifestyle"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Entertainment news: Actorul Eric Winter din serialul „The Rookie”, mesaj tranșant pentru fani. „O lipsă de respect față . Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Netflix, obligată să plătească 420.000 € Italiei pentru o glumă despre David",
-      "source": "Google Ent",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQX3lFcW9Sc25SRmRtZldTLUYtdUl5bk9SeE44YzZucGRZY2ZxYWdfaGlSRTJ3X0tHQXNHYzN6SlRhNFpldFhaQTQ3Z2NENGdPaWJhWmxLVUZYMlF1LWhsYjRreHowd2tNdWs2Q0sxeVdsQVFyZUNMTEpLS2MxTnlMM0hGcldqU3FkVG1lYjhZcVo1cnR1azNiUzdrNktFSl9aRmI0WEpBU3JxN0lDMFlQUHlUSUZOUkZfalVNWUtEZ25DQm9INHRDRDF4NGhqMm5Ic1NIQW13c3hBdGtRVkFjOGZqLXNSZ3BZMVR1UmVrVExwd21UOGFxeVZLOFFPbURiZFdlOUdJY1Atdw?oc=5",
-      "date": "2026-11-30T10:34:35+00:00",
-      "category": "Entertainment",
-      "summary": "Netflix a fost obligată să plătească Ministerului Culturii din Italia despăgubiri de 420.000 de euro. Decizia vine în urma unei scene din filmul „6 Underground”, unde o glumă despre organele genitale ale celebrei statui a lui David, realizată de Michelangelo, a fost considerată „denigratoare” de către judecătorii italieni.",
-      "instagram_caption": "O glumă costisitoare! 💰 Netflix trebuie să plătească 420.000 de euro Italiei, după ce o scenă din filmul „6 Underground” a fost considerată denigratoare la adresa celebrei statui a lui David, opera lui Michelangelo. Judecătorii italieni au decis că gluma despre organele genitale ale capodoperei a lezat patrimoniul cultural. Ce părere aveți? 🤔 #Netflix #Italia #StatuiaLuiDavid #Michelangelo #6Underground #Cultura #Amenda #GlumaScumpa",
-      "hashtags": [
-        "Netflix",
-        "Italia",
-        "StatuiaLuiDavid",
-        "Michelangelo",
-        "6Underground",
-        "Cultura",
-        "Amenda",
-        "GlumaScumpa",
-        "PatrimoniuCultural"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Entertainment news: VIDEO O glumă despre penisul lui David, opera lui Michelangelo, a costat Netflix 420.000 de euro / J. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "Israelul va permite primilor forțe de menținere a păcii străine să se desfășoare în Gaza",
@@ -4950,25 +4952,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Bursa & Piete news: Malaysia Index Rejig Puts Tech, Power Stocks in Focus for 2027. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Braskem, creditorii ajung la o înțelegere pentru reorganizarea datoriilor în afara judiciar",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-23/braskem-creditors-reach-deal-on-out-of-court-debt-revamp",
-      "date": "2026-11-23T16:25:27+00:00",
-      "category": "Bursa & Piete",
-      "summary": "Braskem SA și creditorii săi au ajuns la un acord cu privire la termenii principali ai unui acord de restructurare extrajudiciară, un pas cheie în eforturile gigantului petrochimic brazilian de a-și reface datoria după luni de negocieri tensionate.",
-      "instagram_caption": "Braskem, Creditors Reach Deal on Out-of-Court Debt Revamp\n\nCiteste pe nexas.ro/stiri/",
-      "hashtags": [
-        "#NEXAS",
-        "#Bursa",
-        "#Piete",
-        "#Investitii",
-        "#Finance",
-        "#BVB"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Bursa & Piete news: Braskem, Creditors Reach Deal on Out-of-Court Debt Revamp. Professional photorealistic style. No text, no logos, no watermarks."
     }
   ]
 }
