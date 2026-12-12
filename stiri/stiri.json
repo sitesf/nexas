@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T22:30:46.913651+00:00",
+  "updated_at": "2026-12-12T06:51:16.509996+00:00",
   "run_log": {
     "AI & Tech": 3,
     "Sport": 3,
@@ -16,19 +16,348 @@
       "title": "De ce nu ai nevoie de un „nou tu” în noul an",
       "source": "Healthline",
       "url": "https://www.healthline.com/health-news/build-healthy-habits-beyond-new-year-resolutions",
-      "date": "2026-12-11T22:29:29.765436+00:00",
+      "date": "2026-12-12T06:49:53.613325+00:00",
       "category": "Sanatate",
-      "summary": "Schimbările mici și îngăduința față de propriile greșeli te pot ajuta să dezvolți obiceiuri mai sănătoase. O dată din calendar nu îți definește sănătatea. Începutul treptat și consistența sunt mai sustenabile decât rezoluțiile ambițioase, explică redactorul-șef Healthline, Robin Hough.",
-      "instagram_caption": "Fără presiunea unui „nou tu” anul acesta! 🛑 Schimbările mici și blândețea față de tine funcționează mult mai bine decât rezoluțiile drastice. Consecvența bate perfecțiunea. Tu ce obicei sănătos păstrezi? 👇✨",
+      "summary": "Ideea „An nou, tu cel nou” este ademenitoare, dar o singură dată din calendar nu îți determină sănătatea. Schimbările mici și consecvența sunt mai sustenabile decât rezoluțiile ambițioase. Redactorul-șef Healthline, Robin Hough, explică de ce.",
+      "instagram_caption": "Ai nevoie de un „nou tu” anul acesta? 🤔 Redactorul-șef Healthline, Robin Hough, explică de ce schimbările mici și blândețea față de sine sunt mult mai eficientă pe termen lung decât rezoluțiile drastice. Tu ce obiceiuri sănătoase vrei să adopți? 💚",
       "hashtags": [
         "NEXAS",
         "Sanatate",
-        "ObiceiuriSanatoase",
         "StareDeBine",
-        "DezvoltarePersonala"
+        "ObiceiuriSanatoase",
+        "NoulAn"
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Sanatate news: Letter from the Editor-in-Chief: Why You Don’t Need a ‘New You’ This New Year. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Sfântul Spiridon, prăznuit pe 12 decembrie: Legenda opincilor uzate",
+      "source": "CSID",
+      "url": "https://www.csid.ro/stiri/sfantul-spiridon-praznuit-pe-12-decembrie-legenda-opincilor-uzate-si-motivul-pentru-care-este-numit-sfantul-calator-21372426/",
+      "date": "2026-12-12T06:49:50.028191+00:00",
+      "category": "Sanatate",
+      "summary": "Pe 12 decembrie îl prăznuim pe Sfântul Spiridon, episcopul Trimitundei. Află unde se află moaștele sale și care este fascinanta legendă a opincilor care se uzează, motiv pentru care este numit „sfântul călător”. O tradiție plină de credință și mister.",
+      "instagram_caption": "Pe 12 decembrie este prăznuit Sfântul Spiridon! ✨ Știi de ce este supranumit „sfântul călător”? Legenda spune că opincile sale se uzează pentru că, în fiecare noapte, sfântul cutreieră lumea pentru a-i ajuta pe cei în nevoie. Moaștele sale întregi se află în Corfu. 🙏📿 #SfântulSpiridon #Tradiții #Sărbătoare #NEXAS",
+      "hashtags": [
+        "SfântulSpiridon",
+        "Tradiții",
+        "Sărbătoare",
+        "Orthodoxy",
+        "NEXAS"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sanatate news: Sfântul Spiridon, prăznuit pe 12 decembrie. Legenda opincilor uzate și motivul pentru care este numi. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Explozie puternică la o fabrică de explozivi din Serbia, lângă Belgrad",
+      "source": "G4Media",
+      "url": "https://www.g4media.ro/explozie-puternica-in-zona-unei-fabrici-de-explozibili-din-serbia-langa-belgrad-autoritatile-au-dispus-evacuarea-locuitorilor-din-zona.html",
+      "date": "2026-12-12T06:49:32+00:00",
+      "category": "Romania",
+      "summary": "O explozie puternică a avut loc sâmbătă dimineața la un complex chimic și fabrică de explozivi din Baric, o suburbie a Belgradului. Deflagrația, auzită la kilometri distanță, a determinat autoritățile sârbe să dispună evacuarea locuitorilor din zonă. Momentan nu au fost raportate victime, iar cauzele sunt în curs de investigare.",
+      "instagram_caption": "💥 Explozie puternică în Serbia! O deflagrație a avut loc la o fabrică de explozivi din Baric, lângă Belgrad. Autoritățile au dispus evacuarea urgentă a locuitorilor din zonă. Din fericire, nu au fost raportate victime până în acest moment. Pompierii și echipele de intervenție sunt la fața locului. 🚨",
+      "hashtags": [
+        "NEXAS",
+        "Serbia",
+        "Belgrad",
+        "Explozie",
+        "StiriExterne"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Romania news: Explozie puternică în zona unei fabrici de explozibili din Serbia, lângă Belgrad / Autoritățile au d. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Metalul Buzău - CSM Reșița: Live Video la Digi Sport 1, ora 12:00",
+      "source": "DigiSport",
+      "url": "https://www.digisport.ro/fotbal/liga-2/cs-dinamo-si-cetatea-suceava-au-remizat-spectaculos-programul-complet-al-etapei-a-17-a-din-liga-2-4655059",
+      "date": "2026-12-12T06:48:17+00:00",
+      "category": "Sport",
+      "summary": "Meciul dintre Metalul Buzău și CSM Reșița, contând pentru etapa a 17-a din Liga 2, este transmis în direct astăzi, de la ora 12:00, pe Digi Sport 1. Partida face parte din runda curentă a ligii secunde difuzată de post.",
+      "instagram_caption": "⚽ Meci important în Liga 2! Metalul Buzău întâlnește CSM Reșița în etapa a 17-a. Urmărește partida în direct la Digi Sport 1, începând cu ora 12:00! 📺🔥 #Liga2 #MetalulBuzau #CSMResita #DigiSport #FotbalRomanesc",
+      "hashtags": [
+        "Liga2",
+        "MetalulBuzau",
+        "CSMResita",
+        "DigiSport",
+        "FotbalRomanesc"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sport news: Metalul Buzău - CSM Reșița Live Video 12:00, Digi Sport 1 | Liga 2: etapa 17. Meciurile transmise de. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Idolul neștiut al lui Nicolae Stanciu și tricoul păstrat de la Mirel Rădoi",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.ro/cine-este-idolul-surpriza-al-lui-nicolae-stanciu-si-ce-tricou-pastreaza-de-la-mirel-radoi-21614051",
+      "date": "2026-12-12T06:45:58+00:00",
+      "category": "Sport",
+      "summary": "Nicolae Stanciu a făcut dezvăluiri inedite în primul său interviu de după transferul la Universitatea Cluj. Fotbalistul a vorbit despre jucătorul pe care l-a idolatrizat în copilărie și a povestit despre un tricou special pe care îl păstrează de la Mirel Rădoi.",
+      "instagram_caption": "Dezvăluiri surpriză de la Nicolae Stanciu după transferul la Universitatea Cluj! ⚽ Află cine este idolul său din fotbal și ce tricou de colecție păstrează cu mândrie de la Mirel Rădoi. 👕 Toate detaliile în articolul de pe site! 🔗",
+      "hashtags": [
+        "NicolaeStanciu",
+        "UCluj",
+        "MirelRadoi",
+        "FotbalRomanesc",
+        "Liga1",
+        "NEXAS"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sport news: Cine este idolul-surpriză al lui Nicolae Stanciu și ce tricou păstrează de la Mirel Rădoi. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Modi, întâmpinat de protestatari sikh la un miting din Toronto",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally?traffic_source=rss",
+      "date": "2026-12-12T06:39:01+00:00",
+      "category": "International",
+      "summary": "Activisti separatisti sikh au fost huiduiti in timp ce încercau sa protesteze fata de premierul indian Narendra Modi la un miting organizat in Toronto, Canada. Evenimentul a generat tensiuni si reactii aprinse din partea sustinatorilor.",
+      "instagram_caption": "Protestatari sikh și susținători ai premierului indian Narendra Modi s-au confruntat la un miting din Toronto, Canada. Activistii separatisti au fost huiduiti in timpul manifestatiei. 🇨🇦🇮🇳 Află mai multe detalii pe site-ul nostru!",
+      "hashtags": [
+        "NEXAS",
+        "StiriExterne",
+        "India",
+        "Canada",
+        "Toronto",
+        "Protest"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for International news: India’s Modi faces Sikh protesters at Toronto rally. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "VIDEO. Momentul exploziei de la fabrica din Serbia, simțit în Timiș și Arad",
+      "source": "HotNews",
+      "url": "https://hotnews.ro/momentul-in-care-explodeaza-fabrica-de-explozivi-din-serbia-bubuiturile-s-au-auzit-pana-in-timis-si-arad-2429934",
+      "date": "2026-12-12T06:38:23+00:00",
+      "category": "Romania",
+      "summary": "O explozie puternică a avut loc la o fabrică din localitatea sârbă Baric, la sud-vest de Belgrad. Martorii au surprins o minge de foc și o coloană densă de fum negru, imaginile fiind distribuite pe rețelele sociale. Bubuiturile s-au auzit sâmbătă dimineață până în județele Timiș și Arad.",
+      "instagram_caption": "💥 O explozie violentă a avut loc la o fabrică din localitatea Baric, Serbia, la sud-vest de Belgrad. O minge de foc uriașă și fum dens au fost surprinse de martori, iar bubuiturile s-au resimțit sâmbătă dimineață până în Timiș și Arad. Vezi imagini șocante pe site! 🚨🇷🇸 #NEXAS #StiriExterne #Serbia #Explozie #Timis #Arad #BreakingNews",
+      "hashtags": [
+        "NEXAS",
+        "StiriExterne",
+        "Serbia",
+        "Explozie",
+        "Timis",
+        "Arad",
+        "BreakingNews"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Romania news: VIDEO Momentul exploziei de la fabrica din Serbia. Bubuiturile s-au auzit până în Timiș și Arad. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Cutremur în Serbia după exploziile de la fabrica de armament",
+      "source": "Digi24",
+      "url": "https://www.digi24.ro/stiri/externe/cutremur-in-serbia-la-o-ora-dupa-exploziile-de-la-fabrica-de-armament-de-langa-belgrad-4076365",
+      "date": "2026-12-12T06:38:11+00:00",
+      "category": "Romania",
+      "summary": "Un cutremur cu magnitudinea 2,9 s-a produs sâmbătă dimineață în Serbia, la scurt timp după exploziile puternice înregistrate la o fabrică de armament de lângă Belgrad. Incidentul de la uzină s-a soldat cu pagube materiale semnificative și mai multe persoane rănite, amplificând panica în rândul locuitorilor din zonă.",
+      "instagram_caption": "⚡️ Un cutremur de 2,9 a avut loc sâmbătă dimineață în Serbia, la scurt timp după exploziile devastatoare de la fabrica de armament din apropierea Belgradului. Efectele exploziilor: pagube materiale și mai mulți răniți. 🚨 Află toate detaliile pe NEXAS!",
+      "hashtags": [
+        "NEXAS",
+        "StiriExterne",
+        "Serbia",
+        "Cutremur",
+        "Belgrad",
+        "BreakingNews"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Romania news: Cutremur în Serbia, la o oră după exploziile de la fabrica de armament de lângă Belgrad. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Gigi Becali a intrat în vestiarul FCSB și i-a șocat pe jucători",
+      "source": "ProSport",
+      "url": "https://www.prosport.ro/fotbal-intern/superliga/gigi-becali-scandal-in-vestiarul-fcsb-20586883",
+      "date": "2026-12-12T06:32:46+00:00",
+      "category": "Sport",
+      "summary": "Fostul fotbalist Dorin Goian și-a amintit de perioada petrecută la FCSB (2004-2009) și de momentele în care Gigi Becali intra furios în vestiar pentru a-și „trezi” jucătorii după rezultate slabe, criticându-i dur pe aceștia.",
+      "instagram_caption": "Cum reacționa Gigi Becali când FCSB nu avea parcursul dorit? 🚨 Dorin Goian a povestit cum patronul intra în vestiar și îi punea la punct pe fotbaliști după meciurile slabe. ⚽️ Vremurile în care vestiarul roș-albastru era luat cu asalt! 🔴🔵 #FCSB #GigiBecali #DorinGoian #FotbalRomanesc #Liga1",
+      "hashtags": [
+        "FCSB",
+        "GigiBecali",
+        "DorinGoian",
+        "FotbalRomanesc",
+        "Liga1"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sport news: Gigi Becali a intrat în vestiarul FCSB și i-a lăsat mască pe fotbaliști: „Ne-a făcut cu ou și cu oțe. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Transelectrica: 4.000 MW noi în energie și stocare până în 2026",
+      "source": "Economica",
+      "url": "https://www.economica.net/4000-mw-noi-2026-sen-transelectrica_1003996.html",
+      "date": "2026-12-12T06:25:51+00:00",
+      "category": "Business",
+      "summary": "România se apropie de 4.000 MW în noi capacități de producție și stocare a energiei electrice puse în funcțiune până în 2026, conform datelor publicate de Transelectrica. Operatorul Național estimează că ritmul de dezvoltare a Sistemului Energetic Național se va menține la fel de ridicat și anul viitor.",
+      "instagram_caption": "⚡ Aproape 4.000 MW noi în energie și stocare vor fi puși în funcțiune în 2026, arată datele Transelectrica! Ritmul accelerat de dezvoltare a Sistemului Energetic Național se va menține la fel și anul viitor. 🔋📈 #NEXAS #Energie #Transelectrica #Romania #GreenEnergy",
+      "hashtags": [
+        "NEXAS",
+        "Energie",
+        "Transelectrica",
+        "Romania",
+        "StocareEnergie"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Business news: 4.000 MW noi de producție și stocare de energie electrică puși în funcțiune în 2026 până acum, la fe. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Ucraina și Rusia semnalează susținere pentru armistițiul propus de Trump",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-12T06:02:14+00:00",
+      "category": "International",
+      "summary": "Putin și Zelenski au avut convorbiri separate cu Trump pentru a discuta un schimb de prizonieri planificat și propuneri de armistițiu pentru Crăciun și Anul Nou, susținute de acesta.",
+      "instagram_caption": "Ucraina și Rusia au semnalat susținere pentru un armistițiu de sărbători propus de Donald Trump. 🇺🇦🇷🇺 Putin și Zelenski au discutat separat cu Trump despre un schimb de prizonieri și încetarea focului. Rămâi la curent cu știrile internaționale pe NEXAS! 🌐",
+      "hashtags": [
+        "NEXAS",
+        "StiriExterne",
+        "Ucraina",
+        "Rusia",
+        "DonaldTrump"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for International news: Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Profit Insider: Tranzacții importante și magazine vândute pe piață",
+      "source": "Profit.ro",
+      "url": "https://www.profit.ro/stiri/economie/pe-profit-insider-magazine-vandute-23049603?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "date": "2026-12-12T06:00:52+00:00",
+      "category": "Business",
+      "summary": "Platforma Profit Insider aduce detalii în premieră despre tranzacții importante și vânzări de magazine. Instrumentul pe bază de abonament oferă informații exclusive din business, date financiare, analize de piață și date despre modificările fiscale pregătite de autorități.",
+      "instagram_caption": "🛍️ Tranzacții importante pe piață! Află detalii exclusive despre magazine vândute și mutări strategice în business. Profit Insider îți aduce date financiare în premieră și informații economice esențiale. Intră pe NEXAS pentru detalii! 📈💼",
+      "hashtags": [
+        "NEXAS",
+        "ProfitInsider",
+        "Business",
+        "Tranzactii",
+        "Economie",
+        "Retail"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Business news: Pe Profit Insider: Magazine vândute. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Tranzacții pe piața de retail: Magazine vândute. Detalii exclusive",
+      "source": "Profit.ro",
+      "url": "https://www.profit.ro/stiri/economie/pe-profit-insider-magazine-vandute-23049603?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "date": "2026-12-12T06:00:52+00:00",
+      "category": "Bursa & Piete",
+      "summary": "Platforma Profit Insider dezvăluie noi tranzacții importante pe piața de retail, unde magazine cunoscute și-au schimbat proprietarii. Serviciul oferă informații de business exclusive despre tranzacții majore, decizii strategice, rezultate financiare și modificări legislative pregătite de autorități.",
+      "instagram_caption": "🏪 Mișcări importante pe piața de retail! Mai multe magazine au fost vândute, conform informațiilor obținute de Profit Insider. Descoperă detaliile exclusive despre tranzacțiile marilor jucători și culisele mediului de afaceri românesc. 📈💼 Află mai multe pe Nexas! 🔗",
+      "hashtags": [
+        "NEXAS",
+        "Retail",
+        "Business",
+        "ProfitInsider",
+        "Tranzactii",
+        "Economie"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Bursa & Piete news: Pe Profit Insider: Magazine vândute. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Temperaturile vor depăși 20 de grad în februarie. Un climatolog avertizează că 2027 va fi marcat de... - Digi24",
+      "source": "Google Intl",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNX1BaUW9SUjIwa2JxWmRvZ25HbnU3ZnhDQ1p4bHlDelZyY0thRklrVlNZN0pkRS1PVnlxTGJUa0JrV2tZekF0bW1nR0NvQkVXRXJpLXJCQTlDQkxPS2dEeVlIeFFqYW8yUG9TUG5OdlN4SDdqTU5QZjFuREo5elg0elVnYmF1N1BKUmNNaFFKMklXVFRtcDVXQU1GdEFBODFqRmNmaW5xcXkyYWR6VnhPdW90NjJreG95a20yUnNVTUlQNDRwMVgzdWRfZ25tZ0ZCV2ZNUVhHbDZOSGFoSFc2TE5OSnBFQWRD0gHzAUFVX3lxTE5YZGpITFVUWjJpdUFMWmt5QzlNb3RTaDlkSTlqRHhSRHhDa25XZGVDNWo1ZVJIamFMRGo3dWduekZLWFRaaC0wT3RVMy1kaXJnanpvSjNmUEt6V2RkNkxEbGlPT3BuN3EtR21laVRjSTdXaUh4eThmNGJfekhpRUhLVnpvTlBqeE5VNFpjeU5paFhHclh5OWs1b2Z2dFdoWFJwOUVZcnMyR1BVd2kyRS0wZlBiSW1VQTZZVTYtZ0VqeC1lN1l3WFc5ZTFjbUM2VDZrQ1dhQXp5U01Cb1JfSlF3ZEpwR3NMVFVfN2VuY2xxQU1HOA?oc=5",
+      "date": "2026-12-12T05:06:17+00:00",
+      "category": "International",
+      "summary": "Temperaturile vor depăși 20 de grad în februarie. Un climatolog avertizează că 2027 va fi marcat de... Digi24 Anul 2027 va fi „aproape sigur” cel mai cald din istorie, anunță Met Office BBC „Dacă ați crezut că 2026 a fost fierbinte, așteptați datele că vor fi văzute anul 2027” HotNews.ro Climat/Cea de pe mai cald pe lume luni luni de la FP. Copernicus) Agerpres Anul 2027 ar pute",
+      "instagram_caption": "Temperaturile vor depăși 20 de grade în februarie. Un climatolog avertizează că 2027 va fi marcat de... - Digi24\n\nCiteste pe nexas.ro/stiri/",
+      "hashtags": [
+        "#NEXAS",
+        "#International",
+        "#StiriMondiale",
+        "#Lume",
+        "#Breaking"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for International news: Temperaturile vor depăși 20 de grade în februarie. Un climatolog avertizează că 2027 va fi marcat de. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Blockbuster-urile de final de an amenință recordurile de la box office",
+      "source": "Google Ent",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxObGpXTHhjZC1LblFlVTlpRTJqcXV2UlYxQmRwRnJ5amFUdzVLc21RTDBxSEQtaDJKMUdRQUxRcnNxMWtiUUhXLUpzdGNBcThLMHd2SEtUa2ZLdjg4ekkzYWtOTk9ra2lZbGN3SndBcTZxUDBsbTBXbFM1UHdjYTI2VWtsTVp5elFHWjZ6VWw4dllkR0g3VHN6dWRldVJFLUYwa2I4Q3E3LWYxWEZkRkhyaS1CYlhXeWh1cHBtM01PNWNleTc3QWhadUM1Nkdvd0t4Sm5lSUowTkhQR3Y3ZU5UN1gwRjNSTTBSaUdpQ0trQXVkOXItZURMZEt5YVFzUmV6WVVZX21EWHl5ZHM5eVc0QlFB?oc=5",
+      "date": "2026-12-12T05:00:14+00:00",
+      "category": "Entertainment",
+      "summary": "Ultimele superproducții ale anului se îndreaptă spre o confruntare epică în cinematografe, amenințând să spulbere recordurile de încasări. De la supereroi la lupte pentru putere, mersul la cinema a devenit o experiență premium, în timp ce biletele ajung să coste sume uriașe pentru fanii dispuși să plătească oricât pentru premiere.",
+      "instagram_caption": "🎬 Se dă bătălia finală la box office! Ultimele blockbustere ale anului promit încasări record și o experiență cinematografică totală în cinematuri. Tu ce film aștepți cel mai mult pe marele ecran? 🍿✨",
+      "hashtags": [
+        "#NEXAS #BoxOffice #Filme #Cinema #Blockbuster #Premiera"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Entertainment news: Ultimele filme „blockbuster” ale anului se pregătesc să spulbere recordul de încasări al box office-. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Apple ar putea renunța la seria iPhone Air după doar două generații",
+      "source": "Google News Tech",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUGYyWUQtQ0Uwb1ZCLWpBOFpmbFVNZmtNdjFEZmcxa3VySE5LOWNYSmJSWS1oUm9vakhmaF9rQUdzUGtCZ19aZ0kzMkN0eXNEQk5JSjBJNnpVWllxT001QlBGWTJPTEJwT1dielY0dHJGWFdYc3Q4bUFkVC1JNHpVOXNFUQ?oc=5",
+      "date": "2026-12-12T04:46:53+00:00",
+      "category": "AI & Tech",
+      "summary": "Apple se gândește să renunțe la linia iPhone Air după două generații, modelul lipsind din planurile pentru 2028. După eșecurile seriilor Mini și Plus, nici formatul ultra-subțire nu pare să convingă utilizatorii, iar iPhone Air 2 ar putea fi ultimul din această gamă.",
+      "instagram_caption": "Apple ar putea renunța la iPhone Air după doar două generații! 📱 Modelul ultra-subțire pare să urmeze sosește pe urmele seriilor Mini și Plus, lipsind din planurile companiei pentru 2028. Oare va fi iPhone Air 2 ultima șansă pentru acest format? Află mai multe pe site! 📉✨",
+      "hashtags": [
+        "NEXAS",
+        "Apple",
+        "iPhoneAir",
+        "TechNews",
+        "Smartphones"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for AI & Tech news: Apple ar putea renunța la linia iPhone Air după două generații. - Vietnam.vn. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "China ordonă companiilor de stat să sprijine piața imobiliară",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/china-orders-state-firms-to-back-property-push-reforms",
+      "date": "2026-12-12T03:33:19+00:00",
+      "category": "Bursa & Piete",
+      "summary": "China le-a cerut companiilor de stat să contribuie la crearea unui nou model de dezvoltare imobiliară, ca parte a reformelor menite să revitalizeze industria aflată în criză.",
+      "instagram_caption": "China cere companiilor de stat să sprijine sectorul imobiliar pentru a relansa industria aflată în criză. Măsura face parte din reformele economice majore ale statului. 🏙️📉 Află detaliile pe NEXAS!",
+      "hashtags": [
+        "NEXAS",
+        "China",
+        "Imobiliare",
+        "Economie",
+        "Bursa"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Bursa & Piete news: China Orders State Firms to Back Property, Push Reforms. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Studiu revoluționar: Creierul uman ar fi format din două organe distincte",
+      "source": "Mediafax",
+      "url": "https://www.mediafax.ro/sanatate/creierul-uman-ar-putea-fi-de-fapt-doua-organe-diferite-unite-intr-unul-singur-descoperirea-care-ar-putea-schimba-cercetarea-bolilor-neurologice-grave-23858614",
+      "date": "2026-12-12T03:16:27+00:00",
+      "category": "Sanatate",
+      "summary": "Cercetări recente coordonate de specialiști de la Universitatea Stanford contrazic viziunea tradițională asupra creierului ca organ unitar. Oamenii de știință sugerează că ceea ce numim creier ar putea fi, din punct de vedere evolutiv și biologic, rezultatul unirii a două sisteme nervoase distincte, descoperire ce ar putea influența studiul bolilor neurologice.",
+      "instagram_caption": "🧠 O descoperire radicală de la Universitatea Stanford ar putea schimba tot ce știm despre neurologie! Oamenii de știință sugerează că umanitatea ar putea avea, în, creierul nostru nu este un organ unitar, ci rezultatul unirii a două sisteme nervoase distincte din punct de vedere evolutiv. Află detaliile pe NEXAS! 🔗",
+      "hashtags": [
+        "#NEXAS",
+        "#StiriStiinta",
+        "#CreierUman",
+        "#Stanford",
+        "#Neurostiinte",
+        "#Descoperire"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sanatate news: Creierul uman ar putea fi, de fapt, două organe diferite, unite într-unul singur | Descoperirea care. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Cel mai nou proiect al co-fondatorului Zoox: un robot de livrare flexibil",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "date": "2026-12-12T00:11:21+00:00",
+      "category": "AI & Tech",
+      "summary": "Hyprlabs, compania co-fondată de Tim Kentley-Klay, declară că se angajează să ofere un model de afaceri care elimină taxele de livrare pentru clienți, aducând o inovație majoră în sectorul logistic și al tehnologiei autonome.",
+      "instagram_caption": "Robotul de livrare care își schimbă forma! 🤖 Hyprlabs, noul proiect al co-fondatorului Zoox, Tim Kentley-Klay, promite un model de afaceri fără taxe de livrare pentru clienți. Viitorul logisticii este aici! 📦✨ #NEXAS #TechNews #Robotics #Innovation",
+      "hashtags": [
+        "NEXAS",
+        "TechNews",
+        "Robotics",
+        "Innovation",
+        "Hyprlabs",
+        "DeliveryRobot"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for AI & Tech news: Zoox co-founder’s newest project is a shape-shifting delivery robot. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "Cauza morții fetiței de 3 ani din Sibiu: Ce au arătat medicii legiști",
@@ -84,20 +413,20 @@
       "image_prompt": "Premium editorial photograph for International news: Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "Extindere internațională și noi finanțări în construcții în 2026",
+      "title": "Companiile românești din construcții se extind puternic acasă și în 2026",
       "source": "Ziarul Financiar",
       "url": "https://www.zf.ro/companii/intre-cautari-de-noi-surse-de-finantare-si-tranzactii-companiile-din-constructii-si-au-consolidat-prezenta-in-2026-atat-in-romania-cat-si-peste-granite-23300985",
       "date": "2026-12-11T22:07:00+00:00",
       "category": "Business",
-      "summary": "Companiile românești din construcții și-au consolidat prezența în 2026 atât pe piața locală, cât și internațională. Un exemplu este deschiderea unei fabrici TeraPlast în Spania și inaugurarea primului magazin Dedeman în Grecia, marcând noi pași importanți în expansiunea regională a businessurilor din România.",
-      "instagram_caption": "Companiile românești din construcții se extind puternic peste hotare în 2026! 🏗️ De la noua fabrică TeraPlast din Spania, până la primul magazin Dedeman inaugurat în Grecia, businessurile locale își consolidează prezența internațională. 📈 Află detaliile pe NEXAS! 🔗 #Constructii #Business #Romania",
+      "summary": "Afacerile românești din construcții își continuă expansiunea externă și internă în 2026, căutând noi surse de finanțare și realizând tranzacții importante. Printre mișcările notabile se numără deschiderea unei fabrici TeraPlast în Spania și inaugurarea primului magazin Dedeman în Grecia.",
+      "instagram_caption": "Companiile românești din construcții dau noua rețetă a succesului! 🏗️ De la căutări de finanțare la extindere internațională, antreprenorii cuceresc piețele externe. 🌍 Exemple clare: noua fabrică TeraPlast în Spania și primul magazin Dedeman în Grecia. Creștere, ambiție și dezvoltare! 📈 Voi ce păreri aveți despre aceste mutări majore? Spuneți-ne în comentarii! 👇",
       "hashtags": [
+        "NEXAS",
         "Constructii",
-        "Business",
-        "Romania",
+        "BusinessRomania",
         "TeraPlast",
         "Dedeman",
-        "NEXAS"
+        "Economie"
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Business news: Între căutări de noi surse de finanţare şi tranzacţii, companiile din construcţii şi-au consolidat p. Professional photorealistic style. No text, no logos, no watermarks."
@@ -108,15 +437,16 @@
       "url": "https://www.zf.ro/companii/intre-cautari-de-noi-surse-de-finantare-si-tranzactii-companiile-din-constructii-si-au-consolidat-prezenta-in-2026-atat-in-romania-cat-si-peste-granite-23300985",
       "date": "2026-12-11T22:07:00+00:00",
       "category": "Bursa & Piete",
-      "summary": "Afacerile românești din construcții își continuă expansiunea externă în 2026. Printre cele mai importante mișcări strategice de anul acesta se numără deschiderea unei fabrici TeraPlast în Spania și inaugurarea primului magazin Dedeman în Grecia, alături de noi căutări de finanțare și tranzacții.",
-      "instagram_caption": "Constructorii români cuceresc noi piețe în 2026! 🏗️ Companiile locale își consolidează prezența atât acasă, cât și peste hotare, prin investiții majore. De la noua fabrică TeraPlast în Spania, până la primul magazin Dedeman inaugurat în Grecia, expansiunea internațională prinde viteză. 📈🌍 #NEXAS #Constructii #BusinessRomanesc",
+      "summary": "Afacerile românești din construcții își consolidează prezența în țară și peste hotare în 2026. Printre cele mai importante mișcări strategice de anul acesta se numără deschiderea unei fabrici TeraPlast în Spania și inaugurarea primului magazin Dedeman în Grecia, confirmând apetitul tot mai mare pentru expansiune externă.",
+      "instagram_caption": "Constructorii români cuceresc noi piețe! 🏗️ Companii de top precum TeraPlast și Dedeman fac pași uriași în afara țării în 2026, inaugurând fabrici și magazine în Spania și Grecia. Businessul românesc prinde aripi și își consolidează prezența internațională! 📈🌍 #NEXAS #Constructii #BusinessRomanesc #Economie #Expansion",
       "hashtags": [
         "NEXAS",
         "Constructii",
         "BusinessRomanesc",
+        "Economie",
+        "Expansion",
         "TeraPlast",
-        "Dedeman",
-        "Economie"
+        "Dedeman"
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Bursa & Piete news: Între căutări de noi surse de finanţare şi tranzacţii, companiile din construcţii şi-au consolidat p. Professional photorealistic style. No text, no logos, no watermarks."
@@ -138,24 +468,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Business news: Peste 40% din factura la energie de anul viitor se decide săptămâna viitoare: Noile valori ale tarif. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "ANRE decide noile tarife la energie: peste 40% din facturi, pe masă",
-      "source": "Profit.ro",
-      "url": "https://www.profit.ro/povesti-cu-profit/energie/peste-40-din-factura-la-energie-de-anul-viitor-se-decide-saptamana-viitoare-noile-valori-ale-tarifelor-de-retea-taxei-de-cogenerare-si-certificatelor-verzi-pe-agenda-anre-23047828?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "date": "2026-12-11T22:06:00+00:00",
-      "category": "Bursa & Piete",
-      "summary": "ANRE va stabili săptămâna viitoare noile valori pentru componentele-cheie ale prețului la energie electrică. Aceste tarife de rețea, taxa de cogenerare și certificatele verzi reprezintă în prezent circa 42% din factura finală, fără TVA și acciză. Sursa: Profit.ro",
-      "instagram_caption": "⚡ Decizii majore pentru facturile la energie! Săptămâna viitoare, ANRE stabilește noile valori pentru tarifele de rețea, cogenerare și certificatele verzi. Aceste elemente reprezintă peste 40% din factura finală. Urmărește NEXAS pentru a afla cum vor evolua prețurile anul viitor! 📈💡",
-      "hashtags": [
-        "#NEXAS",
-        "#Energie",
-        "#ANRE",
-        "#Facturi",
-        "#StiriEconomice"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Bursa & Piete news: Peste 40% din factura la energie de anul viitor se decide săptămâna viitoare: Noile valori ale tarif. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "Șumudică, scandal cu fanii rivalei U Cluj în parcare! Jandarmii au intervenit",
@@ -210,6 +522,25 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Romania news: Datele a jumătate de milion de pasageri ai Ryanair au fost compromise în urma unei breşe de securita. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Vocea României 2026: Cine sunt concurenții calificați în marea finală",
+      "source": "Google Ent",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOW1TZ0dlOEVtc0w1NUhpeHJISWFCd0VGR3o1VEJLaVhEak1MVU5vMk5LMFFGbkRsQTRlc0dBVDB5b0Fvd3h4ejF6NTg4T0NQQTZpYWZ0SlB2cEhIQm1XU1RvM2lBRVB2aWhBVXB0dEN1WnpXNlI5T3ZEOWQySnVSSTNyLWI4Nkd4eHl4MEFEcXFFUDdZcGxuVTB0THBhcGZoemFGZFNUWQ?oc=5",
+      "date": "2026-12-11T22:00:13+00:00",
+      "category": "Entertainment",
+      "summary": "În această seară se decide marea finală a sezonului 14 Vocea României. Patru concurenți luptă pentru trofeu, iar antrenorii au pregătit momente speciale. Sibienii s-au mobilizat exemplar pentru susținerea concurenței Dominique. Află cine sunt finaliștii care merg mai departe în competiția vocilor.",
+      "instagram_caption": "🎤 Cine sunt concurenții care au ajuns în marea finală Vocea României 2026? În această seară se decide totul pentru trofeu! 🌟 Susținătorii s-au mobilizat masiv pentru a-și vota favoriții. Tu cu cine votezi? 🎶 Vizionează marea finală și află cine este marea voce a României! 👇",
+      "hashtags": [
+        "VoceaRomaniei",
+        "Finala",
+        "Muzica",
+        "Echipa",
+        "Concurenti",
+        "Live"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Entertainment news: Vocea României 2026. Cine sunt concurenții care s-au calificat în marea finală - HotNews.ro. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "Vocea României 2026: Cine sunt concurenții calificați în marea finală",
@@ -286,19 +617,18 @@
       "image_prompt": "Premium editorial photograph for Romania news: Un amplu schimb de prizonieri între Rusia şi Ucraina a fost programat provizoriu pentru 15-16 decemb. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "Astăzi în spațiu: 11 dec. 1972, ultima așelenizare din secolul XX",
+      "title": "Astăzi în spațiu: 11 dec. 1972, ultima așelenizare din secolul 20",
       "source": "Space.com",
       "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026",
       "date": "2026-12-11T21:01:24+00:00",
       "category": "Stiinta",
-      "summary": "Pe 11 decembrie 1972, misiunea Apollo 17 a devenit ultima care a dus oameni pe Lună în secolul XX, marcând un moment istoric pentru explorarea spațială. Iată de ce această misiune a fost atât de importantă pentru știință.",
-      "instagram_caption": "🌕 La 11 dec. 1972, astronauții Apollo 17 de la NASA au aterizat pe Lună. A fost ultima misiune cu echipaj uman pe Lună din secolul XX! 🚀 Află pe site de ce a contează atât de mult acest moment istoric. 🌌",
+      "summary": "Pe 11 decembrie 1972, Apollo 17 a devenit ultima misiune care a dus oameni pe Lună în secolul XX. Misiunea a marcat un moment istoric de referință în explorarea spațială, încheind o eră remarcabilă pentru programul spațial american.",
+      "instagram_caption": "🌕 La 11 decembrie 1972, astronauții Apollo 17 de la NASA au aterizat pe Lună. A fost ultima aselenizare umană a secolului XX! Un moment istoric care a încheiat o eră legendară a explorării spațiale. 🚀✨",
       "hashtags": [
         "NEXAS",
         "Apollo17",
         "NASA",
         "IstoriaSpatiului",
-        "Luna",
         "Astronomie"
       ],
       "image": "",
@@ -383,35 +713,55 @@
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "date": "2026-12-11T19:00:00+00:00",
       "category": "AI & Tech",
-      "summary": "Introducem GPT-6.3 Astra, noul nostru model emblematic conceput pentru cele mai dificile sarcini ale tale. O soluție avansată de la OpenAI care duce productivitatea și performanța în inteligența artificială la un nivel superior.",
-      "instagram_caption": "Lansăm GPT-6.3 Astra, noul nostru model emblematic creat special pentru cele mai dificile sarcini ale tale! 🚀 Descoperă puterea noii generații de inteligență artificială de la OpenAI. 💡✨ #NEXAS #AI #OpenAI #TechNews",
+      "summary": "Facem cunoștință cu GPT-6.3 Astra, noul nostru model emblematic creat special pentru sarcinile tale cele mai dificile. Află cum te poate ajuta acest instrument avansat să excelezi în cele maicomplexe activități și să obții rezultate superioare.",
+      "instagram_caption": "🚀 L-am lansat pe GPT-6.3 Astra, noul nostru model emblematic creat pentru cele mai dificile sarcini ale tale! Descoperă puterea inovației AI la un nou nivel. 💡✨ 🔗 Află mai multe pe site-ul NEXAS!",
       "hashtags": [
         "NEXAS",
         "AI",
+        "Tech",
+        "GPT63Astra",
         "OpenAI",
-        "TechNews",
-        "GPT63"
+        "ArtificialIntelligence"
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for AI & Tech news: Introducing GPT‑6.3 Astra. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "Caii folosesc un gaz cu miros de ouă putrede pentru a produce energie",
+      "title": "Caii folosesc hidrogen sulfurat, un gaz cu miros de ouă putrede, pentru energie",
       "source": "Google Stiinta",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEF6X3VBUUtYdGhRdEZSUFNJc1h5eWFWRVVFTjN3VmhaWGRTc01UX1hIRmVuTEhtZmh6dnBYNWlJalFPNWtfazgzMUFsamVneTBQNDdFZHM4dWhiN1ZHTlhoazczU2FfWUNsMDAwYnRhTTZNZFRJUHhfT1VxSGlDTHNnX3RxaTczZXc?oc=5",
       "date": "2026-12-11T18:59:16+00:00",
       "category": "Stiinta",
-      "summary": "O cercetare recentă arată că animalele pot folosi compuși pe bază de sulf, cu miros specific de ouă putrede, în procese metabolice legate de producerea de energie. Descoperirea oferă noi perspective asupra biologiei acestor mamifere. Sursa: Google Știința.",
-      "instagram_caption": "Știința ne rezervă mereu surprize! 🐎 O cercetare recentă arată că animalele pot folosi compuși cu miros de ouă putrede în procese metabolice pentru energie. O descoperire fascinantă! 🧪✨ Află detaliile pe NEXAS! 🔗",
+      "summary": "Un studiu recent arată că animalele pot folosi hidrogenul sulfurat, un compus cunoscut pentru mirosul său specific de ouă putrede, ca sursă de energie. Descoperirea oferă noi perspective asupra metabolismului și adaptabilității biologice în lumea animală.",
+      "instagram_caption": "Știința ne rezervă mereu surprize! 🧪 Un studiu recente arată că unele animale pot folosi hidrogenul sulfurat – gazul cu miros de ouă putrede – ca sursă de energie. O nouă perspectivă fascinantă asupra biologiei! 🐎🔬",
       "hashtags": [
-        "#NEXAS",
-        "#Stiinta",
-        "#Animale",
-        "#Cercetare",
-        "#Noutati"
+        "NEXAS",
+        "Stiinta",
+        "Natura",
+        "Biologie",
+        "Curiozitati",
+        "Animale"
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Stiinta news: Caii au descoperit că folosesc gaz cu miros de ouă putrede pentru energie. - Vietnam.vn. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Efortul fizic excesiv poate accelera îmbătrânirea organelor",
+      "source": "New Scientist",
+      "url": "https://www.newscientist.com/article/2604139-over-exercising-may-accelerate-ageing-across-multiple-organs/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026-12-11T17:50:46+00:00",
+      "category": "Stiinta",
+      "summary": "Un studiu pe șoareci arată că exercițiile fizice foarte intense, echivalentul a 11-15 ore pe săptămână la oameni, pot accelera îmbătrânirea mai multor organe. Totuși, cercetătorii spun că rămâne neclar dacă acest efect este permanent.",
+      "instagram_caption": "Sportul e sănătos, dar în exces poate dăuna? 🏃‍♂️ Un nou studiu arată că antrenamentele foarte intense pot accelera îmbătrânirea organelor la șoareci. Rămâne de văzut dacă efectul este și la oameni! 🔬 Tu cât de des te antrenezi? 👇",
+      "hashtags": [
+        "#NEXAS",
+        "#Stiinta",
+        "#Sanatate",
+        "#Fitness",
+        "#Cercetare"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Stiinta news: Over-exercising may accelerate ageing across multiple organs. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "Reacția surprinzătoare a lui Alec Baldwin după dispariția lui Michael Caine",
@@ -419,12 +769,12 @@
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcUVPSWZ1azJSd0VuRkk5cV9ZTXl1dXV4LXhHMWxIR3l0V0NwODViaTNhVi00MjBKWEE2ZmFWN2pFd0hUZHktaFItWkNtVTBocUZ6Z1FRRkZRVWduR1p2dXNPY3VxWFR4Qml2NDgza0ZmNjljMTk5NWJZRXRPT3JZOFFnRmRWal9oUkxBX0plV2xMNlRzS0Rvb1N4RGMydFJhbGJzeW80bHBtcGd5VHVZX3IwZ0NWUlowMks5NnZvbkdRLWt6RFB1dktTRVFGNzBsY3hIVWxrWkQ4bTA4Uk9LanVBLUZLdGRwdjFWZm1BYnZMZFB2TXRnMm5CaG11NVVs?oc=5",
       "date": "2026-12-11T16:11:00+00:00",
       "category": "Entertainment",
-      "summary": "Actorul Alec Baldwin a făcut o declarație neașteptată în urma morții regretatului Michael Caine, descriind dispariția acestuia drept „unul dintre cele mai mari jafuri din istoria cinematografiei”. Reacția a atras atenția presei internaționale și a fanilor.",
-      "instagram_caption": "🎬 Reacție neașteptată în lumea filmului! Alec Baldwin a transmis un mesaj surprinzător după moartea regretatului Michael Caine, numind pierderea sa „unul dintre cele mai mari jafuri din istoria cinematografiei”. 🎥✨ #NEXAS #AlecBaldwin #MichaelCaine #Cinema #Stiri",
+      "summary": "Actorul Alec Baldwin a transmis un mesaj emoționant și neașteptat după moartea regretatului Michael Caine, descriind dispariția acestuia drept „unul dintre cele mai mari jafuri din istoria cinematografiei”. Omagiul adus legendarului actor a stârnit numeroase reacții în rândul fanilor din întreaga lume.",
+      "instagram_caption": "Reacție emoționantă a lui Alec Baldwin după moartea lui Michael Caine! 🎬 Actorul a descris dispariția legendarei figuri drept „unul dintre cele mai mari jafuri din istoria cinematografiei”. Un omagiu puternic pentru o carieră absolut uriașă. 💔🎞️ #NEXAS #MichaelCaine #AlecBaldwin #Cinema #News",
       "hashtags": [
         "NEXAS",
-        "AlecBaldwin",
         "MichaelCaine",
+        "AlecBaldwin",
         "Cinema",
         "Stiri"
       ],
@@ -4027,96 +4377,6 @@
       "image_prompt": "Premium editorial photograph for Sanatate news: Alimentele ultraprocesate pot modifica activitatea creierului în doar două săptămâni. Ce au descoper. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "Marine Le Pen propune o alianță Franța-Italia-Spania pentru reformarea UE",
-      "source": "Digi24",
-      "url": "https://www.digi24.ro/stiri/externe/marine-le-pen-vrea-o-alianta-franta-italia-spania-pentru-o-mare-reforma-a-uniunii-europene-4068031",
-      "date": "2026-12-06T21:30:37+00:00",
-      "category": "Romania",
-      "summary": "Favorita sondajelor pentru alegerile prezidențiale din Franța, Marine Le Pen, a cerut la Roma o alianță între Franța, Italia și Spania. Scopul acestei coaliții este realizarea unei mari reforme politice a Uniunii Europene, potrivit informațiilor transmise de France Presse și preluate de Agerpres.",
-      "instagram_caption": "Marine Le Pen propune o alianță strategică între Franța, Italia și Spania pentru a realiza o amplă reformă a Uniunii Europene. Liderul francez a lansat acest apel în cadrul unei vizite la Roma. 🇪🇺🇪🇸🇮🇹🇫🇷",
-      "hashtags": [
-        "#MarineLePen",
-        "#UniuneaEuropeana",
-        "#Politica",
-        "#StiriExterne",
-        "#Franta",
-        "#Italia",
-        "#Spania"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Romania news: Marine Le Pen vrea o alianţă Franţa-Italia-Spania pentru o „mare reformă” a Uniunii Europene. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Atac dur după Petrolul - Craiova: „Așa aroganți n-am văzut!”",
-      "source": "DigiSport",
-      "url": "https://www.digisport.ro/fotbal/liga-1/i-a-facut-praf-pe-olteni-dupa-petrolul-craiova-asa-aroganti-n-am-vazut-n-ati-luat-ma-campionatul-mondial-4645875",
-      "date": "2026-12-06T21:30:20+00:00",
-      "category": "Sport",
-      "summary": "Unirea Petrolul Ploiești și Universitatea Craiova a generat reacții dure în fotbalul românesc. Un analist sportiv i-a criticat dur pe olteni pentru atitudinea lor din timpul meciului, reproșându-le aroganța excesivă și reamintindu-le că nu au câștigat o competiție mondială.",
-      "instagram_caption": "Declarații fără perdea după Petrolul - Craiova! 🔥 Un cunoscut om de fotbal i-a pus la zid pe olteni pentru aroganța afișată în teren: „N-ați luat, mă, Campionatul Mondial!” ⚽ Tu ce părere ai despre atitudinea lor? Spune-ne în comentarii! 👇",
-      "hashtags": [
-        "#NEXAS",
-        "#FotbalRomanesc",
-        "#Petrolul",
-        "#Craiova",
-        "#Liga1",
-        "#Superliga"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sport news: I-a făcut ”praf” pe olteni după Petrolul - Craiova: ”Așa aroganți n-am văzut! N-ați luat, mă, Campio. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Marine Le Pen cere la Roma o alianță cu Meloni pentru reformarea UE",
-      "source": "G4Media",
-      "url": "https://www.g4media.ro/marine-le-pen-s-a-intalnit-la-roma-cu-giorgia-meloni-vrea-o-alianta-franta-italia-spania-pentru-reformarea-ue.html",
-      "date": "2026-12-06T21:28:00+00:00",
-      "category": "Romania",
-      "summary": "Lidera dreptei franceze, Marine Le Pen, s-a întâlnit la Roma cu premierul italian Giorgia Meloni. Aceasta a propus o alianță strategică între Franța, Italia și Spania pentru a reforma Uniunea Europeană, mizând pe viitoare victorii politice ale formațiunilor cu viziuni similare în regiune.",
-      "instagram_caption": "Lidera dreptei franceze, Marine Le Pen, s-a întâlnit la Roma cu premierul italian Giorgia Meloni. 🇮🇹🇫🇷 Le Pen propune o alianță între Franța, Italia și Spania pentru reformarea Uniunii Europene, în cazul în care liderii suveraniști vor ajunge la putere. 🇪🇺",
-      "hashtags": [
-        "MarineLePen",
-        "GiorgiaMeloni",
-        "UE",
-        "Politica",
-        "Europa",
-        "NEXAS"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Romania news: Marine Le Pen s-a întâlnit la Roma cu Giorgia Meloni / Vrea o alianță Franța-Italia-Spania pentru ”r. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Mourinho, atac dur: „Poate că titlul era decis dinaintea sezonului!”",
-      "source": "Fanatik",
-      "url": "https://www.fanatik.ro/jose-mourinho-exploziv-dupa-ce-real-madrid-a-ajuns-la-opt-puncte-de-barcelona-poate-ca-titlul-s-a-decis-inainte-sa-inceapa-campionatul-21610327",
-      "date": "2026-12-06T21:27:30+00:00",
-      "category": "Sport",
-      "summary": "Jose Mourinho a avut o reacție furioasă după remiza lui Real Madrid cu Athletic Bilbao, care a dus diferența față de Barcelona la opt puncte. Tehnicianul portughez a sugerat ironic că lupta pentru campionat ar fi putut fi stabilită încă dinainte ca sezonul să înceapă, lansând acuzații grave la adresa competiției.",
-      "instagram_caption": "🔥 Reacție explozivă a lui Jose Mourinho după ce Real Madrid a ajuns la opt puncte în spatele Barcelonei! Portughezul a lansat un atac dur și a sugerat că lupta pentru titlu era decisă încă dinaintea startului sezonului. Tu ce părere ai? ⚽️👀",
-      "hashtags": [
-        "#Mourinho #RealMadrid #LaLiga #Fotbal #StiriSportive"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sport news: Jose Mourinho, exploziv după ce Real Madrid a ajuns la opt puncte de Barcelona: „Poate că titlul s-a. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "De ce Anglia ar prefera grupa României în preliminariile EURO 2028",
-      "source": "ProSport",
-      "url": "https://www.prosport.ro/euro-2028/the-guardian-a-scris-de-ce-anglia-ar-prefera-grupa-romaniei-lui-gica-hagi-pentru-euro-2028-20583538",
-      "date": "2026-12-06T21:25:03+00:00",
-      "category": "Sport",
-      "summary": "Presa din Anglia a analizat posibilele adversare ale naționalei lui Thomas Tuchel pentru preliminariile EURO 2028. Jurnaliștii de la The Guardian au explicat de ce grupa din care face parte România este considerată o variantă mult mai convenabilă pentru reprezentativa britanică.",
-      "instagram_caption": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 The Guardian a analizat posibilele adversare ale Angliei pentru preliminariile EURO 2028! Jurnaliștii britanici explică de ce o grupă din care face parte și România ar fi varianta ideală pentru naționala lui Thomas Tuchel. ⚽🇷🇴 Ce părere ai? #Anglia #Romania #EURO2028 #Fotbal #TheGuardian",
-      "hashtags": [
-        "Anglia",
-        "Romania",
-        "EURO2028",
-        "Fotbal",
-        "TheGuardian"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sport news: The Guardian a scris de ce Anglia ar prefera grupa României lui Gică Hagi pentru EURO 2028. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
       "title": "Președintele Gambiei, Barrow, a fost reales pentru al treilea mandat prezidențial",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
@@ -4174,43 +4434,6 @@
       "image_prompt": "Premium editorial photograph for AI & Tech news: SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "Primarul din Toulouse a refuzat să-l primească pe ambasadorul SUA",
-      "source": "HotNews",
-      "url": "https://hotnews.ro/primarul-unui-mare-oras-al-frantei-a-refuzat-sa-l-primeasca-pe-ambasadorul-sua-la-paris-tatal-lui-jared-kushner-2424068",
-      "date": "2026-12-06T20:57:29+00:00",
-      "category": "Romania",
-      "summary": "Jean-Luc Moudenc, primarul orașului Toulouse, a refuzat să se întâlnească cu Charles Kushner, ambasadorul SUA în Franța și tatăl lui Jared Kushner. Edilul a motivat pe X că refuză să legitimeze un sistem politic pe care nu îl susține, luând o poziție fermă față de reprezentantul diplomatic numit de la Washington.",
-      "instagram_caption": "Refuz diplomatic surprinzător în Franța! 🇫🇷 Primarul din Toulouse, Jean-Luc Moudenc, a refuzat să-l primească pe ambasadorul SUA, Charles Kushner (tatăl lui Jared Kushner). Edilul a motivat că nu dorește să legitimeze actualul sistem politic american. O decizie rară în relațiile internaționale! 🇺🇸🤝 #NEXAS #StiriExterne #Franta #SUA #Diplomatie",
-      "hashtags": [
-        "NEXAS",
-        "StiriExterne",
-        "Franta",
-        "SUA",
-        "Diplomatie"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Romania news: Primarul unui mare oraș al Franței a refuzat să-l primească pe ambasadorul SUA la Paris, tatăl lui J. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Kaja Kallas îl critică dur pe emisarul lui Trump pentru Ucraina",
-      "source": "Google Intl",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZW15OXNpVFMzM2k2SzU1RUNlV1hEbHlBNG8xM24yY2lfWnotZXBtWlRpS05jWnhGSDN5bTdGbWJMS08wWWZKbzhhLUd1by1IczdjZkI3dGYzNUYwYmdEMk84b1NCTTRrT1pyeHhlSWg0dE5ZaFZ0ZEVZUGNqQTlLZXppRmdzM21meExzMTNKYkd5Qmw5ZHdnVDlkeW9GN0NCcDAwZklZUUt5SzZfUERZTklaeTVPeHI5ZUtWcndKTlNCb0c0U1pz?oc=5",
-      "date": "2026-12-06T20:24:50+00:00",
-      "category": "International",
-      "summary": "Șefa diplomației UE, Kaja Kallas, l-a atacat dur pe emisarul lui Trump pentru Ucraina, afirmând că acesta „a preluat toate narațiunile rusești”. Declarațiile au stârnit reacții puternice în mediul internațional privind poziția Washingtonului în conflict.",
-      "instagram_caption": "Șefa diplomației UE, Kaja Kallas, lansează acuzații dure la adresa emisarului lui Trump pentru Ucraina, susținând că acesta a preluat narațiunile Rusiei. 🇪🇺🇺🇸 Ce urmează pentru relațiile transatlantice? Află mai multe pe site-ul nostru! 🔗",
-      "hashtags": [
-        "NEXAS",
-        "StiriExterne",
-        "UE",
-        "Ucraina",
-        "Rusia",
-        "Politica"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for International news: Atac al șefei diplomației UE la emisarul lui Trump pentru Ucraina. „A preluat toate narațiunile ruse. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
       "title": "WhatsApp va vinde cartele eSIM pentru călătorii în străinătate",
       "source": "Profit.ro",
       "url": "https://www.profit.ro/romania-conectata/whatsapp-anunta-ca-introduce-o-facilitate-pentru-cei-care-calatoresc-in-strainatate-va-incepe-sa-vanda-cartele-de-date-23035024?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
@@ -4249,24 +4472,6 @@
       "image_prompt": "Premium editorial photograph for Bursa & Piete news: Australia Set to Pause World’s Most Aggressive Rate-Hiking Cycle. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "Budapesta lansează un nou program de locuințe sociale cu fonduri UE",
-      "source": "Ziarul Financiar",
-      "url": "https://www.zf.ro/business-international/primarul-budapestei-anuntat-cel-ambitios-program-locuinte-sociale-ultimele-decenii-iar-baza-fondurile-europene-planurile-includ-transformarea-cladirilor-neutilizate-locuinte-destinate-inchirierii-23296013",
-      "date": "2026-12-06T19:48:00+00:00",
-      "category": "Business",
-      "summary": "Primarul Budapestei a anunțat cel mai ambițios program de locuințe sociale din ultimele decenii, bazat pe fonduri europene de 11 miliarde de forinți (cca. 30 mil. euro). Primul pas constă în transformarea unei școli neutilizate într-un bloc cu apartamente de închiriat.",
-      "instagram_caption": "🏢 Budapesta transformă o școală dezafectată în bloc de apartamente, marcând începutul celui mai ambițios program de locuințe sociale din ultimele decenii. Inițiativa este susținută de fonduri europene în valoare de 30 de milioane de euro! 🇪🇺 Vrei și în România astfel de proiecte?",
-      "hashtags": [
-        "#Budapesta",
-        "#LocuinteSociale",
-        "#FonduriEuropene",
-        "#NEXAS",
-        "#StiriExterne"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Business news: Primarul Budapestei a anunţat cel mai ambiţios program de locuinţe sociale din ultimele decenii, iar. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
       "title": "Apple ar putea crea un App Store dedicat agenților AI",
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
@@ -4283,60 +4488,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for AI & Tech news: Apple could build an App Store for AI agents. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Trei din patru angajați români sunt monitorizați la serviciu",
-      "source": "Google News Tech",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdHlHeXFScmdNUVNjZGVFRXVRbGhYWHMtbGppMUlmdjRDbmdqcTVEeUtCMlFobUtMbWR6allYOGhBbDlISWVVRkpDY1RsLXJkZXpsOHp1aG1YSXZSaGx1U0MtMlJrV2l6dWFSdnBKQkJsbmlrcUN4cEUtbGlPdktDY01hLVV3WjkzUGJvNlVjVnNqVzhQSkMyeGd5cE1GdFFSRmllUFVwV2QwdklBUi05UHhhZEJ5RmllRzdqZkstWXJ4NElkYjJLbG4xRlZPRkJZU3BiUUJKYktfVWJ0aXJVbEMxQUJ6ZlFjVHc?oc=5",
-      "date": "2026-12-06T19:09:00+00:00",
-      "category": "AI & Tech",
-      "summary": "Un sondaj recent arată că trei din patru angajați din România resimt o formă de monitorizare la locul de muncă. Află ce pot înregistra aplicațiile și sistemele software folosite în mediul profesional și ce impact are acest fenomen asupra vieții private și a productivității.",
-      "instagram_caption": "Știai că 3 din 4 angajați români sunt monitorizați la job? 💻 O analiză recentă arată ce pot înregistra aplicațiile folosite la birou sau de acasă. Tu cum te simți în privința intimității la locul de muncă? 🕵️‍♂️ Viziunea ta contează! #NEXAS #TechNews #Romania #Munca #Intimitate",
-      "hashtags": [
-        "NEXAS",
-        "TechNews",
-        "Romania",
-        "Munca",
-        "Intimitate"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for AI & Tech news: Trei din patru angajați români spun că sunt monitorizați la serviciu; Ce pot înregistra aplicațiile . Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Președintele Gambiei a câștigat un al treilea mandat în alegeri strânse",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-06T18:53:33+00:00",
-      "category": "International",
-      "summary": "Adama Barrow l-a învins la limită pe principalul său rival și fost vicepreședinte, Ousainu Darboe, conform rezultatelor oficiale. Victoria vine în urma unui scrutin extrem de disputat în Gambia.",
-      "instagram_caption": "Președintele Gambiei, Adama Barrow, a câștigat un nou mandat în urma unor alegeri extrem de strânse, învingându-l la limită pe fostul vicepreședinte Ousainu Darboe. 🇬🇲 Rămâi la curent cu cele mai importante știri internaționale pe NEXAS!",
-      "hashtags": [
-        "NEXAS",
-        "StiriExterne",
-        "Gambia",
-        "Alegeri",
-        "International"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for International news: Gambian president wins third term in tight election. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Design Interior Parizian: Tendințe Maison&Objet 2026",
-      "source": "Forbes Romania",
-      "url": "https://www.forbes.ro/parisian-interior-design-maisonobjet-trends-2026-535537",
-      "date": "2026-12-06T18:15:57+00:00",
-      "category": "Business",
-      "summary": "Arta de a trăi frumos se vede între eleganța pariziană și designul contemporan. În septembrie, am participat la târgul internațional Maison&Objet din Paris, un eveniment reper pentru creativitate, inovație și perspective în designul interior. Dincolo de tendințele prezentate, cel mai mult ne-a impresionat stilul autentic de viață al parizienilor.",
-      "instagram_caption": "Parisul ne-a cucerit din nou la Maison&Objet 2026! 🇫🇷✨ Am explorat cele mai noi tendințe în designul interior, inovația și creativitatea care redefinește locuințele. Totuși, cel mai mult ne-a inspirat eleganța atemporală și arta de a trăi a parizienilor. 🛋️🎨 Voi ce stil preferați pentru casa voastră? #DesignInterior #MaisonObjet #ParisDesign",
-      "hashtags": [
-        "DesignInterior",
-        "MaisonObjet",
-        "ParisDesign",
-        "Tendinte2026",
-        "ForbesRomania"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Business news: Parisian Interior Design. Maison&Objet Trends 2026. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "De ce ne purtăm ca niște copii când ne întoarcem la părinți?",
@@ -4392,60 +4543,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Bursa & Piete news: AI Chatbots Steer Retail Investors to Vanguard’s VTI, Other Index Funds. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Protestatarii din Regatul Unit cer mai mult control asupra AI",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/uk-protesters-demand-more-ai-oversight?traffic_source=rss",
-      "date": "2026-12-06T14:12:52+00:00",
-      "category": "International",
-      "summary": "Protestatarii din Londra și-au exprimat îngrijorarea cu privire la modul în care inteligența artificială ar putea elimina locurile de muncă și ar putea reduce calitatea vieții. Sursa: Al Jazeera",
-      "instagram_caption": "🤖 Protest în Londra! Cetățenii cer o reglementare mai strictă a inteligenței artificiale, avertizând că aceasta amenință locurile de muncă și calitatea vieții. Ce părere ai despre impactul AI? 🌍👇",
-      "hashtags": [
-        "NEXAS",
-        "AI",
-        "StiriExterne",
-        "Tehnologie",
-        "Londra"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for International news: UK protesters demand more AI oversight. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Astăzi în spațiu: 6 dec. 1998, începe construcția ISS",
-      "source": "Space.com",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
-      "date": "2026-12-06T14:07:22+00:00",
-      "category": "Stiinta",
-      "summary": "Pe 6 decembrie 1998, astronauții de pe nava spațială Endeavour au început oficial construcția Stației Spațiale Internaționale. Iată de ce a fost un moment atât de important pentru omenire și explorarea cosmică.",
-      "instagram_caption": "La 6 dec. 1998, misiunea navetei Endeavour dădea startul construcției Stației Spațiale Internaționale! 🚀 O piatră de hotar în istoria explorării cosmice care a schimbat viitorul științei în spațiu. 🌌",
-      "hashtags": [
-        "#NEXAS",
-        "#Stiinta",
-        "#IstoriaSpatiului",
-        "#ISS",
-        "#NASA"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Stiinta news: On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Sp. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Laptopul Framework 12 are cusururi, dar e mai distractiv de Linux",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
-      "date": "2026-12-06T14:00:00+00:00",
-      "category": "AI & Tech",
-      "summary": "De la porturile modulare la reparații ușoare și posibilitatea de upgrade, utilizarea unui laptop Framework pare mereu specială. Totuși, sentimentul de control poate fi umbrit puțin de Windows 11, un care nu pierde timpul încercând sistemul să vă vândă serviciile Microsoft.",
-      "instagram_caption": "Laptopul Framework 12 oferă reparații ușoare și porturi modulare, dar devine și mai distractiv când renunți la Windows pentru Linux! 💻🐧 Tu ce sistem preferi pe un laptop modular? Spune-ne în comentarii! 👇",
-      "hashtags": [
-        "Framework12",
-        "Linux",
-        "TechNews",
-        "LaptopModular",
-        "NEXAS"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for AI & Tech news: Framework’s Laptop 12 is still flawed but it’s more fun with Linux. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "Bryan Adams: Artiștii sunt ultimele speranțe pentru libertatea de exprimare",
@@ -4589,24 +4686,6 @@
       "image_prompt": "Premium editorial photograph for Sanatate news: Alexandru Rogobete anunță extinderea rețelei de spitale pentru pacienții cu boli rare: Știu cât de d. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "Regula secretă de la Hollywood: Zendaya și Tom Holland",
-      "source": "Google Ent",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYlpxdloyaWNsMllBcU5yYlM4UkNjdHQ2YUpFZ19rdjRTU1dwQUk3d0ZOZU52eVdJeFdJZndOLWVnNGhOUktXLXFrQ2EzYVMtbGxLLUtSdHJVOXhscFJUOHJNdFotLWt5Mk1ndUNhc3hsclNXYjFhRmNlQ3NPbXA0MjhXTUZIZ0tWcnk0QjlkQlcydmlWYmZuY1NGUVU4enM5RDB2T3hVT2dDVDRlMmQ2amJPbTZNS3ZM?oc=5",
-      "date": "2026-12-05T17:17:24+00:00",
-      "category": "Entertainment",
-      "summary": "Zendaya și Tom Holland au dezvăluit detaliile din spatele relației lor și o regulă strictă pentru un mariaj fericit: să nu stea despărțiți mai mult de trei săptămâni. De asemenea, actrița a vorbit deschis despre provocările depășite împreună.",
-      "instagram_caption": "Zendaya și Tom Holland au dezvăluit secretul unei relații fericite la Hollywood! Ce regulă strictă respectă cu sfințenie și cum au trecut peste momentele dificile? Află toate detaliile pe NEXAS! 🎬✨ #Zendaya #TomHolland #Hollywood #CupluriFaimoase #NEXAS",
-      "hashtags": [
-        "Zendaya",
-        "TomHolland",
-        "Hollywood",
-        "CupluriFaimoase",
-        "NEXAS"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Entertainment news: Zendaya a dezvăluit regula mariajului fericit cu Tom Holland: „Nu mai mult de trei săptămâni” - HotN. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
       "title": "OMS avertizează: Bolile transmise de insecte se extind în Europa",
       "source": "Google Sanatate",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaEw0Y1V2UGhLVUpUSEZ5dVA4Y1hfWnl0MGd4QURoQnBqNFRKRDE2S1VEeEhQMEpDMGNhQ0xkOGhqd1NiN2t5eEJINGczVk9iMkR0aW95WU9Fb2d2bVV0RlZGMUg0QkpPaWhQRGZBMlRXRXA2Z0xFMGcyRW5wYVBKcjBEQm14dERIYWY5cEgzVldFc2dCLVhCMnVkSktwZEVmMjNHQlE0NXNieEo4alVyOVkzNFVHX1k4Ymx1S0xLYjhxQjZiSC1MeGxlQXJmdnpDOC1nSG1CM040ZHpKTE9SV0prLW5Hc0pvdF80bdIB9wFBVV95cUxNYl9qMmRrU1NQR3hBdVNjRThVR0tVN1hoeEk0TER1dFdSX2RUVDR6MlA0SFNwM080d2d0ZjdLd2p6LWVCMzBObGxORDZwMGlRWEpOYnBHZ3l2V09aaXk0UHYxMmhSTkZ2QTREcGlkaGwyaldVQzRnVldJbkhkUERrdzNtSUUtYmdzYjlhcnNNc09oRFNuYUR3Z3hCX09BUW5PeHlLV0llZUVyMUE4T1V2YUZVajBQb3VqT3VoWjJNVVI4Ulc2akdwNDdCUVUzV1BzMHA2NUM3SWVBUlg2UllaSVRKVklxMlhfSW1tcjMzd2FkSkhGa1Nn?oc=5",
@@ -4625,43 +4704,6 @@
       "image_prompt": "Premium editorial photograph for Sanatate news: Bolile transmise de insecte se extind în Europa, avertizează OMS. Un virus a fost identificat în pre. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "Tendința periculoasă „heightmaxxing”: Adolescenți folosesc medicamente",
-      "source": "Healthline",
-      "url": "https://www.healthline.com/health-news/dangerous-heightmaxxing-trend",
-      "date": "2026-12-05T14:45:45.276782+00:00",
-      "category": "Sanatate",
-      "summary": "Tendința virală „heightmaxxing” determină băieții adolescenți să ia medicamente împotriva cancerului pentru a-și crește înălțimea. Unii tineri experimentează cu erdafitinib, un medicament eliberat pe bază de rețetă, neaprobat pentru acest scop, a cărui siguranță și eficiență la copii nu au fost stabilite.",
-      "instagram_caption": "⚠️ O nouă modă periculoasă de pe rețelele sociale, „heightmaxxing”, împinge băieții adolescenți să ia medicamente oncologice pentru a crește în înălțime. Specialiștii trag un semnal de alarmă: aceste tratamente nu sunt aprobate pentru creștere, iar riscurile sunt majore. Sănătatea nu este un trend! 🛑💊 #Sanatate #Stiri #NEXAS",
-      "hashtags": [
-        "Sanatate",
-        "Stiri",
-        "NEXAS",
-        "Adolescenti",
-        "Atentie"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sanatate news: Dangerous ‘Heightmaxxing’ Trend Has Teen Boys Turning to Cancer Drugs to Grow Taller. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Pate de ciuperci cu năut: rețetă delicioasă pentru Postul Crăciunului",
-      "source": "CSID",
-      "url": "https://www.csid.ro/stiri/pate-de-ciuperci-cu-naut-21369190/",
-      "date": "2026-12-05T14:45:41.358716+00:00",
-      "category": "Sanatate",
-      "summary": "Pateul de ciuperci cu năut este o opțiune excelentă pentru o gustare sănătoasă, hrănitoare și ușor de preparat în perioada postului. Cu o textură cremoasă și un gust bogat, această rețetă poate înlocui cu succes produsele clasice de pe masă. O idee simplă și rapidă recomandată de CSID.",
-      "instagram_caption": "Cauți o rețetă simplă și gustoasă pentru Postul Crăciunului? 🍄 Pateul de ciuperci cu năut este cremos, hrănitor și gata în doar câteva minute. O gustare sănătoasă care nu trebuie să lipsescă din meniul tău săptămânal! 🌿✨ Sursă: CSID",
-      "hashtags": [
-        "NEXAS",
-        "RetetaDePost",
-        "PostulCraciunului",
-        "GustareSanatoasa",
-        "ReteteSimple",
-        "CSID"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sanatate news: Pate de ciuperci cu năut, rețetă recomandată pentru Postul Crăciunului. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
       "title": "Americanii apelează masiv la împrumuturi de tipul „Cumpără acum, plătești mai târziu”",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/videos/2026-12-05/americans-are-stacking-buy-now-pay-later-loans-video",
@@ -4678,24 +4720,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Bursa & Piete news: Americans Are Stacking Buy Now, Pay Later Loans. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Horoscop 6 decembrie 2026: Pericol de accidentare în gospodărie pentru o zodie!",
-      "source": "Unica",
-      "url": "https://www.unica.ro/astro-fun/horoscop-6-decembrie-2026-849974",
-      "date": "2026-12-05T11:00:00+00:00",
-      "category": "Entertainment",
-      "summary": "Horoscopul zilei de 6 decembrie 2026 aduce surprize, oportunități și avertismente pentru nativi. Unele zodii pot primi vești bune în carieră sau finanțe, în timp ce altele vor rezolva neînțelegeri. Totuși, astrele avertizează că graba și neatenția pot provoca probleme de sănătate sau accidente casnice.",
-      "instagram_caption": "Află ce îți rezervă astrele pe 6 decembrie 2026! 🔮 O zodie trebuie să fie extrem de atentă în gospodărie, unde graba poate duce la accidente. Alții primesc oportunități financiare sau șansa de a rezolva vechi neînțelegeri. Tu ce planuri ai azi? ✨",
-      "hashtags": [
-        "#Horoscop",
-        "#Horoscop6Decembrie",
-        "#Zodii",
-        "#NEXAS",
-        "#Astrologie"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Entertainment news: Horoscop 6 decembrie 2026. Pericol de accidentare în gospodărie pentru o zodie! Graba îi poate aduce. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "Trump pierde încercarea de a vinde un petrolier sechestrat",
@@ -4921,23 +4945,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Bursa & Piete news: Busiest Weekend For Holiday Shopping. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Cererea de călătorii rezistă scumpirilor",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-11-28/travel-demand-holds-despite-higher-prices-video",
-      "date": "2026-11-28T14:08:59+00:00",
-      "category": "Bursa & Piete",
-      "summary": "Călătorii se confruntă cu prețuri mai mari la zboruri și cazare în 2027. Cererea puternică susține croazierele, în timp ce schimbarea obiceiurilor de călătorie pune presiune pe parcurile tematice. Experții Bloomberg Intelligence și Flighty explică de ce consumatorii continuă să prioritizeze călătoriile, în ciuda costurilor în creștere.",
-      "instagram_caption": "Chiar și cu prețuri mai mari la zboruri și cazare, cererea pentru călătorii rămâne puternică în 2027! ✈️🛳️ Croazierele sunt în plină ascensiune, însă parcurile tematice simt presiunea schimbărilor. Experții de la Bloomberg explică de ce oamenii continuă să prioritizeze explorarea lumii, indiferent de costuri. Descoperă analiza completă pe NEXAS! 👇",
-      "hashtags": [
-        "#TravelTrends",
-        "#Turism2027",
-        "#Economie",
-        "#Calatorii"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Bursa & Piete news: Travel Demand Holds Despite Higher Prices. Professional photorealistic style. No text, no logos, no watermarks."
     }
   ]
 }
