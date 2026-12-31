@@ -1,17 +1,516 @@
 {
-  "updated_at": "2026-12-30T20:31:58.991661+00:00",
+  "updated_at": "2026-12-31T13:33:54.675022+00:00",
   "run_log": {
     "AI & Tech": 3,
     "Sport": 3,
     "Sanatate": 3,
     "Business": 3,
     "International": 3,
-    "Entertainment": 0,
+    "Entertainment": 3,
     "Romania": 3,
     "Stiinta": 3,
     "Bursa & Piete": 3
   },
   "items": [
+    {
+      "title": "Programul de somn, durata și lumina pot afecta sănătatea inimii",
+      "source": "Healthline",
+      "url": "https://www.healthline.com/health-news/sleep-schedule-duration-light-exposure-effects-heart-health",
+      "date": "2026-12-31T13:32:28.825178+00:00",
+      "category": "Sanatate",
+      "summary": "Cercetările arată că programul de somn, durata acestuia și expunerea la lumină pe timpul nopții pot influența sănătatea inimii. Studiile preliminare sugerează că orele de culcare neregulate și durata inconsistentă a somnului sunt asociate cu un risc mai mare de infarct, accident vascular cerebral și insuficiență cardiacă.",
+      "instagram_caption": "Știai că programul și durata somnului îți pot influența sănătatea inimii? 💤 Un studiu recent arată că orele de culcare neregulate și lipsa de consistență pot crește riscul de afecțiuni cardiovasculare. Ai grijă de odihna ta! 🫀✨ #Sanatate #Somn #Inima #NEXAS",
+      "hashtags": [
+        "Sanatate",
+        "Somn",
+        "Inima",
+        "NEXAS",
+        "StilDeViataSanatos"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sanatate news: Your Sleep Schedule, Duration, Light Exposure Can Affect Your Heart Health. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Ramona Bădescu rupe tăcerea: Adevărul despre operația la coaste",
+      "source": "CSID",
+      "url": "https://www.csid.ro/lifestyle/vedete/ramona-badescu-prima-reactie-dupa-ce-spus-ca-si-ar-fi-scos-doua-coaste-pentru-o-talie-subtire-ce-spune-actrita-despre-interventia-estetica-21390076/",
+      "date": "2026-12-31T13:32:26.073038+00:00",
+      "category": "Sanatate",
+      "summary": "Ramona Bădescu a negat zvonul cum că și-ar fi scos două coaste pentru o talie subțire, spunând că aceasta este speculația care a deranjat-o cel mai mult. În plus, actrița a vorbit despre planurile de viitor pentru 2026, fiul ei și posibila revenire în carieră.",
+      "instagram_caption": "Adevărul a ieșit la iveală! 🛑 Ramona Bădescu a negat zvonul absurd că și-ar fi scos coastele pentru o talie de viespe. Actrița a vorbit deschis și despre planurile sale pentru 2026, fiul ei și o mult așteptată revenire în carieră. Tu ce crezi despre secretele vedetelor? 🎬✨",
+      "hashtags": [
+        "RamonaBadescu",
+        "VedeteRomania",
+        "StiriMonden",
+        "Interviu"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sanatate news: Ramona Bădescu, prima reacție după ce spus că și-ar fi scos două coaste pentru o talie subțire. Ce s. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Prioritățile ministrului Energiei pentru 2027: investiții și fonduri UE",
+      "source": "Ziarul Financiar",
+      "url": "https://www.zf.ro/companii/energie/cristian-busoi-ministrul-energiei-prioritatea-mea-in-2027-este-sa-acceleram-ritmul-investitiilor-in-sectorul-energetic-si-sa-valorificam-cat-mai-eficient-fondurile-europene-23323416",
+      "date": "2026-12-31T13:31:22+00:00",
+      "category": "Bursa & Piete",
+      "summary": "Ministrul Energiei, Cristian Buşoi, a declarat că prioritatea sa pentru anul 2027 este accelerarea ritmului investiţiilor în sectorul energetic. De asemenea, oficialul subliniază importanța valorificării cât mai eficiente a fondurilor europene disponibile. Informația a fost preluată din Ziarul Financiar.",
+      "instagram_caption": "⚡️ Prioritatea Ministerului Energiei pentru 2027 este accelerarea investițiilor în sector și atragerea fondurilor europene, a declarat ministrul Cristian Buşoi. Află mai multe detalii despre planurile pentru viitorul energetic al României! 📈🔋",
+      "hashtags": [
+        "NEXAS",
+        "Energie",
+        "Investitii",
+        "FonduriEuropene",
+        "Romania",
+        "Stiri"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Bursa & Piete news: Cristian Buşoi, ministrul Energiei: Prioritatea mea în 2027 este să accelerăm ritmul investiţiilor î. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Sydney a intrat în noul an cu un spectacol grandios de artificii",
+      "source": "HotNews",
+      "url": "https://hotnews.ro/sydney-a-intrat-in-2027-cu-faimosul-sau-spectacol-de-artificii-acum-mai-mare-ca-niciodata-2446535",
+      "date": "2026-12-31T13:31:20+00:00",
+      "category": "Romania",
+      "summary": "Orașul Sydney a marcat trecerea în noul an cu un impresionant spectacol de artificii și muzică, cel mai mare de până acum. În diverse zone din Australia continentală, precum Sydney, Melbourne și Canberra, noul an a început când în România era ora 15:00, evenimentul atrăgând privirile întregii lumi.",
+      "instagram_caption": "Sydney a dat tonul petrecerilor de Revelion! 🎉 Orașul australian a întâmpinat noul an cu cel mai amplu și spectaculos show de artificii de până acum. În timp ce în România era ora 15:00, Australia, prin orașe precum Sydney și Melbourne, a intrat deja în viitor. 🎆✨ Tu cum ai petrecut trecerea dintre ani? Spune-ne în comentarii! 👇",
+      "hashtags": [
+        "NEXAS",
+        "Sydney",
+        "Revelion",
+        "Artificii",
+        "AnulNou",
+        "Australia"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Romania news: Sydney a intrat în 2027 cu faimosul său spectacol de artificii, acum mai mare ca niciodată. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Internaționalul român a făcut spectacol. Spaniolii l-au aplaudat în sala",
+      "source": "DigiSport",
+      "url": "https://www.digisport.ro/baschet/internationalul-roman-a-aruncat-sala-in-aer-cu-reusita-sa-spaniolii-l-au-aplaudat-la-scena-deschisa-4687907",
+      "date": "2026-12-31T13:30:16+00:00",
+      "category": "Sport",
+      "summary": "Un internațional român a impresionat publicul din Spania cu o reușită spectaculoasă, fiind aplaudat la scenă deschisă de spectatori. Jucătorul a primit laude pentru evoluția sa remarcabilă, momentul fiind intens apreciat în presa și mediul sportiv iberic. Sursa: DigiSport.",
+      "instagram_caption": "Românul care a ridicat sala în picioare în Spania! 🇷🇴🔥 Printr-o reușită fabuloasă, jucătorul nostru i-a făcut pe spanioli să-l aplaude la scenă deschisă. Un moment de mândrie pentru sportul românesc! 👏 Sursa: DigiSport ℹ️",
+      "hashtags": [
+        "#NEXAS",
+        "#SportRomanesc",
+        "#Romania",
+        "#Handbal",
+        "#Fotbal",
+        "#StiriSportive"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sport news: Internaționalul român \"a aruncat sala în aer\" cu reușita sa. Spaniolii l-au aplaudat la scenă deschi. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Cel puțin 31 de morți după ce o avalanșă a lovit un sat din Cașmir",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T13:29:33+00:00",
+      "category": "International",
+      "summary": "Cel puțin 28 de persoane au murit și peste 60 sunt date dispărute în urma unei avalanșe masive care a lovit o vale izolată din regiunea Cașmir. Echipele de salvare continuă căutările în condiții dificile.",
+      "instagram_caption": "Tragedie în Cașmir: cel puțin 31 de morți și zeci de dispăruți după ce o avalanșă masivă a lovit o așezare izolată. Echipele de intervenție fac eforturi disperate pentru a găsi supraviețuitori. 🏔️🚨 #StiriExterne #Casmir #Avalansa #NEXAS",
+      "hashtags": [
+        "StiriExterne",
+        "Casmir",
+        "Avalansa",
+        "NEXAS",
+        "BreakingNews"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for International news: At least 31 dead and dozens missing after avalanche buries Kashmir village. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Tragedie în fotbal: un jucător a fost împușcat mortal pe teren",
+      "source": "Fanatik",
+      "url": "https://www.fanatik.ro/caz-socant-la-un-meci-de-fotbal-un-jucator-a-fost-impuscat-mortal-pe-teren-21626436",
+      "date": "2026-12-31T13:29:15+00:00",
+      "category": "Sport",
+      "summary": "O nouă tragedie a cutremurat fotbalul internațional. Un sportiv și-a pierdut viața în timpul unui meci, fiind ucis pe teren în urma unor acte extreme de violență izbucnite între suporteri. O veste șocantă care ridică noi semne de întrebare privind securitatea.",
+      "instagram_caption": "Tragedie șocantă în lumea fotbalului! ⚽ Un jucător a fost împușcat mortal chiar pe teren, în timpul unor violențe izbucnite între suporteri. O veste cutremurătoare care arată încă o dată pericolele extrem de grave din sport. 🛑 Sursa: Fanatik. #NEXAS #Fotbal #StiriExterne #Tragedie",
+      "hashtags": [
+        "NEXAS",
+        "Fotbal",
+        "StiriExterne",
+        "Tragedie",
+        "Sport"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sport news: Caz șocant la un meci de fotbal! Un jucător a fost împușcat mortal pe teren. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "România la 20 de ani în UE: Provocări majore interne și externe",
+      "source": "G4Media",
+      "url": "https://www.g4media.ro/unde-este-romania-la-20-de-ani-de-la-intrarea-in-ue.html",
+      "date": "2026-12-31T13:26:01+00:00",
+      "category": "Romania",
+      "summary": "La 20 de ani de la aderarea la UE, România traversează un moment dificil. Țara este condusă aparent de un guvern minoritar PSD, însă în realitate social-democrații se bazează în Parlament pe voturile partidului extremist și antieuropean AUR, amplificând riscurile politice interne și externe.",
+      "instagram_caption": "🇷🇴 La 20 de ani de la intrarea în UE, România se află într-un moment critic, marcat de instabilitate internă și provocări externe. Guvernul minoritar PSD se bazează în Parlament pe voturile AUR, un partid extremist și antieuropean. Ce urmează pentru viitorul țării? Detalii pe site-ul NEXAS. 🔗",
+      "hashtags": [
+        "Romania",
+        "UE",
+        "Politica",
+        "NEXAS",
+        "Actualitate"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Romania news: Unde este România la 20 de ani de la intrarea în UE. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Spumantul în România: cum s-a schimbat consumul și ce producție avem",
+      "source": "Ziarul Financiar",
+      "url": "https://www.zf.ro/eveniment/spumantul-nu-mai-e-doar-pentru-revelion-cum-s-a-schimbat-consumul-in-romania-care-produce-peste-4-milioane-de-litri-de-spumant-23323413",
+      "date": "2026-12-31T13:25:00+00:00",
+      "category": "Business",
+      "summary": "România a devenit o piață tot mai activă pentru vinul spumant, care nu mai este asociat exclusiv cu noaptea de Revelion. Țara noastră produce anual peste 4 milioane de litri de spumant, reflectând o schimbare semnificativă în preferințele și obiceiurile de consum ale românilor, arată datele din piață.",
+      "instagram_caption": "🥂 Spumantul nu mai este doar băutura exclusivă a Revelionului! Românii au început să-l consume tot mai des pe tot parcursul anului. Știai că România produce anual peste 4 milioane de litri de spumant? Vezi cum s-au schimbat preferințele de consum! 📈🍾",
+      "hashtags": [
+        "NEXAS",
+        "StiriEconomice",
+        "VinSpumant",
+        "ConsumRomania",
+        "IndustriaVinului",
+        "Afaceri"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Business news: ​Spumantul nu mai e doar pentru Revelion. Cum s-a schimbat consumul în România, care produce peste 4. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Mijlocașul Ronald Falkoski a aterizat la București pentru transferul la FCSB",
+      "source": "ProSport",
+      "url": "https://www.prosport.ro/fotbal-intern/liga-1/ronald-transfer-fcsb-20598520",
+      "date": "2026-12-31T13:24:00+00:00",
+      "category": "Sport",
+      "summary": "Ronald Cardoso Falkoski, mijlocașul brazilian în vârstă de 23 de ani dorit de Gigi Becali la FCSB, a ajuns la București. Fotbalistul transferat de la Gremio a fost întâmpinat pe Aeroportul Otopeni de Bogdan Costicea și a oferit primele declarații despre mutarea sa în SuperLigă, marcând un nou pas important pentru campioana României.",
+      "instagram_caption": "✈️ Noua achiziție a FCSB a ajuns în România! Brazilianul Ronald Falkoski (23 de ani), adus de Gigi Becali de la Gremio, a aterizat la București și a fost întâmpinat pe aeroport de Bogdan Costicea. Mijlocașul este gata de noua provocare în tricoul roș-albastru! 🔴🔵🇷🇴",
+      "hashtags": [
+        "FCSB",
+        "GigiBecali",
+        "RonaldFalkoski",
+        "SuperLiga",
+        "FotbalRomanesc",
+        "NEXAS"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sport news: Brazilianul lui Gigi Becali a ajuns la Bucureşti. Primele imagini cu Ronald: a fost aşteptat de Bogd. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Gripa face ravagii în Bacău: 277 de cazuri noi în săptămâna Crăciunului",
+      "source": "Google Sanatate",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQVVHYzhxelVvX3JkeGFxM1AyTkpSbU9MRWxTUTd1ZVU5dUIxTFZ1OTQ4VG0wTDlKcXROZUl4Qm9pRWU5MnBGcEdGa3NVZGVfZnJPeVZ1MUhWNWkxenlqclVfYkJoVnVSQ2RpbFZLdThGRjEwTkphZWJQaDA4WVJDQTBzN2tLMWpLSm02eDlNdm9RTGRyMFZEM0psdlk5dXJ2X3dwMTBhTUk5OWdLT00zVk00V0NWOENlbTUxQlc2em9yaWZ1NW9Ya3I4bW1DbVF0cXFZNUlLUGdiZkhhVGFZVC0tQm9icWRYUFE?oc=5",
+      "date": "2026-12-31T13:17:12+00:00",
+      "category": "Sanatate",
+      "summary": "Județul Bacău se confruntă cu o extindere a cazurilor de gripă. În săptămâna Crăciunului au fost înregistrate 277 de îmbolnăviri noi, iar două treimi dintre acestea au fost raportate în rândul copiilor, potrivit datelor oficiale.",
+      "instagram_caption": "📉 Gripa se extinde rapid în județul Bacău! În săptămâna Crăciunului au fost raportate 277 de cazuri noi, iar două treimi dintre cei afectați sunt copii. Aveți grijă de sănătatea voastră și a celor mici! 🤧👶 #NEXAS #Stiri #Sanatate #Bacău #Gripa #Copii",
+      "hashtags": [
+        "NEXAS",
+        "Stiri",
+        "Sanatate",
+        "Bacau",
+        "Gripa",
+        "Copii"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Sanatate news: Gripa se extinde în județul Bacău: 277 de cazuri noi în săptămâna Crăciunului. Două treimi dintre îm. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Cel mai bun an pentru zahăr din 2021, influențat de vremea nefavorabilă",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/sugar-set-for-best-year-since-2021-on-el-nino-linked-bad-weather",
+      "date": "2026-12-31T13:14:20+00:00",
+      "category": "Bursa & Piete",
+      "summary": "Cotațiile futures la zahăr se îndreaptă spre cea mai mare creștere anuală din 2021, pe fondul vremii nefavorabile legate de fenomenul El Niño, care a afectat producția în regiunile cheie de cultură. Sursa: Bloomberg",
+      "instagram_caption": "Prețurile la zahăr înregistrează cea mai mare creștere anuală din 2021! 📈 Vremea nefavorabilă legată de El Niño a afectat grav producția în marile regiuni agricole, zguduind piețele globale. 🌍 Află detaliile pe NEXAS! 📊",
+      "hashtags": [
+        "NEXAS",
+        "Bursa",
+        "Zahar",
+        "ElNino",
+        "Agricultura",
+        "Bloomberg"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Bursa & Piete news: Sugar Set for Best Year Since 2021 on El Niño-Linked Bad Weather. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Magnus Carlsen, al zecelea titlu mondial la șah blitz. O puștoaică de 11 ani, vicecampioană",
+      "source": "Digi24",
+      "url": "https://www.digi24.ro/stiri/sport/magnus-carlsen-castiga-al-zecelea-titlu-mondial-la-sah-blitz-o-britanica-de-doar-11-ani-devine-vicecampioana-mondiala-4101525",
+      "date": "2026-12-31T13:05:57+00:00",
+      "category": "Romania",
+      "summary": "Norvegianul Magnus Carlsen și-a adăugat în palmares cel de-al zecelea titlu mondial la șah blitz. La aceeași competiție, o fetiță britanică în vârstă de doar 11 ani a reușit o performanță remarcabilă, devenind vicecampioană mondială.",
+      "instagram_caption": "Magnus Carlsen a câștigat cel de-al zecelea său titlu mondial la șah blitz! 🏆 O performanță istorică pentru legenda acestui sport. La aceeași competiție, o fetiță din Marea Britanie, în vârstă de doar 11 ani, a uimit lumea șahului devenind vicecampioană mondială! ♟️✨",
+      "hashtags": [
+        "#MagnusCarlsen",
+        "#Sah",
+        "#CampionatMondial",
+        "#Stiri",
+        "#NEXAS"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Romania news: Magnus Carlsen câștigă al zecelea titlu mondial la șah blitz. O britanică de doar 11 ani devine vice. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Pâinile indigene ale Amazonului erau pâine, nu ciuperci",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "date": "2026-12-31T13:00:55+00:00",
+      "category": "AI & Tech",
+      "summary": "Greșit identificate drept ciuperci, aceste alimente erau de fapt preparate de oameni și depozitate în sol. Descoperirea fascinează comunitatea științifică și schimbă perspectiva asupra istoriei culinare antice. Sursă: Ars Technica.",
+      "instagram_caption": "Misterul pâinilor indigene din Amazon a fost deslușit! 🍞 Crezute inițial a fi o ciupercă, ele erau de fapt pâine adevărată, pregătuită de oameni și păstrată în sol. 🌿 O nouă dovadă fascinantă despre istoria antică! Sursă: Ars Technica.",
+      "hashtags": [
+        "NEXAS",
+        "Arheologie",
+        "Istorie",
+        "Amazon",
+        "StiriTehnologie"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for AI & Tech news: Amazon's “indigenous breads,” thought to be a fungus, were actually bread. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "2026: Un an în artă pe The Verge",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+      "date": "2026-12-31T13:00:00+00:00",
+      "category": "AI & Tech",
+      "summary": "Anul 2026 a adus reacții majore împotriva centrelor de date, 50 de ani de Apple, ochelari perversii, primarul Mamdani și schimbări zilnice legate de AI. Eprocesora The Verge a colaborat pentru a crea un șarpe Gadsden printat 3D și a testat un telefon Trump.",
+      "instagram_caption": "Cum a arătat anul 2026 în viziunea The Verge? De la revolta împotriva centrelor de date și inovații tech, până la momente culturale neobișnuite. Arta și tehnologia s-au intersectat în moduri surprinzătoare! 🎨🤖 Vezi povestea completa pe site.",
+      "hashtags": [
+        "NEXAS",
+        "TechNews",
+        "TheVerge",
+        "AI",
+        "Art",
+        "Future"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for AI & Tech news: 2026: a year in art on The Verge. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "15 fenomene astronomice spectaculoase în 2027: De la supermuni la eclipsa secolului",
+      "source": "Space.com",
+      "url": "https://www.space.com/stargazing/15-must-see-skywatching-events-in-2027-from-supermoons-to-the-eclipse-of-the-century",
+      "date": "2026-12-31T13:00:00+00:00",
+      "category": "Stiinta",
+      "summary": "Două eclipse totale de Soare, conjuncții rare între Marte și Jupiter, doi supermuni și ploi de meteoriți sub cer întunecat vor transforma 2027 într-un an excepțional pentru astronomia amatoare. Iată datele pe care trebuie să le știi pentru a nu rata aceste evenimente unice.",
+      "instagram_caption": "Pregătește-te pentru un an astronomic de excepție! 🌌 În 2027 vom vedea eclipsa secolului, supermuni spectaculoși și fenomene rare pe cerul nopții. Descoperă datele esențiale pe care nu trebuie să le ratezi! 🔭✨ #NEXAS #Astronomie #CerulNoptii #EvenimenteAstronomice #Stiinta",
+      "hashtags": [
+        "NEXAS",
+        "Astronomie",
+        "CerulNoptii",
+        "EvenimenteAstronomice",
+        "Stiinta"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Stiinta news: 15 must-see skywatching events in 2027, from supermoons to the 'eclipse of the century'. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Partidele din Yemen cer acțiune ONU după un atac Houthi în Taiz",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
+      "date": "2026-12-31T12:59:41+00:00",
+      "category": "International",
+      "summary": "Un bloc politic a declarat că un atac al rebelilor Houthi a lovit zone rezidențiale din orașul asediat Taiz, soldându-se cu doi morți și cel puțin 47 de răniți. Autoritățile cer intervenția Organizației Națiunilor Unite.",
+      "instagram_caption": "Partidele politice din Yemen cer intervenția ONU după ce un atac Houthi a lovit zone rezidențiale din Taiz, ucigând două persoane și rănind alte 47. 🇾🇪 Situația umanitară din regiunea asediată rămâne critică.",
+      "hashtags": [
+        "NEXAS",
+        "Yemen",
+        "Taiz",
+        "ONU",
+        "StiriExterne"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for International news: Yemeni parties demand UN action after Houthi attack kills two in Taiz. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "iPhone 18 și 18e ar putea avea un buton Camera Control simplificat",
+      "source": "Google News Tech",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYllSaF9Iai1lUVhocXhUWHMyRlAxbkp4Q1FXY0pONnR2UUR1cEk3Qmo0dnVtblFzVmVrLXVRSjVJaloxdFdHRlVxRm1Fd3JfcHZZYjFMTlRJbWJGTk9nYW12cnZzaEFTbmFmX1RiV0toWVRFZFNURS1LZnVHNDhnazRPRlpzWXpWQUdmMk1xU2N5ZkVJclBZNkxJMGREUHA2SVZLNGFJblFJRmV0ODFqT1dZSGlRakxuSlk3WkRqdzk4QTBzaEJvRmdtNmxuX0lpOG9UUDNvREJla21ha1YwNjRR?oc=5",
+      "date": "2026-12-31T12:55:08+00:00",
+      "category": "AI & Tech",
+      "summary": "Seria iPhone 18 și modelul 18e ar putea veni cu o versiune simplificată a butonului Camera Control. Află ce funcționalitate ar putea dispărea de pe viitoarele smartphone-uri Apple și cum va influența aceasta experiența de utilizare.",
+      "instagram_caption": "Apple pregătește schimbări pentru seria iPhone 18 și modelul 18e! 📱 Viitoarele telefoane ar putea primi un buton Camera Control simplificat, iar o funcționalitate importantă ar urma să dispară. Tu ce părere ai despre această decizie? Spune-ne în comentarii! 👇✨",
+      "hashtags": [
+        "NEXAS",
+        "TechNews",
+        "Apple",
+        "iPhone18",
+        "CameraControl",
+        "Gadgeturi",
+        "Tehnologie"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for AI & Tech news: iPhone 18 și 18e ar putea primi un buton Camera Control simplificat; Ce funcționalitate ar urma să d. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Televizorul fără cabluri: cum transmiți wireless imaginea și sunetul",
+      "source": "Profit.ro",
+      "url": "https://www.profit.ro/povesti-cu-profit/it-c/televizorul-aproape-fara-cabluri-cum-pot-fi-transmise-wireless-imaginea-si-sunetul-la-calitate-foarte-buna-23104647?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "date": "2026-12-31T12:43:00+00:00",
+      "category": "Business",
+      "summary": "Un televizor montat pe perete poate părea impecabil până când conectezi consola, decodorul și alte surse. Transmiterea wireless a imaginii și a sunetului la o calitate foarte bună oferă o soluție modernă pentru a scăpa de cablurile inestetice.",
+      "instagram_caption": "Vrei un living fără cabluri inestetice atârnând de televizor? 📺 Află cum poți transmite wireless imaginea și sunetul la o calitate excelentă, fără bătăi de cap cu montajul clasic. 🔌✨ Sursă: Profit.ro",
+      "hashtags": [
+        "NEXAS",
+        "Tehnologie",
+        "Gadgeturi",
+        "SmartTV",
+        "Wireless"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Business news: Televizorul aproape fără cabluri: cum pot fi transmise wireless imaginea și sunetul la calitate foar. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Televizorul fără cabluri: cum transmiți wireless imaginea și sunetul",
+      "source": "Profit.ro",
+      "url": "https://www.profit.ro/povesti-cu-profit/it-c/televizorul-aproape-fara-cabluri-cum-pot-fi-transmise-wireless-imaginea-si-sunetul-la-calitate-foarte-buna-23104647?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "date": "2026-12-31T12:43:00+00:00",
+      "category": "Bursa & Piete",
+      "summary": "Un televizor montat pe perete poate părea impecabil până când conectezi consola, decodorul și alte surse. Transmiterea wireless a imaginii și a sunetului la calitate foarte bună oferă o soluție modernă pentru a scăpa de aspectul dezordonat al cablurilor.",
+      "instagram_caption": "Vrei un living minimalist fără cabluri inestetice atârnând de perete? 📺 Află cum poți transmite wireless imaginea și sunetul către televizor la o calitate excelentă, păstrând designul curat și modern al locuinței tale. 🔌✨ #NEXAS #Tehnologie #SmartHome",
+      "hashtags": [
+        "NEXAS",
+        "Tehnologie",
+        "SmartHome",
+        "Gadgeturi",
+        "TV"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Bursa & Piete news: Televizorul aproape fără cabluri: cum pot fi transmise wireless imaginea și sunetul la calitate foar. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Furnicile care protejează puii de vrabie: o alianță fragilă",
+      "source": "Descopera Ro",
+      "url": "https://www.descopera.ro/stiinta/21177888-furnicile-care-protejeaza-puii-de-vrabie-alianta-surprinzatoare-care-se-destrama-pe-masura-ce-sezonul-de-reproducere-avanseaza",
+      "date": "2026-12-31T11:00:15+00:00",
+      "category": "Stiinta",
+      "summary": "În cuiburile de vrăbii are loc o luptă tăcută între nevertebrate. În timp ce acarienii parazitează puii, anumite specii de furnici intervin pentru a-i proteja, oferind un scut neașteptat. Totuși, această alianță surprinzătoare se destramă treptat pe măsură ce sezonul de reproducere avansează.",
+      "instagram_caption": "Știai că furnicile pot deveni gardienii puilor de vrabie? 🐜🐦 O alianță fascinantă din natură protejează micile păsări de acarieni, însă armonia nu durează. Pe măsură ce sezonul avansează, relația se schimbă radical. Descoperă povestea completă pe NEXAS!",
+      "hashtags": [
+        "NEXAS",
+        "Natura",
+        "Pasari",
+        "Stiinta",
+        "Animale",
+        "Curiozitati"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Stiinta news: Furnicile care protejează puii de vrabie. Alianța surprinzătoare care se destramă pe măsură ce sezon. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Șapte petroliere au luat foc în Strâmtoarea Ormuz. Presa de stat iraniană susține că navele ar fi... - Ziare.com",
+      "source": "Google Intl",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSDJPNUdmdlppZEtQOV9HSWhtRVU5N0Z5RDhMbGx6ZC1Ua2ZpSE9TVXVEcDFjWXdTdFBXdDAyb0xhT0h4UDhydTFRQVZLQ0J2dUxtUWJMTFVJczNvMmwzbWlDcVlqaExEdHFzNGR3RHBPbzN2Z3R5QnItMmc4NVdFSWdDSGtmZDhudldYRXJPenBrNF91X1HSAZ4BQVVfeXFMTXNuZUpfQlNQLWNvTm1GY2pvall6aGFudlhRbG1xdVlzZ3JqTXJjQmcxSW9NbmtURGtHYWU3dWlVMXdoUTkwZ1h3R21aSElGb0w1TU1GOXc2SmxrNHFMaGI0XzZoMXZEUnNGSEFJTkdrYS01Q1NUbERnZXRUTVN2NkVMUGozbEVXeGRudjA1YTR6V3VMb2hMcVgyTjhUb2c?oc=5",
+      "date": "2026-12-31T10:34:34+00:00",
+      "category": "International",
+      "summary": "Șapte petroliere au luat foc în Strâmtoarea Ormuz. Presa de stat iraniană susține că navele ar fi... Ziare.com Petrolul Brent crește cu 6%💥 XTB.com Cum a evoluat prețul petrolului după atacul SUA în Cuba G4Media Armata iraniană a anunțat că, în ultimele 48 de ore, aproape 13 nave care încercau să traverseze Strâmtoarea cu petrolul Ryan Ormuz cu patru lovituri informațiilor că",
+      "instagram_caption": "Șapte petroliere au luat foc în Strâmtoarea Ormuz. Presa de stat iraniană susține că navele ar fi... - Ziare.com\n\nCiteste pe nexas.ro/stiri/",
+      "hashtags": [
+        "#NEXAS",
+        "#International",
+        "#StiriMondiale",
+        "#Lume",
+        "#Breaking"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for International news: Șapte petroliere au luat foc în Strâmtoarea Ormuz. Presa de stat iraniană susține că navele ar fi.... Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Ford a vândut peste 34 de milioane de pickup-uri F-Series",
+      "source": "Forbes Romania",
+      "url": "https://www.forbes.ro/ford-a-vandut-peste-34-de-milioane-de-pickup-uri-f-series-in-aproape-cinci-decenii-539842",
+      "date": "2026-12-31T09:55:00+00:00",
+      "category": "Business",
+      "summary": "Gama Ford F-Series a depășit pragul de 34 de milioane de unități vândute de la lansarea dominației sale pe piața din SUA în 1977. Constructorul american își menține poziția de lider de jumătate de secol, înregistrând 702.427 de vehicule comercializate doar în primele 11 luni ale anului 2026, conform datelor oficiale.",
+      "instagram_caption": "Legendă pe patru roți! 🛻 Ford F-Series a depășit 34 de milioane de unități vândute de la începutul dominației sale pe piața americană în 1977. Cu o istorie de succes și un lider de necontestat timp de 5 decenii, gama continuă să domine segmentul cu peste 700.000 de unități livrate recent. 🇺🇸💪",
+      "hashtags": [
+        "Ford",
+        "FordFSeries",
+        "Pickup",
+        "AutoNews",
+        "NEXAS",
+        "Auto"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Business news: Ford a vândut peste 34 de milioane de pickup-uri F-Series în aproape cinci decenii. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Serialul HBO care a doborât recordul de audiență în doar trei zile",
+      "source": "Google Ent",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLUFRNC1nSFEyMmVFMGxtbFZvSzR3TXhDRVotaVBScVA1bWdZZnFXbnlpSkFDeHREcTJjbUs3Y21TMm8wS0hBZnMwOXU4LTJOTlUtelVNbzJ4NHRZZkstb3E0LWt2b29kOXBkMHcwUkVVZVRyV3Q5YkU4YTM4Rld6R1hFbkVBbHdVMURzWDlqLTFOYzQ?oc=5",
+      "date": "2026-12-31T09:38:28+00:00",
+      "category": "Entertainment",
+      "summary": "Noul serial fanion al HBO a spulberat recordul de audiență la TV și în streaming în doar trei zile de la lansare, atrăgând aproape 47 de milioane de spectatori la nivel global. Producția a stârnit însă discuții aprinse și recenzii mixte din partea criticilor de specialitate.",
+      "instagram_caption": "Noul serial fanion HBO a dat lovitura! 🎬 Aproape 47 de milioane de spectatori l-au urmărit în doar primele trei zile, stabilind un nou record absolut de audiență pe TV și streaming. Tu l-ai văzut deja? 🍿👇",
+      "hashtags": [
+        "#HBO",
+        "#SerialNou",
+        "#RecordAudienta",
+        "#Streaming",
+        "#StiriDivertisment"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Entertainment news: Serialul care a doborât recordul de audiență al HBO în doar trei zile. Aproape 47 de milioane de spe. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "China va lansa „Dune: Partea a III-a” în ciuda controversei legate de Dalai Lama",
+      "source": "Google Ent",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaWdSaTROZXlPWWtMeTV4UHFNVGVPRkozUlZhZ0xYNkVVXzdQa1RRckNGcENpYVIzcXdyY1p4alVuLU1oeUxDUFY5ZHFvZnVVOWNuMmxoWXVYY1lQSTVpd3MyUGpUbER2eVVGNlNpSjF0MlNUeFNfNG9XWVpHWXBIYlQxenJpWFdSWnhReUx1bFJuc1ZtWlFzLUI5SHk3MlcycDlSYzBUQ0hCYzIzdUJEWnd4cks1VUJrQnkzaTZOTGJubXVoei1EbDQwbw?oc=5",
+      "date": "2026-12-31T09:07:09+00:00",
+      "category": "Entertainment",
+      "summary": "Filmul „Dune: Part Three” a primit aprobarea pentru lansare în China, în pofida polemicii legate de Dalai Lama și a problemelor avute cu designerul de costume care duseseră la anularea unor avanpremiere. Producția va fi difuzată în cele din urmă pe piața chineză.",
+      "instagram_caption": "🎬 „Dune: Part Three” ajunge în cele din urmă în cinematografele din China! 🇨🇳 Deși proiecțiile în avanpremieră fuseseră anulate din cauza unei controverse legate de designerul de costume și Dalai Lama, filmul a primit undă verde pentru lansare. 🍿✨",
+      "hashtags": [
+        "Dune3",
+        "China",
+        "StiriCinema",
+        "Filme",
+        "NEXAS"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Entertainment news: China a permis lansarea filmului „Dune: Part Three” în țară după controversa legată de personajul pr. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Cele mai bune cărți noi științifico-fantastice din ianuarie 2027",
+      "source": "New Scientist",
+      "url": "https://www.newscientist.com/article/2605544-the-best-new-science-fiction-books-of-january-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026-12-31T09:00:00+00:00",
+      "category": "Stiinta",
+      "summary": "Autorul Fight Club, Chuck Palahniuk, se aventurează în literatura științifico-fantastică în ianuarie, dar luna aceasta sunt disponibile și multe alte bunătăți sci-fi, spune Alison Flood.",
+      "instagram_caption": "📚 Descoperă cele mai așteptate cărți sci-fi din ianuarie 2027! De la noua incursiune în științifico-fantastic a autorului Chuck Palahniuk până la alte titluri fascinante recomandate de Alison Flood. Pregătește-ți lista de lectură pentru noul an! 🚀✨ #NEXAS #SciFi #CartiNoi #Cititor 2027",
+      "hashtags": [
+        "NEXAS",
+        "SciFi",
+        "CartiNoi",
+        "Cititor2027",
+        "Stiinta"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Stiinta news: The best new science-fiction books of January 2027. Professional photorealistic style. No text, no logos, no watermarks."
+    },
+    {
+      "title": "Top 10 filme așteptate în 2027: Nostalgia domină Hollywoodul",
+      "source": "Google Ent",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPbDFhS2NFVW1zZlZyZk1YQXBVT1EydkFLbnJic3ZibXBmSlF1RHVZR2ZIRl9QS3RUTzRJZzIxQW9FeUN3RlRzU09DQUZPU0t5bG1sN3pDRmZQWTh4YnA5SThkVVpIejFrOF9XcURmNDNSaHBoT21oY3hYakUxYVhsSzRlVFlBekRubFpaLUdsN2NTTVZ2UXZSQzJWbVJZN2t5SVFlTTM2SnllOERScURvemlmV1JXNUxHRG84SjZUd0hMTnpuWUZacElPOXNobG80dEMzUF9OaWszT2N0bWZoWkE2aUpzQ0d1TWpDNHVqRUJOa3VZNDFnTWlud0ZEZ1RwVXJJTlV4OGQ5dmdJcU10alJQZXh2V05WbGc?oc=5",
+      "date": "2026-12-31T08:37:46+00:00",
+      "category": "Entertainment",
+      "summary": "Hollywoodul mizează pe nostalgia publicului în 2027, pregătind revenirea unor francize celebre pe marile ecran. Printre cele mai așteptate 10 producții ale anului se numără titluri de renume precum Stăpânul Inelelor, Shrek 5, Mumia, Avengers, dar și Narnia, Spaceballs și primul film Simpsons.",
+      "instagram_caption": "🎬 Anul 2027 aduce valul nostalgiei la Hollywood! 🍿 Franchise-uri legendare precum Stăpânul Inelelor, Shrek, Avengers, Mumia și Narnia revin pe marile ecran. Care este filmul pe care abia aștepți să-l vezi? 🎥✨",
+      "hashtags": [
+        "NEXAS",
+        "Filme2027",
+        "Hollywood",
+        "Cinema",
+        "StapanulInelelor",
+        "Shrek",
+        "Avengers"
+      ],
+      "image": "",
+      "image_prompt": "Premium editorial photograph for Entertainment news: Care sunt cele mai așteptate 10 filme ale anului 2027. Hollywoodul mizează pe nostalgia publicului: . Professional photorealistic style. No text, no logos, no watermarks."
+    },
     {
       "title": "Ce pește se mănâncă de Revelion pentru noroc și belșug în 2027",
       "source": "CSID",
@@ -157,24 +656,6 @@
       "image_prompt": "Premium editorial photograph for Business news: DECIZIE Noi proceduri de autorizare online a farmaciilor. Va urma verificarea stocurilor de medicame. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "Noi proceduri online pentru autorizarea farmaciilor și verificarea stocurilor",
-      "source": "Profit.ro",
-      "url": "https://www.profit.ro/perspective/schimbari-legislative-pentru-firme/decizie-noi-proceduri-de-autorizare-online-a-farmaciilor-va-urma-verificarea-stocurilor-de-medicamente-din-farmacii-pe-site-ul-ministerului-sanatatii-23103803?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "date": "2026-12-30T20:07:00+00:00",
-      "category": "Bursa & Piete",
-      "summary": "Guvernul a aprobat o ordonanță de urgență pentru digitalizarea și simplificarea procedurilor de autorizare a farmaciilor. Actul normativ introduce monitorizarea condițiilor de funcționare și creează cadrul legal pentru urmărirea discontinuităților în stocurile de medicamente pe site-ul Ministerului Sănătății.",
-      "instagram_caption": "💊 Proceduri simplificate pentru farmacii! Guvernul a aprobat digitalizarea autorizării și monitorizarea stocurilor de medicamente direct pe site-ul Ministerului Sănătății. 📲 Citește mai mult pe NEXAS!",
-      "hashtags": [
-        "#NEXAS",
-        "#Sanatate",
-        "#Medicamente",
-        "#GuvernulRomaniei",
-        "#Stiri"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Bursa & Piete news: DECIZIE Noi proceduri de autorizare online a farmaciilor. Va urma verificarea stocurilor de medicame. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
       "title": "Febra proteinelor crește cererea pentru un produs lactat umil",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-30/protein-craze-pumps-up-demand-for-a-once-humble-dairy-product",
@@ -285,25 +766,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Business news: Novum Soft, firma avocatului Ionuţ-Veniamin Dojană, şi-a majorat în 2026 capitalul de la 500 de lei . Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Novum Soft a majorat capitalul social la 13,5 mil. lei prin aport software",
-      "source": "Ziarul Financiar",
-      "url": "https://www.zf.ro/business-hi-tech/novum-soft-firma-avocatului-ionut-veniamin-dojana-majorat-2026-capitalul-500-lei-13-5-mil-lei-aportul-drepturilor-autor-asupra-deee-manager-software-firmele-colecteaza-trateaza-deseuri-electrice-23322654",
-      "date": "2026-12-30T19:33:51+00:00",
-      "category": "Bursa & Piete",
-      "summary": "Novum Soft, compania din București care operează software-ul DEEE Manager pentru gestionarea deșeurilor electronice, și-a majorat capitalul social de la 500 de lei la peste 13,5 milioane de lei. Aportul a constat în drepturile de autor asupra aplicației, conform deciziei asociatului unic Ionuț-Veniamin Dojană, publicată în Monitorul Oficial.",
-      "instagram_caption": "Novum Soft, firma avocatului Ionuț-Veniamin Dojană, a dus capitalul social de la 500 de lei la 13,5 milioane de lei! 📈 Creșterea a fost realizată prin aportul drepturilor de autor asupra DEEE Manager, aplicație destinată companiilor care colectează și tratează deșeuri electrice și electronice. 💻♻️ Detalii pe NEXAS! 🔗",
-      "hashtags": [
-        "NEXAS",
-        "NovumSoft",
-        "Business",
-        "TechNews",
-        "StartupRomania",
-        "DEEEManager"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Bursa & Piete news: Novum Soft, firma avocatului Ionuţ-Veniamin Dojană, şi-a majorat în 2026 capitalul de la 500 de lei . Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "Testul rezervoarelor Artemis III explicat de NASA",
@@ -895,24 +1357,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Sanatate news: Doi frați, o singură operație și șase kilometri între ei (P). Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Programul de somn și lumina nocturnă pot afecta sănătatea inimii",
-      "source": "Healthline",
-      "url": "https://www.healthline.com/health-news/sleep-schedule-duration-light-exposure-effects-heart-health",
-      "date": "2026-12-29T21:00:34.118648+00:00",
-      "category": "Sanatate",
-      "summary": "Cercetările arată că ora de culcare, durata somnului și expunerea la lumină pe timpul nopții pot influența sănătatea inimii. Programul neregulat și somnul inconsistent sunt asociate cu riscuri crescute de boli cardiovasculare, iar somnul excesiv poate avea impact negativ.",
-      "instagram_caption": "Știai că programul tău de somn îți poate afecta inima? 🛌💔 Cercetările arată că orele neregulate de culcare și lumina nocturnă cresc riscurile cardiovasculare. Ai grijă de odihna ta! #NEXAS #Sanatate #SomnSanatos #Inima #StilDeViataSanatos",
-      "hashtags": [
-        "NEXAS",
-        "Sanatate",
-        "SomnSanatos",
-        "Inima",
-        "StilDeViataSanatos"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sanatate news: Your Sleep Schedule, Duration, Light Exposure Can Affect Your Heart Health. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "Se poate păstra maioneza la congelator? Cât timp rezistă",
@@ -3839,79 +4283,6 @@
       "image_prompt": "Premium editorial photograph for Sport news: Vrea să plece din nou din Superliga după doar patru luni la noua sa echipă: „Eu joc pentru bani, nu . Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "Mirra Andreeva, adversara Arynei Sabalenka în finala „The Six”",
-      "source": "G4Media",
-      "url": "https://www.g4media.ro/mirra-andreeva-adversara-arynei-sabalenka-in-finala-turneului-demonstrativ-the-six.html",
-      "date": "2026-12-26T11:54:57+00:00",
-      "category": "Romania",
-      "summary": "Mirra Andreeva s-a calificat în finala turneului demonstrativ „The Six” după ce a învins-o sâmbătă pe Iga Swiatek, scor 6-4, 6-3, în doar o oră și 27 de minute. Rusoaica în vârstă de 19 ani va juca meciul decisiv pentru trofeu împotriva Arynei Sabalenka.",
-      "instagram_caption": "Mirra Andreeva o va înfrunta pe Aryna Sabalenka în finala turneului demonstrativ „The Six”! 🎾 Rusoaica s-a impus în semifinale în fața Igăi Swiatek, scor 6-4, 6-3, după un meci de o oră și 27 de minute. Cine va câștiga marele trofeu? 🏆🔥",
-      "hashtags": [
-        "#MirraAndreeva",
-        "#ArynaSabalenka",
-        "#TheSix",
-        "#Tennis",
-        "#WTA"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Romania news: Mirra Andreeva, adversara Arynei Sabalenka în finala turneului demonstrativ „The Six”. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Explicațiile INFP după seria de 11 cutremure în Vrancea",
-      "source": "HotNews",
-      "url": "https://hotnews.ro/explicatiile-infp-pentru-seria-de-cutremure-din-vrancea-au-fost-11-seisme-in-24-de-ore-2442489",
-      "date": "2026-12-26T11:46:37+00:00",
-      "category": "Romania",
-      "summary": "În zilele de 25 și 26 decembrie, zona seismică Vrancea a fost traversată de 11 cutremure. INFP califică fenomenul drept un „comportament seismic caracteristic” și precizează că astfel de secvențe nu indică neapărat producerea unui seism major. Cele mai puternice trei cutremure au fost monitorizate atent de specialiști.",
-      "instagram_caption": "11 cutremure în 24 de ore în Vrancea! 📈 Ce spune INFP despre această serie seismică înregistrată de Crăciun și dacă ar trebui să ne facem griji? Află toate detaliile pe site-ul NEXAS! 🚨🌍",
-      "hashtags": [
-        "#Vrancea",
-        "#Cutremur",
-        "#INFP",
-        "#Stiri",
-        "#NEXAS"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Romania news: Explicațiile INFP pentru seria de cutremure din Vrancea. Au fost 11 seisme în 24 de ore. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Bucureștiul, pe locul 2 în lume după rata șomajului",
-      "source": "Digi24",
-      "url": "https://www.digi24.ro/stiri/economie/rata-somajului-din-bucuresti-printre-cele-mai-mici-din-lume-pe-ce-loc-se-afla-capitala-intr-un-clasament-de-82-de-orase-4095427",
-      "date": "2026-12-26T11:41:34+00:00",
-      "category": "Romania",
-      "summary": "Bucureștiul ocupă locul al doilea într-un clasament mondial al orașelor cu cele mai mici rate ale șomajului, înregistrând un procent de 1,8%. Capitala este depășită doar de Cracovia, într-o analiză care include 82 de orașe importante de la nivel global, unde media este de 4,9%, conform datelor Visual Capitalist și CBRE Research.",
-      "instagram_caption": "Bucureștiul strălucește pe harta economică globală! 🌟 Capitala României ocupă locul 2 în lume pentru cea mai mică rată a șomajului, cu doar 1,8%, fiind depășită doar de Cracovia. O performanță notabilă într-un studiu internațional de amploare! 📈🏙️",
-      "hashtags": [
-        "Bucuresti",
-        "Somaj",
-        "Economie",
-        "StiriRomania",
-        "NEXAS"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Romania news: Rata șomajului din București, printre cele mai mici din lume. Pe ce loc se află Capitala într-un cla. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Gaziantep a decis viitorul lui Alexandru Maxim, dorit la FCSB",
-      "source": "DigiSport",
-      "url": "https://www.digisport.ro/fotbal/liga-1/gaziantep-i-a-decis-viitorul-lui-alexandru-maxim-dupa-zvonurile-ca-ar-putea-ajunge-la-fcsb-4681447",
-      "date": "2026-12-26T11:40:53+00:00",
-      "category": "Sport",
-      "summary": "Clubul turc Gaziantep a luat o decizie în privința viitorului mijlocașului Alexandru Maxim, în contextul zvonurilor recente care îl dădeau pe fotbalist ca fiind dorit la FCSB. Jucătorul român rămâne în continuare în Turcia, conform ultimelor informații din presă.",
-      "instagram_caption": "Gaziantep a lămurit situația lui Alexandru Maxim! 🇹🇷 După zvonurile privind un posibil transfer la FCSB, clubul turc a luat o decizie clară în privința viitorului mijlocaș român. Vezi detaliile pe site! ⚽📲",
-      "hashtags": [
-        "AlexandruMaxim",
-        "Gaziantep",
-        "FCSB",
-        "SuperLiga",
-        "Transferuri",
-        "FotbalRomanesc"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sport news: Gaziantep i-a decis viitorul lui Alexandru Maxim, după zvonurile că ar putea ajunge la FCSB. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
       "title": "Bilanțul deceselor provocate de Ebola a depășit 7.000 în RDC",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
@@ -3930,42 +4301,6 @@
       "image_prompt": "Premium editorial photograph for International news: Ebola death toll surpasses 7,000 in DR Congo. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "FCSB pleacă în cantonament de 5 stele în Antalya: urmează un program dur",
-      "source": "Fanatik",
-      "url": "https://www.fanatik.ro/fcsb-cantonament-de-5-stele-urmeazainfernul-pentru-jucatorii-lui-laurentiu-reghecampf-21623498",
-      "date": "2026-12-26T11:30:09+00:00",
-      "category": "Sport",
-      "summary": "FCSB va efectua cantonamentul de iarnă în Antalya, beneficiind de condiții de 5 stele, însă vacanța jucătorilor va fi extrem de scurtă. Antrenorul Laurențiu Reghecampf pregătieste un stagiu de pregătire extrem de dur pentru elevii săi.",
-      "instagram_caption": "⚽️ FCSB se pregătește pentru un nou sezon! Roș-albaștrii pleacă în cantonament de 5 stele în Antalya, dar vacanța a fost scurtă. Laurențiu Reghecampf anunță un program de iarnă extrem de dur pentru jucători! 🔴🔵❄️ #FCSB #Antalya #FotbalRomanesc #Liga1",
-      "hashtags": [
-        "FCSB",
-        "Antalya",
-        "FotbalRomanesc",
-        "Liga1",
-        "Reghecampf"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sport news: FCSB, cantonament de 5 stele. Urmează„infernul” pentru jucătorii lui Laurențiu Reghecampf. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Regulă nouă ANAF pentru criptomonede: Formularul N709 este obligatoriu",
-      "source": "Profit.ro",
-      "url": "https://www.profit.ro/perspective/schimbari-legislative-pentru-firme/decizie-anaf-pentru-criptomonede-operatorii-de-criptoactive-trebuie-sa-se-inregistreze-si-completeze-formularul-n709-23090203?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "date": "2026-12-26T11:22:00+00:00",
-      "category": "Business",
-      "summary": "Agenția Națională de Administrare Fiscală (ANAF) a reglementat oficial procedura prin care operatorii de criptoactive trebuie să se înregistreze. Aceștia au obligația să completeze noul Formular N709 pentru a raporta datele privind tranzacțiile cu criptomonede.",
-      "instagram_caption": "ANAF introduce reguli noi pentru piața crypto! 📉 Toți operatorii de criptoactive sunt obligați să se înregistreze și să completeze noul Formular N709 pentru raportarea tranzacțiilor cu criptomonede. Află detaliile pe NEXAS! 🔗",
-      "hashtags": [
-        "ANAF",
-        "CryptoRomania",
-        "Criptomonede",
-        "NEXAS",
-        "StiriFinanciare"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Business news: Decizie ANAF pentru criptomonede. Operatorii de criptoactive trebuie să se înregistreze și completez. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
       "title": "Descoperire majoră: Cum pot fi distruse substanțele chimice eterne",
       "source": "Descopera Ro",
       "url": "https://www.descopera.ro/stiinta/21174550-oamenii-de-stiinta-tocmai-au-descoperit-cum-pot-descompune-substantele-chimice-eterne",
@@ -3982,26 +4317,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Stiinta news: Oamenii de știință tocmai au descoperit cum pot descompune substanțele chimice eterne. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Luna, Jupiter și Marte formează un aliniament ceresc spectaculoas",
-      "source": "Space.com",
-      "url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
-      "date": "2026-12-26T11:00:00+00:00",
-      "category": "Stiinta",
-      "summary": "Gigantul gazos Jupiter și Luna în descreștere se întâlnesc într-o întâlnire nocturnă spectaculoasă în noaptea de 26-27 decembrie. Află cum poți să vezi acest fenomen astronomic fascinant direct de pe cer.",
-      "instagram_caption": "Privește spre cer în această noapte! 🌌 Luna, Jupiter și Marte se al într-un spectacol ceresc rar și superb. Nu rata întâlnirea dintre gigantul gazos și Lună. Află de pe NEXAS cum poți observa acest fenomen minunat! 🔭✨",
-      "hashtags": [
-        "NEXAS",
-        "Astronomie",
-        "Jupiter",
-        "Luna",
-        "Marte",
-        "CerulNoptii",
-        "Stiinta"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Stiinta news: Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "Noul serial Harry Potter: Între entuziasmul fanilor și critici dure",
@@ -4039,25 +4354,6 @@
       "image_prompt": "Premium editorial photograph for International news: O influenceriță cu peste 2,4 milioane de urmăritori a fost găsită moartă. Avea 33 de ani - Digi24. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "Noua provocare a NASA: Cum se spală hainele în spațiu fără apă?",
-      "source": "Google Stiinta",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN05MOG1Tc2tVU1hIQ1VjckYxN3JUQVpFVkE2Wml6djZKQWdBZ0dpXzJINXZudVI3ZmIyUnhEMDZoNURtMnY5dm5VXzVoTkdkUVpyUDdkUnd5WUhvOXNuZFBsR25MR25BMlpoMGFzajN3WWNfSnB2M0l1OWlJWGt2TmNXdnUydEhlbDlDay1STGJicEp3WW1z?oc=5",
-      "date": "2026-12-26T10:08:30+00:00",
-      "category": "Stiinta",
-      "summary": "NASA a lansat o nouă provocare tehnologică inedită: găsirea unor metode eficiente pentru spălarea hainelor în spațiu, acolo unde resursele de apă sunt extrem de limitate. Această inițiativă este esențială pentru viitoarele misiuni spațiale de lungă durată.",
-      "instagram_caption": "Fără apă în cosmos? 🚀 NASA caută soluții inovatoare pentru igienizarea hainelor în misiunile spațiale de lungă durată! O provocare uriașă pentru viitorul explorării spațiale. 🌌👕 Stirea completa pe NEXAS! 🔗",
-      "hashtags": [
-        "NEXAS",
-        "NASA",
-        "Spatiu",
-        "Stiinta",
-        "Tehnologie",
-        "Inovatie"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Stiinta news: Noua provocare a NASA: Spălarea hainelor fără apă în spațiu? - Vietnam.vn. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
       "title": "Noul serial „Harry Potter”: Reacții împărțite în rândul criticilor",
       "source": "Google Ent",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMGhNTmJRNTRtdUZLNjhVdGM0d092SGdSbHR0dVBCMldlNHdHUXUzZVBORXU3eThGTTVTWXhfdmFHVmRvNDg0dHBGN2NlTHBuQXBYeGVtMTVfNmhBWm9HN1pBZEFUMzduMW5wQ0djMk10dm96UzdmUzRLNjlDUVl1MG50cllJQnQtVWlMWV91QVNDVlc3OF82WE5yV0R1bS1TekZtaklpRURTSWNzU212WGM5QkYzZlJUUDVIbUNwNjg?oc=5",
@@ -4076,43 +4372,6 @@
       "image_prompt": "Premium editorial photograph for Entertainment news: Noul serial „Harry Potter”: Criticii au opinii împărțite - G4Media. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "Cine este Robert Hanea, creierul din spatele succesului Therme România",
-      "source": "Ziarul Financiar",
-      "url": "https://www.zf.ro/zf-24/therme-ajuns-cel-vizitat-obiectiv-turistic-romaniei-robert-hanea-omul-spatele-therme-pornit-apa-geotermala-langa-bucuresti-ajuns-tranzactie-peste-1-miliard-euro-23318125",
-      "date": "2026-12-26T09:56:08+00:00",
-      "category": "Business",
-      "summary": "Therme a devenit cel mai vizitat obiectiv turistic din România. În spatele acestui succes se află antreprenorul Robert Hanea, care a pornit de la valorificarea apei geotermale de lângă București și a ajuns recent la o tranzacție impresionantă de peste 1 miliard de euro.",
-      "instagram_caption": "Cum a transformat Robert Hanea apa geotermală de lângă București într-un imperiu de peste 1 miliard de euro? 🌊 Află povestea omului din spatele Therme, cel mai vizitat obiectiv turistic din România! 📈✨",
-      "hashtags": [
-        "#ThermeRomania",
-        "#Business",
-        "#Antreprenor",
-        "#TurismRomania",
-        "#StiriEconomice",
-        "#NEXAS"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Business news: Therme a ajuns cel mai vizitat obiectiv turistic al României. Cine este Robert Hanea, omul din spate. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Schimbări la contribuția pentru ambalajele nereturnate: taxa pe sticlă scade",
-      "source": "Forbes Romania",
-      "url": "https://www.forbes.ro/contributia-pentru-ambalajele-nereturnate-se-modifica-taxa-pentru-sticla-scade-la-jumatate-539190",
-      "date": "2026-12-26T09:54:27+00:00",
-      "category": "Business",
-      "summary": "Producătorii de băuturi vor plăti contribuția pentru ambalajele nereturnate în funcție de rate distincte pentru plastic, metal și sticlă, conform Legii nr. 233/2026. Noua formulă, valabilă din 2026, prevede plata doar pentru diferența dintre țintele legale și ambalajele colectate, reducând taxa pentru sticlă la jumătate.",
-      "instagram_caption": "Schimbări importante pentru producătorii de băuturi! ♻️ Conform Legii nr. 233/2026, contribuția pentru ambalajele nereturnate se calculează pe categorii (plastic, metal, sticlă), iar taxa pentru sticlă scade la jumătate. Noua formulă se aplică din 2026 pentru diferența dintre țintele legale și cele colectate. 📉 bottle glass #NEXAS #Stiri #Mediu #Business",
-      "hashtags": [
-        "NEXAS",
-        "Stiri",
-        "Mediu",
-        "Business",
-        "Romania"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Business news: Contribuția pentru ambalajele nereturnate se modifică, taxa pentru sticlă scade la jumătate. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
       "title": "Lumina soarelui și sănătatea: Ce descoperire au făcut cercetătorii",
       "source": "Mediafax",
       "url": "https://www.mediafax.ro/sanatate/lumina-soarelui-ar-putea-face-mult-mai-mult-pentru-sanatate-decat-se-credea-ce-arata-un-nou-studiu-23865814",
@@ -4129,24 +4388,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Sanatate news: Lumina soarelui ar putea face mult mai mult pentru sănătate decât se credea. Ce arată un nou studiu. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Rusia reia atacurile în Ucraina după încetarea armistițiului",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-26T09:35:19+00:00",
-      "category": "International",
-      "summary": "O persoană a fost ucisa și alte 13 au fost rănite în urma unui atac în Kiev, atacuri fiind raportate și în Zaporojie și Odesa.",
-      "instagram_caption": "Rusia a reluat atacurile în întreaga Ucraină după încheierea armistițiului. O persoană a murit și alte 13 au fost rănite la Kiev, iar noi raiduri au lovit Zaporojie și Odesa. 🇺🇦",
-      "hashtags": [
-        "NEXAS",
-        "StiriExterne",
-        "Ucraina",
-        "Rusia",
-        "Razboi"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for International news: Russia resumes strikes across Ukraine after ceasefire ends. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "AI-ul Claude poate proiecta obiecte pentru fabricarea acasă",
@@ -4204,25 +4445,6 @@
       "image_prompt": "Premium editorial photograph for Entertainment news: Emma Watson, o nouă reușită departe de Hollywood. Actrița din \"Harry Potter\" a absolvit un master la. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "O privire în urmă asupra unicornilor europeni din 2026",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-      "date": "2026-12-25T23:45:00+00:00",
-      "category": "AI & Tech",
-      "summary": "57 de noi unicorni au apărut în Europa în 2026 — adică mai mult de unul pe săptămână. Această creștere remarcabilă subliniază dinamica și puterea ecosistemului tehnologic european de pe parcursul anului trecut.",
-      "instagram_caption": "🚀 57 de noi unicorni au apărut în Europa în 2026! Mai mult de unul pe săptămână. Ecosistemul tech european continuă să inoveze și să crească în ritm accelerat. Află mai multe pe NEXAS! 📈✨",
-      "hashtags": [
-        "NEXAS",
-        "TechNews",
-        "Startups",
-        "Unicorni",
-        "Europa",
-        "Business"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for AI & Tech news: A look back at the European unicorns of 2026. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
       "title": "Dieta mediteraneeană reduce grăsimea abdominală. Contează postul intermitent?",
       "source": "Healthline",
       "url": "https://www.healthline.com/health-news/mediterranean-diet-reduces-belly-fat",
@@ -4260,99 +4482,6 @@
       "image_prompt": "Premium editorial photograph for Sanatate news: Câte dulciuri au voie să mănânce copiii de Crăciun? Greșeala pe care o pot face părinții. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "Influencerița Sbahle Mpisane, găsită moartă în Johannesburg la 33 de ani",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-25T19:26:38+00:00",
-      "category": "International",
-      "summary": "Poliția a declarat că Sbahle Mpisane, celebră influenceriță de fitness și vedetă de reality show, a fost înjunghiată mortal. Tragedia a șocat fanii din întreaga lume, autoritățile deschizând o anchetă pentru a stabili circumstanțele exacte ale crimei.",
-      "instagram_caption": "Tragică veste din Africa de Sud! 💔 Influencerița de fitness și vedeta TV Sbahle Mpisane a fost găsită moartă în Johannesburg, poliția confirmând că a fost înjunghiată. O investigație este în curs. 🕊️ #SbahleMpisane #StiriInternationale #NEXAS",
-      "hashtags": [
-        "SbahleMpisane",
-        "StiriInternationale",
-        "NEXAS",
-        "AfricaDeSud",
-        "Stiri"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for International news: South African influencer Sbahle Mpisane, 33, found dead in Johannesburg. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Gigi Becali l-a refuzat categoric pe Șumudică: „Ăsta e principiul meu”",
-      "source": "ProSport",
-      "url": "https://www.prosport.ro/fotbal-intern/gigi-becali-refuz-transfer-alex-maxim-fcsb-sumudica-20595595",
-      "date": "2026-12-25T19:16:23+00:00",
-      "category": "Sport",
-      "summary": "Gigi Becali a respins propunerea venită din partea lui Marius Șumudică și a negat negocierile pentru un nou transfer la FCSB. Deși era pregătit să investească sume importante, patronul roș-albaștrilor și-a schimbat strategia după primele mutări nereușite din acest sezon, refuzând categoric jucătorul propus.",
-      "instagram_caption": "Gigi Becali a dat un nou refuz categoric! ❌ Patroanul FCSB a închis ușa pentru jucătorul propus de Marius Șumudică și a explicat care este noul său principiu în materie de transferuri. ⚽️ Voi ce părere aveți despre această decizie? Spuneți-ne în comentarii! 👇🔥",
-      "hashtags": [
-        "NEXAS",
-        "FCSB",
-        "GigiBecali",
-        "MariusSumudica",
-        "FotbalRomanesc",
-        "SuperLiga"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sport news: Fotbalistul propus de Şumudică, refuzat categoric de Gigi Becali: „Ăsta e principiul meu”. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Trump spune „CRĂCIUN FERICIT” în timp ce bate împotriva criminalilor, a imigrației",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
-      "date": "2026-12-25T19:12:43+00:00",
-      "category": "International",
-      "summary": "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
-      "instagram_caption": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration\n\nCiteste pe nexas.ro/stiri/",
-      "hashtags": [
-        "#NEXAS",
-        "#International",
-        "#StiriMondiale",
-        "#Lume",
-        "#Breaking"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for International news: Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Istoria geologică a Pământului, descifrată prin boabe de nisip",
-      "source": "Google Stiinta",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SYjM1ejBOWEFBckdramdhcVBvVWQ2WktDZlBWU0o2cm43S1ZCdExDM29RMU9fclRMNkp0Sk9XRDhacTlIeGljYzh6VngtbVB6TjNDbGg0UHZ2eDVQY2dCanFwU0t1SFREWG9LZ1U1X082SmFWcHhEUWJmWTI?oc=5",
-      "date": "2026-12-25T18:28:14+00:00",
-      "category": "Stiinta",
-      "summary": "O cercetare recentă arată cum boabele de nisip pot deveni o fereastră către trecutul geologic al Pământului. Oamenii de știință folosesc aceste elemente microscopice pentru a înțelege mai bine evoluția planetei noastre și schimbările majore prin care a trecut de-a lungul timpului.",
-      "instagram_caption": "Știai că fiecare bob de nisip ascunde secrete despre trecutul planetei noastre? 🌍 Cercetătorii folosesc aceste elemente pentru a descifra istoria geologică a Pământului și evoluția sa în timp. Află mai multe detalii pe NEXAS! 🔬✨",
-      "hashtags": [
-        "#NEXAS",
-        "#Stiinta",
-        "#Geologie",
-        "#Pamant",
-        "#Nisip",
-        "#Cercetare"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Stiinta news: Învață despre istoria geologică a Pământului prin intermediul boabelor de nisip. - Vietnam.vn. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "HUAWEI extinde designul pașaport pe seriile Pura 100 și Mate 100",
-      "source": "Google News Tech",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObDlGWEpDRGZ5Zm1QaG5ubDhfR2NydGNjdUllR2VlaHU5a0lQYzhzRzI1NGxsYS1DNHlZY1djQlhjZ2x3MFVKamlmNi1QTU12TEZFcURaRU1rM1RPU0ptbEJWbmYyZm92Y3diTTJvMlJ3UHdvVHhWRTJxRnlnSUpWSGdPVk1odjI4SF9Lb0R5am5nV2xUWV85cTBxSnlsZzk1NjVRbHVUMDZRaGozTTBTcmtzcUdmQVFrRlhNOUFaYVJQZkZLMk9QNzBFZ3c3b2NOazg1cHotaWNfRkVGM0VoVFhZYw?oc=5",
-      "date": "2026-12-25T17:29:06+00:00",
-      "category": "AI & Tech",
-      "summary": "După un succes de 1,5 milioane de unități vândute, HUAWEI intenționează să extindă popularul format pașaport și la viitoarele sale serii flagship, Pura 100 și Mate 100, continuând inovația în design.",
-      "instagram_caption": "După 1,5 milioane de unități vândute, HUAWEI este pregătită să extindă designul pașaport pe viitoarele serii de succes Pura 100 și Mate 100! 📱✨ Ce părere ai despre acest format? Spune-ne în comentarii! 👇",
-      "hashtags": [
-        "NEXAS",
-        "Huawei",
-        "HuaweiPura100",
-        "HuaweiMate100",
-        "TechNews",
-        "Smartphone"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for AI & Tech news: După 1,5 milioane de telefoane vândute, HUAWEI ar extinde formatul pașaport la seriile Pura 100 și M. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
       "title": "Avertisment medical: Cancerul colorectal nu apare doar la vârsta mijlocie",
       "source": "Google Sanatate",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY09ETVFiS3NzU2hCYm9pWEpybk1hOEc4UEhkR2sycGg2VFNnVzNqbVdYbnBwRDJ5a3JucnlQZlR2clZIdExJQnRzTlpLblk4a3dvU3hUdzVfRmUzTlcxZW13dUxPV3NIX1l4Vk9wYXl4cFNldTNpR0hjbGxoa3BVTmdkS2tIbjdiMUJzOEw5UHN5SXlUSU1sa3pjeldKRXN5UFVJc0Q5RmtoRXRCS1R3?oc=5",
@@ -4369,43 +4498,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Sanatate news: Nu așteptați până la vârsta mijlocie pentru a vă îngrijora de cancerul colorectal, avertizează medic. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Am încercat Negroni-ul de 300 de dolari al lui Adam Mosseri și este foarte bun",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "date": "2026-12-25T13:00:00+00:00",
-      "category": "AI & Tech",
-      "summary": "Mă uitam pe Instagram când o rețetă de Negroni mi-a atras atenția. Autorul era Adam Mosseri, șeful Instagram de la Meta. El și prietenii lui lucraseră la o rețetă optimizată de Negroni. Pentru neinițiați, un Negroni este un cocktail simplu și celebru.",
-      "instagram_caption": "Șeful Instagram, Adam Mosseri, a creat o rețetă de Negroni de 300 de dolari care a stârnit curiozitatea tuturor. Merită toți banii acest cocktail celebru reinventat? 🍸 Află pe site-ul NEXAS! 🔗",
-      "hashtags": [
-        "NEXAS",
-        "AdamMosseri",
-        "Instagram",
-        "Negroni",
-        "TechLife"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for AI & Tech news: I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Cum să eviți să te îmbăti de sărbători: 3 sfaturi de la un psihiatru",
-      "source": "CSID",
-      "url": "https://www.csid.ro/stiri/cum-sa-reduci-riscul-de-a-te-imbata-de-craciun-si-de-revelion-3-recomandari-de-la-un-medic-psihiatru-21382963/",
-      "date": "2026-12-25T12:42:34.778381+00:00",
-      "category": "Sanatate",
-      "summary": "Perioada sărbătorilor vine adesea la pachet cu un consum crescut de alcool. Un medic psihiatru oferă trei recomandări esențiale pentru a reduce riscul de a te îmbăta de Crăciun și de Revelion, protejându-ți astfel sănătatea în aceste zile festive.",
-      "instagram_caption": "Petrecerile de iarnă vin cu riscul excesului de alcool. 🍷 Un medic psihiatru ne arată 3 reguli simple pentru a ne bucura de Crăciun și Revelion fără neplăceri. Tu cum îți protejezi sănătatea în această perioadă? 🎄✨ Află detaliile pe NEXAS!",
-      "hashtags": [
-        "NEXAS",
-        "Sanatate",
-        "Sarbatori",
-        "Craciun",
-        "Revelion",
-        "SfaturiUtile"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sanatate news: Cum să reduci riscul de a te îmbăta de Crăciun și de Revelion. 3 recomandări de la un medic psihiatr. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "Afacerea tuturor: într-un an de inflație fulgerătoare, prețurile petrolului se răcesc",
@@ -4425,25 +4517,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Bursa & Piete news: Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Parkinsonul ar putea fi încetinit cu ajutorul anticorpilor",
-      "source": "Google Sanatate",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXVVZk52YllkWlkzY0NhSXZJV3FLZFdiUzBVd3pNSHRGNmlKNmFNSFpHLUF3Q2d6dnVydkR2TDBFdkdEVlhvb280RURVcURQNFc4MjVRZ0d3TmMzVFVob1UxNmQ0RlRjaUJkODVSekNiamJaRDdlU2otdnk5MEl5Y2U2SmJYSEQ1dzY5anJOT1V0VEc3UXk2Tm5zMjVyU3hBZEc2V1FBeUdjRDdQeEkyUUxzckxoczN2?oc=5",
-      "date": "2026-12-25T08:36:20+00:00",
-      "category": "Sanatate",
-      "summary": "Cercetătorii au identificat o nouă metodă promițătoare pentru încetinirea evoluției bolii Parkinson, utilizând anticorpi. Această descoperire deschide noi perspective în tratamentul afecțiunii neurodegenerative, oferind speranțe pentru îmbunătățirea calității vieții pacienților afectați de această maladie severă.",
-      "instagram_caption": "🔬 O nouă speranță în lupta împotriva bolii Parkinson! Cercetătorii au descoperit că evoluția afecțiunii ar putea fi încetinită cu ajutorul anticorpilor. Această descoperire revoluționară poate schimba viitorul tratamentelor neurologice. 🧠✨ Află toate detaliile pe NEXAS!",
-      "hashtags": [
-        "NEXAS",
-        "Sanatate",
-        "Parkinson",
-        "CercetareMedicala",
-        "StiriScurte",
-        "Medicina"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Sanatate news: Boala Parkinson ar putea fi încetinită cu ajutorul anticorpilor. Ce au identificat cercetătorii - Re. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "Cum era, de fapt, să locuiești în celebra casă din „Singur acasă”",
@@ -4612,41 +4685,6 @@
       "image_prompt": "Premium editorial photograph for Entertainment news: Rapperul 50 Cent, grațiat pentru două condamnări legate de droguri, de acum 30 de ani. „Crăciun feri. Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
-      "title": "Matt Damon, despre regretul care îl urmărește și astăzi. A refuzat un rol de 549 de milioane de dolari: „A fost o greșeală” - Film Now",
-      "source": "Google Ent",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUjgtSzcxMFZaNHp3ZnFJSU1zOGNaTzROTlg3aVdmNks5bzV2NTlZTGhvZzJ1Q2JWbFRrd3hxYkw0VncwaXp6d2d1RjdjSEJDRmdtMGhOVFhsMTlkVFQ3ZEtndTZOdTRsa1B5eTJIVlEwRUg0eU53YWtNRUp1UU9SRWVnUEVsclByN2VSREJoazEwNDYyU3V3NEt1YXRwbXFRT2pabnNBRzFFM3BSS0p1UzJTNlBIcldaTFYxZ2tqelBoZmstZkh1T1BsZ2M0YnZlU3dxdkFCakhVYUp6TUtpa08wS0RNR1AyWXc?oc=5",
-      "date": "2026-12-24T07:58:14+00:00",
-      "category": "Entertainment",
-      "summary": "Matt Damon, despre regretul care îl urmărește și astăzi. A refuzat un rol de 549 de milioane de dolari: „A fost o greșeală” Film Now",
-      "instagram_caption": "Matt Damon, despre regretul care îl urmărește și astăzi. A refuzat un rol de 549 de milioane de dolari: „A fost o greșeală” - Film Now\n\nCiteste pe nexas.ro/stiri/",
-      "hashtags": [
-        "#NEXAS",
-        "#Entertainment",
-        "#Vedete",
-        "#Divertisment",
-        "#Lifestyle"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Entertainment news: Matt Damon, despre regretul care îl urmărește și astăzi. A refuzat un rol de 549 de milioane de dola. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "A fost dezvăluită cauza morții legendarului actor Clint Eastwood",
-      "source": "Google Ent",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNN3hyZ3UzZ2Y0Ul9iTGNVLW8tNmo4dWxNeThPN1R3WUl4UXBVRDhQX0xqVWN4aFNfdXlHV29CR1RmVUVZYi0tUWJxWkFFVE1mZWJJWjVtZUNBcV9rdnh4dnNOaUUzYnJJbmM3X0JIR0hlbTJpd0RYOGdpd1VCT3FNZW41cXVVTlEtS3c3TDBROERQWHljNzc4WGVoN2R6ZU8yeDM2TWNrTG9BTEY3YXhBMFFrT0Z0U1ROTHRqbC0zcS1zU0hKQ2hMUEgtckRVV2VwbURKaGEzRVQ4ZE9fc0ZfVU1nLVVYRWJ6X2NmRUxfR1RDNWNieDFNN255TGtTTEFG?oc=5",
-      "date": "2026-12-24T07:45:17+00:00",
-      "category": "Entertainment",
-      "summary": "Hollywoodul este în doliu după moartea lui Clint Eastwood, unul dintre cei mai apreciați actori și regizori, la vârsta de 96 de ani. A fost dezvăluită cauza decesului, în timp ce personalități precum Donald Trump și Arnold Schwarzenegger au adus omagii legendarului artist, amintind de cariera sa remarcabilă și de opiniile sale conservatoare.",
-      "instagram_caption": "Lumea filmului plânge dispariția legendarului Clint Eastwood, care s-a stins din viață la vârsta de 96 de ani. 🎬 A fost dezvăluită cauza morții, iar numeroase personalități de la Hollywood și din politică i-au adus un ultim omagiu unui titan al ecranului. 🌟 #ClintEastwood #Hollywood #Stiri #NEXAS",
-      "hashtags": [
-        "ClintEastwood",
-        "Hollywood",
-        "Stiri",
-        "NEXAS"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Entertainment news: A fost dezvăluită cauza morții lui Clint Eastwood, unul dintre cei mai apreciați actori și regizori . Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
       "title": "Mină Anglo Chile, oprită pe termen nedeterminat din cauza siguranței",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings",
@@ -4664,24 +4702,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Bursa & Piete news: Anglo Chile Mine Faces Open-Ended Halt Over Safety Failings. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Prințesa Diana și Clint Eastwood: apropiere neașteptată la Casa Albă",
-      "source": "Google Ent",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd1FkZUVPRzZOelVCbnhCNVZBRmp2V0tHZUtQLV9aOHFweFZKX1d1dlFXMy1lcEdSNmk3M3BvMXg4bEtaTHVoRXhjcFFTYXQwMDIzZ0hnYXFwU3hBaV9QQ0s0VlN4OWM0d01DOUpfMWRJcVc5VkswTnBySE1UcklXSDFWWVVGUG5neUlCMEwxa2dkdw?oc=5",
-      "date": "2026-12-23T12:48:05+00:00",
-      "category": "Entertainment",
-      "summary": "O dezvăluire surprinzătoare scoate la iveală o apropiere neașteptată între prințesa Diana și celebrul actor Clint Eastwood, în timpul unui dineu oficial organizat la Casa Albă. Relația lor a fost marcată de un moment inedit, în care actorul i-ar fi spus că este „prea bătrână” pentru el, stârnind curiozitatea publicului.",
-      "instagram_caption": "O întâlnire istorică și plină de farmec! 🏛️✨ Oare știai despre apropierea neașteptată dintre prințesa Diana și celebrul Clint Eastwood la un dineu la Casa Albă? O interacțiune fascinantă care a scris istorie! 🎬👑 #PrintesaDiana #ClintEastwood #CasaAlba #PovestiRegale #NEXAS",
-      "hashtags": [
-        "PrintesaDiana",
-        "ClintEastwood",
-        "CasaAlba",
-        "Istorie",
-        "NEXAS"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Entertainment news: „Ești prea bătrână pentru mine”. Apropierea neașteptată dintre prințesa Diana și Clint Eastwood, în . Professional photorealistic style. No text, no logos, no watermarks."
     },
     {
       "title": "Cel mai prost schimb datorie-faliment a fost pecetluit în 2026",
@@ -4902,26 +4922,6 @@
       ],
       "image": "",
       "image_prompt": "Premium editorial photograph for Bursa & Piete news: Three Trades You Should’ve Made In 2026. Professional photorealistic style. No text, no logos, no watermarks."
-    },
-    {
-      "title": "Petroperu obține o finanțare de până la 2 miliarde de dolari condusă de JPMorgan și Citi",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/petroperu-closes-up-to-2-billion-financing-deal-led-by-jpmorgan-citi",
-      "date": "2026-12-17T16:42:49+00:00",
-      "category": "Bursa & Piete",
-      "summary": "Peru a încheiat un acord de finanțare de până la 2 miliarde de dolari cu bănci internaționale pentru a atenua criza de lichiditate de la compania petrolieră de stat Petroperu, aflată în dificultate.",
-      "instagram_caption": "Peru a obținut o finanțare de până la 2 miliarde $ cu bănci internaționale, conduse de JPMorgan și Citi, pentru a ajuta compania petrolieră de stat Petroperu să depășească criza de lichiditate. 🛢️💰 Află mai multe pe NEXAS!",
-      "hashtags": [
-        "NEXAS",
-        "Petroperu",
-        "Finantare",
-        "Bursa",
-        "PieteFinanciare",
-        "JPMorgan",
-        "Citi"
-      ],
-      "image": "",
-      "image_prompt": "Premium editorial photograph for Bursa & Piete news: Petroperu Closes Up to $2 Billion Financing Deal Led by JPMorgan, Citi. Professional photorealistic style. No text, no logos, no watermarks."
     }
   ]
 }
